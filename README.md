@@ -12,7 +12,7 @@ github:zhxs502/vocaloid-cli
 
 - 在 DSH 的 Plugins 页面添加这个规格；或者让 agent 调 `plugin_manager install_bundle`，把 target 设成同一个字符串。
 - 要锁定版本就用 `github:zhxs502/vocaloid-cli#<40 位 commit sha>`。
-- 仓库根目录的 `package.json` 声明了 `dsh.bundle.patch`；`dist/cli.js` 是提交进来的预构建 CLI（0.1.0，与上游 npm 包同一份源码提交 `979ba8b` 构建；上游 HEAD 只多一篇 `friction.md` 文档改动）。装的时候不需要 bun，也不需要先装 `@jibaru/vocaloid-cli`；Node 运行依赖由包管理器装好。
+- 仓库根目录的 `package.json` 声明了 `dsh.bundle.patch`；`dist/cli.js` 是提交进来的预构建 CLI（0.1.0，与上游 npm 包同一份源码提交 `979ba8b` 构建；上游 HEAD 只多一篇 `friction.md` 文档改动）。这个 bundle 打包时已把 npm 依赖全部内联，运行时自包含：装的时候不需要 bun，不需要先装 `@jibaru/vocaloid-cli`，也不经过 npm 装运行时依赖。原来的运行时依赖在本 fork 里移进了 `devDependencies`，只在改源码/重新构建时用得到（`bun install`），这样默认走 npmmirror 的环境也不会卡在它缺的 `@tonaljs/chord@6.9.1` 上。
 
 装好后多两样东西：
 
