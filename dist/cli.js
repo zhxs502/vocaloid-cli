@@ -4,7 +4,6 @@ var __create = Object.create;
 var __getProtoOf = Object.getPrototypeOf;
 var __defProp = Object.defineProperty;
 var __getOwnPropNames = Object.getOwnPropertyNames;
-var __getOwnPropDesc = Object.getOwnPropertyDescriptor;
 var __hasOwnProp = Object.prototype.hasOwnProperty;
 var __reExport = (target, mod, secondTarget) => {
   for (let key of __getOwnPropNames(mod))
@@ -34,20 +33,6 @@ var __toESM = (mod, isNodeMode, target) => {
       });
   return to;
 };
-var __moduleCache = /* @__PURE__ */ new WeakMap;
-var __toCommonJS = (from) => {
-  var entry = __moduleCache.get(from), desc;
-  if (entry)
-    return entry;
-  entry = __defProp({}, "__esModule", { value: true });
-  if (from && typeof from === "object" || typeof from === "function")
-    __getOwnPropNames(from).map((key) => !__hasOwnProp.call(entry, key) && __defProp(entry, key, {
-      get: () => from[key],
-      enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable
-    }));
-  __moduleCache.set(from, entry);
-  return entry;
-};
 var __commonJS = (cb, mod) => () => (mod || cb((mod = { exports: {} }).exports, mod), mod.exports);
 var __export = (target, all) => {
   for (var name in all)
@@ -58,10 +43,9 @@ var __export = (target, all) => {
       set: (newValue) => all[name] = () => newValue
     });
 };
-var __esm = (fn, res) => () => (fn && (res = fn(fn = 0)), res);
 var __require = /* @__PURE__ */ createRequire(import.meta.url);
 
-// node_modules/yaml/dist/nodes/identity.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/nodes/identity.js
 var require_identity = __commonJS((exports) => {
   var ALIAS = Symbol.for("yaml.alias");
   var DOC = Symbol.for("yaml.document");
@@ -115,7 +99,7 @@ var require_identity = __commonJS((exports) => {
   exports.isSeq = isSeq;
 });
 
-// node_modules/yaml/dist/visit.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/visit.js
 var require_visit = __commonJS((exports) => {
   var identity = require_identity();
   var BREAK = Symbol("break visit");
@@ -270,7 +254,7 @@ var require_visit = __commonJS((exports) => {
   exports.visitAsync = visitAsync;
 });
 
-// node_modules/yaml/dist/doc/directives.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/doc/directives.js
 var require_directives = __commonJS((exports) => {
   var identity = require_identity();
   var visit = require_visit();
@@ -422,7 +406,7 @@ var require_directives = __commonJS((exports) => {
   exports.Directives = Directives;
 });
 
-// node_modules/yaml/dist/doc/anchors.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/doc/anchors.js
 var require_anchors = __commonJS((exports) => {
   var identity = require_identity();
   var visit = require_visit();
@@ -484,7 +468,7 @@ var require_anchors = __commonJS((exports) => {
   exports.findNewAnchor = findNewAnchor;
 });
 
-// node_modules/yaml/dist/doc/applyReviver.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/doc/applyReviver.js
 var require_applyReviver = __commonJS((exports) => {
   function applyReviver(reviver, obj, key, val) {
     if (val && typeof val === "object") {
@@ -531,7 +515,7 @@ var require_applyReviver = __commonJS((exports) => {
   exports.applyReviver = applyReviver;
 });
 
-// node_modules/yaml/dist/nodes/toJS.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/nodes/toJS.js
 var require_toJS = __commonJS((exports) => {
   var identity = require_identity();
   function toJS(value, arg, ctx) {
@@ -558,7 +542,7 @@ var require_toJS = __commonJS((exports) => {
   exports.toJS = toJS;
 });
 
-// node_modules/yaml/dist/nodes/Node.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/nodes/Node.js
 var require_Node = __commonJS((exports) => {
   var applyReviver = require_applyReviver();
   var identity = require_identity();
@@ -595,7 +579,7 @@ var require_Node = __commonJS((exports) => {
   exports.NodeBase = NodeBase;
 });
 
-// node_modules/yaml/dist/nodes/Alias.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/nodes/Alias.js
 var require_Alias = __commonJS((exports) => {
   var anchors = require_anchors();
   var visit = require_visit();
@@ -707,7 +691,7 @@ var require_Alias = __commonJS((exports) => {
   exports.Alias = Alias;
 });
 
-// node_modules/yaml/dist/nodes/Scalar.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/nodes/Scalar.js
 var require_Scalar = __commonJS((exports) => {
   var identity = require_identity();
   var Node = require_Node();
@@ -735,7 +719,7 @@ var require_Scalar = __commonJS((exports) => {
   exports.isScalarValue = isScalarValue;
 });
 
-// node_modules/yaml/dist/doc/createNode.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/doc/createNode.js
 var require_createNode = __commonJS((exports) => {
   var Alias = require_Alias();
   var identity = require_identity();
@@ -807,7 +791,7 @@ var require_createNode = __commonJS((exports) => {
   exports.createNode = createNode;
 });
 
-// node_modules/yaml/dist/nodes/Collection.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/nodes/Collection.js
 var require_Collection = __commonJS((exports) => {
   var createNode = require_createNode();
   var identity = require_identity();
@@ -922,7 +906,7 @@ var require_Collection = __commonJS((exports) => {
   exports.isEmptyPath = isEmptyPath;
 });
 
-// node_modules/yaml/dist/stringify/stringifyComment.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/stringify/stringifyComment.js
 var require_stringifyComment = __commonJS((exports) => {
   var stringifyComment = (str) => str.replace(/^(?!$)(?: $)?/gm, "#");
   function indentComment(comment, indent) {
@@ -939,7 +923,7 @@ var require_stringifyComment = __commonJS((exports) => {
   exports.stringifyComment = stringifyComment;
 });
 
-// node_modules/yaml/dist/stringify/foldFlowLines.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/stringify/foldFlowLines.js
 var require_foldFlowLines = __commonJS((exports) => {
   var FOLD_FLOW = "flow";
   var FOLD_BLOCK = "block";
@@ -1076,7 +1060,7 @@ ${indent}${text.slice(fold + 1, end2)}`;
   exports.foldFlowLines = foldFlowLines;
 });
 
-// node_modules/yaml/dist/stringify/stringifyString.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/stringify/stringifyString.js
 var require_stringifyString = __commonJS((exports) => {
   var Scalar = require_Scalar();
   var foldFlowLines = require_foldFlowLines();
@@ -1374,7 +1358,7 @@ ${indent}`);
   exports.stringifyString = stringifyString;
 });
 
-// node_modules/yaml/dist/stringify/stringify.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/stringify/stringify.js
 var require_stringify = __commonJS((exports) => {
   var anchors = require_anchors();
   var identity = require_identity();
@@ -1495,7 +1479,7 @@ ${ctx.indent}${str}`;
   exports.stringify = stringify;
 });
 
-// node_modules/yaml/dist/stringify/stringifyPair.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/stringify/stringifyPair.js
 var require_stringifyPair = __commonJS((exports) => {
   var identity = require_identity();
   var Scalar = require_Scalar();
@@ -1631,7 +1615,7 @@ ${ctx.indent}`;
   exports.stringifyPair = stringifyPair;
 });
 
-// node_modules/yaml/dist/log.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/log.js
 var require_log = __commonJS((exports) => {
   var node_process = __require("process");
   function debug(logLevel, ...messages) {
@@ -1650,7 +1634,7 @@ var require_log = __commonJS((exports) => {
   exports.warn = warn;
 });
 
-// node_modules/yaml/dist/schema/yaml-1.1/merge.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/schema/yaml-1.1/merge.js
 var require_merge = __commonJS((exports) => {
   var identity = require_identity();
   var Scalar = require_Scalar();
@@ -1707,7 +1691,7 @@ var require_merge = __commonJS((exports) => {
   exports.merge = merge;
 });
 
-// node_modules/yaml/dist/nodes/addPairToJSMap.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/nodes/addPairToJSMap.js
 var require_addPairToJSMap = __commonJS((exports) => {
   var log = require_log();
   var merge = require_merge();
@@ -1768,7 +1752,7 @@ var require_addPairToJSMap = __commonJS((exports) => {
   exports.addPairToJSMap = addPairToJSMap;
 });
 
-// node_modules/yaml/dist/nodes/Pair.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/nodes/Pair.js
 var require_Pair = __commonJS((exports) => {
   var createNode = require_createNode();
   var stringifyPair = require_stringifyPair();
@@ -1806,7 +1790,7 @@ var require_Pair = __commonJS((exports) => {
   exports.createPair = createPair;
 });
 
-// node_modules/yaml/dist/stringify/stringifyCollection.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/stringify/stringifyCollection.js
 var require_stringifyCollection = __commonJS((exports) => {
   var identity = require_identity();
   var stringify = require_stringify();
@@ -1958,7 +1942,7 @@ ${indent}${end}`;
   exports.stringifyCollection = stringifyCollection;
 });
 
-// node_modules/yaml/dist/nodes/YAMLMap.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/nodes/YAMLMap.js
 var require_YAMLMap = __commonJS((exports) => {
   var stringifyCollection = require_stringifyCollection();
   var addPairToJSMap = require_addPairToJSMap();
@@ -2085,7 +2069,7 @@ var require_YAMLMap = __commonJS((exports) => {
   exports.findPair = findPair;
 });
 
-// node_modules/yaml/dist/schema/common/map.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/schema/common/map.js
 var require_map = __commonJS((exports) => {
   var identity = require_identity();
   var YAMLMap = require_YAMLMap();
@@ -2104,7 +2088,7 @@ var require_map = __commonJS((exports) => {
   exports.map = map;
 });
 
-// node_modules/yaml/dist/nodes/YAMLSeq.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/nodes/YAMLSeq.js
 var require_YAMLSeq = __commonJS((exports) => {
   var createNode = require_createNode();
   var stringifyCollection = require_stringifyCollection();
@@ -2197,7 +2181,7 @@ var require_YAMLSeq = __commonJS((exports) => {
   exports.YAMLSeq = YAMLSeq;
 });
 
-// node_modules/yaml/dist/schema/common/seq.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/schema/common/seq.js
 var require_seq = __commonJS((exports) => {
   var identity = require_identity();
   var YAMLSeq = require_YAMLSeq();
@@ -2216,7 +2200,7 @@ var require_seq = __commonJS((exports) => {
   exports.seq = seq;
 });
 
-// node_modules/yaml/dist/schema/common/string.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/schema/common/string.js
 var require_string = __commonJS((exports) => {
   var stringifyString = require_stringifyString();
   var string = {
@@ -2232,7 +2216,7 @@ var require_string = __commonJS((exports) => {
   exports.string = string;
 });
 
-// node_modules/yaml/dist/schema/common/null.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/schema/common/null.js
 var require_null = __commonJS((exports) => {
   var Scalar = require_Scalar();
   var nullTag = {
@@ -2247,7 +2231,7 @@ var require_null = __commonJS((exports) => {
   exports.nullTag = nullTag;
 });
 
-// node_modules/yaml/dist/schema/core/bool.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/schema/core/bool.js
 var require_bool = __commonJS((exports) => {
   var Scalar = require_Scalar();
   var boolTag = {
@@ -2268,7 +2252,7 @@ var require_bool = __commonJS((exports) => {
   exports.boolTag = boolTag;
 });
 
-// node_modules/yaml/dist/stringify/stringifyNumber.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/stringify/stringifyNumber.js
 var require_stringifyNumber = __commonJS((exports) => {
   function stringifyNumber({ format, minFractionDigits, tag, value }) {
     if (typeof value === "bigint")
@@ -2292,7 +2276,7 @@ var require_stringifyNumber = __commonJS((exports) => {
   exports.stringifyNumber = stringifyNumber;
 });
 
-// node_modules/yaml/dist/schema/core/float.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/schema/core/float.js
 var require_float = __commonJS((exports) => {
   var Scalar = require_Scalar();
   var stringifyNumber = require_stringifyNumber();
@@ -2335,7 +2319,7 @@ var require_float = __commonJS((exports) => {
   exports.floatNaN = floatNaN;
 });
 
-// node_modules/yaml/dist/schema/core/int.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/schema/core/int.js
 var require_int = __commonJS((exports) => {
   var stringifyNumber = require_stringifyNumber();
   var intIdentify = (value) => typeof value === "bigint" || Number.isInteger(value);
@@ -2377,7 +2361,7 @@ var require_int = __commonJS((exports) => {
   exports.intOct = intOct;
 });
 
-// node_modules/yaml/dist/schema/core/schema.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/schema/core/schema.js
 var require_schema = __commonJS((exports) => {
   var map = require_map();
   var _null = require_null();
@@ -2402,7 +2386,7 @@ var require_schema = __commonJS((exports) => {
   exports.schema = schema;
 });
 
-// node_modules/yaml/dist/schema/json/schema.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/schema/json/schema.js
 var require_schema2 = __commonJS((exports) => {
   var Scalar = require_Scalar();
   var map = require_map();
@@ -2466,7 +2450,7 @@ var require_schema2 = __commonJS((exports) => {
   exports.schema = schema;
 });
 
-// node_modules/yaml/dist/schema/yaml-1.1/binary.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/schema/yaml-1.1/binary.js
 var require_binary = __commonJS((exports) => {
   var node_buffer = __require("buffer");
   var Scalar = require_Scalar();
@@ -2521,7 +2505,7 @@ var require_binary = __commonJS((exports) => {
   exports.binary = binary;
 });
 
-// node_modules/yaml/dist/schema/yaml-1.1/pairs.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/schema/yaml-1.1/pairs.js
 var require_pairs = __commonJS((exports) => {
   var identity = require_identity();
   var Pair = require_Pair();
@@ -2596,7 +2580,7 @@ ${cn.comment}` : item.comment;
   exports.resolvePairs = resolvePairs;
 });
 
-// node_modules/yaml/dist/schema/yaml-1.1/omap.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/schema/yaml-1.1/omap.js
 var require_omap = __commonJS((exports) => {
   var identity = require_identity();
   var toJS = require_toJS();
@@ -2668,7 +2652,7 @@ var require_omap = __commonJS((exports) => {
   exports.omap = omap;
 });
 
-// node_modules/yaml/dist/schema/yaml-1.1/bool.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/schema/yaml-1.1/bool.js
 var require_bool2 = __commonJS((exports) => {
   var Scalar = require_Scalar();
   function boolStringify({ value, source }, ctx) {
@@ -2697,7 +2681,7 @@ var require_bool2 = __commonJS((exports) => {
   exports.trueTag = trueTag;
 });
 
-// node_modules/yaml/dist/schema/yaml-1.1/float.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/schema/yaml-1.1/float.js
 var require_float2 = __commonJS((exports) => {
   var Scalar = require_Scalar();
   var stringifyNumber = require_stringifyNumber();
@@ -2743,7 +2727,7 @@ var require_float2 = __commonJS((exports) => {
   exports.floatNaN = floatNaN;
 });
 
-// node_modules/yaml/dist/schema/yaml-1.1/int.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/schema/yaml-1.1/int.js
 var require_int2 = __commonJS((exports) => {
   var stringifyNumber = require_stringifyNumber();
   var intIdentify = (value) => typeof value === "bigint" || Number.isInteger(value);
@@ -2819,7 +2803,7 @@ var require_int2 = __commonJS((exports) => {
   exports.intOct = intOct;
 });
 
-// node_modules/yaml/dist/schema/yaml-1.1/set.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/schema/yaml-1.1/set.js
 var require_set = __commonJS((exports) => {
   var identity = require_identity();
   var Pair = require_Pair();
@@ -2902,7 +2886,7 @@ var require_set = __commonJS((exports) => {
   exports.set = set;
 });
 
-// node_modules/yaml/dist/schema/yaml-1.1/timestamp.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/schema/yaml-1.1/timestamp.js
 var require_timestamp = __commonJS((exports) => {
   var stringifyNumber = require_stringifyNumber();
   function parseSexagesimal(str, asBigInt) {
@@ -2984,7 +2968,7 @@ var require_timestamp = __commonJS((exports) => {
   exports.timestamp = timestamp;
 });
 
-// node_modules/yaml/dist/schema/yaml-1.1/schema.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/schema/yaml-1.1/schema.js
 var require_schema3 = __commonJS((exports) => {
   var map = require_map();
   var _null = require_null();
@@ -3025,7 +3009,7 @@ var require_schema3 = __commonJS((exports) => {
   exports.schema = schema;
 });
 
-// node_modules/yaml/dist/schema/tags.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/schema/tags.js
 var require_tags = __commonJS((exports) => {
   var map = require_map();
   var _null = require_null();
@@ -3116,7 +3100,7 @@ var require_tags = __commonJS((exports) => {
   exports.getTags = getTags;
 });
 
-// node_modules/yaml/dist/schema/Schema.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/schema/Schema.js
 var require_Schema = __commonJS((exports) => {
   var identity = require_identity();
   var map = require_map();
@@ -3146,7 +3130,7 @@ var require_Schema = __commonJS((exports) => {
   exports.Schema = Schema;
 });
 
-// node_modules/yaml/dist/stringify/stringifyDocument.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/stringify/stringifyDocument.js
 var require_stringifyDocument = __commonJS((exports) => {
   var identity = require_identity();
   var stringify = require_stringify();
@@ -3226,7 +3210,7 @@ var require_stringifyDocument = __commonJS((exports) => {
   exports.stringifyDocument = stringifyDocument;
 });
 
-// node_modules/yaml/dist/doc/Document.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/doc/Document.js
 var require_Document = __commonJS((exports) => {
   var Alias = require_Alias();
   var Collection = require_Collection();
@@ -3461,7 +3445,7 @@ var require_Document = __commonJS((exports) => {
   exports.Document = Document;
 });
 
-// node_modules/yaml/dist/errors.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/errors.js
 var require_errors = __commonJS((exports) => {
   class YAMLError extends Error {
     constructor(name, pos, code, message) {
@@ -3526,7 +3510,7 @@ ${pointer}
   exports.prettifyError = prettifyError;
 });
 
-// node_modules/yaml/dist/compose/resolve-props.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/compose/resolve-props.js
 var require_resolve_props = __commonJS((exports) => {
   function resolveProps(tokens, { flow, indicator, next, offset, onError, parentIndent, startOnNewline }) {
     let spaceBefore = false;
@@ -3656,7 +3640,7 @@ var require_resolve_props = __commonJS((exports) => {
   exports.resolveProps = resolveProps;
 });
 
-// node_modules/yaml/dist/compose/util-contains-newline.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/compose/util-contains-newline.js
 var require_util_contains_newline = __commonJS((exports) => {
   function containsNewline(key) {
     if (!key)
@@ -3696,7 +3680,7 @@ var require_util_contains_newline = __commonJS((exports) => {
   exports.containsNewline = containsNewline;
 });
 
-// node_modules/yaml/dist/compose/util-flow-indent-check.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/compose/util-flow-indent-check.js
 var require_util_flow_indent_check = __commonJS((exports) => {
   var utilContainsNewline = require_util_contains_newline();
   function flowIndentCheck(indent, fc, onError) {
@@ -3711,7 +3695,7 @@ var require_util_flow_indent_check = __commonJS((exports) => {
   exports.flowIndentCheck = flowIndentCheck;
 });
 
-// node_modules/yaml/dist/compose/util-map-includes.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/compose/util-map-includes.js
 var require_util_map_includes = __commonJS((exports) => {
   var identity = require_identity();
   function mapIncludes(ctx, items, search) {
@@ -3724,7 +3708,7 @@ var require_util_map_includes = __commonJS((exports) => {
   exports.mapIncludes = mapIncludes;
 });
 
-// node_modules/yaml/dist/compose/resolve-block-map.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/compose/resolve-block-map.js
 var require_resolve_block_map = __commonJS((exports) => {
   var Pair = require_Pair();
   var YAMLMap = require_YAMLMap();
@@ -3831,7 +3815,7 @@ var require_resolve_block_map = __commonJS((exports) => {
   exports.resolveBlockMap = resolveBlockMap;
 });
 
-// node_modules/yaml/dist/compose/resolve-block-seq.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/compose/resolve-block-seq.js
 var require_resolve_block_seq = __commonJS((exports) => {
   var YAMLSeq = require_YAMLSeq();
   var resolveProps = require_resolve_props();
@@ -3879,7 +3863,7 @@ var require_resolve_block_seq = __commonJS((exports) => {
   exports.resolveBlockSeq = resolveBlockSeq;
 });
 
-// node_modules/yaml/dist/compose/resolve-end.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/compose/resolve-end.js
 var require_resolve_end = __commonJS((exports) => {
   function resolveEnd(end, offset, reqSpace, onError) {
     let comment = "";
@@ -3919,7 +3903,7 @@ var require_resolve_end = __commonJS((exports) => {
   exports.resolveEnd = resolveEnd;
 });
 
-// node_modules/yaml/dist/compose/resolve-flow-collection.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/compose/resolve-flow-collection.js
 var require_resolve_flow_collection = __commonJS((exports) => {
   var identity = require_identity();
   var Pair = require_Pair();
@@ -4110,7 +4094,7 @@ var require_resolve_flow_collection = __commonJS((exports) => {
   exports.resolveFlowCollection = resolveFlowCollection;
 });
 
-// node_modules/yaml/dist/compose/compose-collection.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/compose/compose-collection.js
 var require_compose_collection = __commonJS((exports) => {
   var identity = require_identity();
   var Scalar = require_Scalar();
@@ -4172,7 +4156,7 @@ var require_compose_collection = __commonJS((exports) => {
   exports.composeCollection = composeCollection;
 });
 
-// node_modules/yaml/dist/compose/resolve-block-scalar.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/compose/resolve-block-scalar.js
 var require_resolve_block_scalar = __commonJS((exports) => {
   var Scalar = require_Scalar();
   function resolveBlockScalar(ctx, scalar, onError) {
@@ -4365,7 +4349,7 @@ var require_resolve_block_scalar = __commonJS((exports) => {
   exports.resolveBlockScalar = resolveBlockScalar;
 });
 
-// node_modules/yaml/dist/compose/resolve-flow-scalar.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/compose/resolve-flow-scalar.js
 var require_resolve_flow_scalar = __commonJS((exports) => {
   var Scalar = require_Scalar();
   var resolveEnd = require_resolve_end();
@@ -4581,7 +4565,7 @@ var require_resolve_flow_scalar = __commonJS((exports) => {
   exports.resolveFlowScalar = resolveFlowScalar;
 });
 
-// node_modules/yaml/dist/compose/compose-scalar.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/compose/compose-scalar.js
 var require_compose_scalar = __commonJS((exports) => {
   var identity = require_identity();
   var Scalar = require_Scalar();
@@ -4659,7 +4643,7 @@ var require_compose_scalar = __commonJS((exports) => {
   exports.composeScalar = composeScalar;
 });
 
-// node_modules/yaml/dist/compose/util-empty-scalar-position.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/compose/util-empty-scalar-position.js
 var require_util_empty_scalar_position = __commonJS((exports) => {
   function emptyScalarPosition(offset, before, pos) {
     if (before) {
@@ -4686,7 +4670,7 @@ var require_util_empty_scalar_position = __commonJS((exports) => {
   exports.emptyScalarPosition = emptyScalarPosition;
 });
 
-// node_modules/yaml/dist/compose/compose-node.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/compose/compose-node.js
 var require_compose_node = __commonJS((exports) => {
   var Alias = require_Alias();
   var identity = require_identity();
@@ -4789,7 +4773,7 @@ var require_compose_node = __commonJS((exports) => {
   exports.composeNode = composeNode;
 });
 
-// node_modules/yaml/dist/compose/compose-doc.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/compose/compose-doc.js
 var require_compose_doc = __commonJS((exports) => {
   var Document = require_Document();
   var composeNode = require_compose_node();
@@ -4829,7 +4813,7 @@ var require_compose_doc = __commonJS((exports) => {
   exports.composeDoc = composeDoc;
 });
 
-// node_modules/yaml/dist/compose/composer.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/compose/composer.js
 var require_composer = __commonJS((exports) => {
   var node_process = __require("process");
   var directives = require_directives();
@@ -5020,7 +5004,7 @@ ${end.comment}` : end.comment;
   exports.Composer = Composer;
 });
 
-// node_modules/yaml/dist/parse/cst-scalar.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/parse/cst-scalar.js
 var require_cst_scalar = __commonJS((exports) => {
   var resolveBlockScalar = require_resolve_block_scalar();
   var resolveFlowScalar = require_resolve_flow_scalar();
@@ -5210,7 +5194,7 @@ var require_cst_scalar = __commonJS((exports) => {
   exports.setScalarValue = setScalarValue;
 });
 
-// node_modules/yaml/dist/parse/cst-stringify.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/parse/cst-stringify.js
 var require_cst_stringify = __commonJS((exports) => {
   var stringify = (cst) => ("type" in cst) ? stringifyToken(cst) : stringifyItem(cst);
   function stringifyToken(token) {
@@ -5268,7 +5252,7 @@ var require_cst_stringify = __commonJS((exports) => {
   exports.stringify = stringify;
 });
 
-// node_modules/yaml/dist/parse/cst-visit.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/parse/cst-visit.js
 var require_cst_visit = __commonJS((exports) => {
   var BREAK = Symbol("break visit");
   var SKIP = Symbol("skip children");
@@ -5327,7 +5311,7 @@ var require_cst_visit = __commonJS((exports) => {
   exports.visit = visit;
 });
 
-// node_modules/yaml/dist/parse/cst.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/parse/cst.js
 var require_cst = __commonJS((exports) => {
   var cstScalar = require_cst_scalar();
   var cstStringify = require_cst_stringify();
@@ -5428,7 +5412,7 @@ var require_cst = __commonJS((exports) => {
   exports.tokenType = tokenType;
 });
 
-// node_modules/yaml/dist/parse/lexer.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/parse/lexer.js
 var require_lexer = __commonJS((exports) => {
   var cst = require_cst();
   function isEmpty(ch) {
@@ -6025,7 +6009,7 @@ var require_lexer = __commonJS((exports) => {
   exports.Lexer = Lexer;
 });
 
-// node_modules/yaml/dist/parse/line-counter.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/parse/line-counter.js
 var require_line_counter = __commonJS((exports) => {
   class LineCounter {
     constructor() {
@@ -6053,7 +6037,7 @@ var require_line_counter = __commonJS((exports) => {
   exports.LineCounter = LineCounter;
 });
 
-// node_modules/yaml/dist/parse/parser.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/parse/parser.js
 var require_parser = __commonJS((exports) => {
   var node_process = __require("process");
   var cst = require_cst();
@@ -6909,7 +6893,7 @@ var require_parser = __commonJS((exports) => {
   exports.Parser = Parser;
 });
 
-// node_modules/yaml/dist/public-api.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/public-api.js
 var require_public_api = __commonJS((exports) => {
   var composer = require_composer();
   var Document = require_Document();
@@ -7003,179 +6987,107 @@ var require_public_api = __commonJS((exports) => {
   exports.stringify = stringify;
 });
 
-// node_modules/@tonaljs/pitch/dist/index.js
-var require_dist = __commonJS((exports, module) => {
-  var __defProp2 = Object.defineProperty;
-  var __getOwnPropDesc2 = Object.getOwnPropertyDescriptor;
-  var __getOwnPropNames2 = Object.getOwnPropertyNames;
-  var __hasOwnProp2 = Object.prototype.hasOwnProperty;
-  var __export2 = (target, all2) => {
-    for (var name in all2)
-      __defProp2(target, name, { get: all2[name], enumerable: true });
-  };
-  var __copyProps = (to, from, except, desc) => {
-    if (from && typeof from === "object" || typeof from === "function") {
-      for (let key of __getOwnPropNames2(from))
-        if (!__hasOwnProp2.call(to, key) && key !== except)
-          __defProp2(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc2(from, key)) || desc.enumerable });
-    }
-    return to;
-  };
-  var __toCommonJS2 = (mod) => __copyProps(__defProp2({}, "__esModule", { value: true }), mod);
-  var pitch_exports = {};
-  __export2(pitch_exports, {
-    chroma: () => chroma,
-    coordinates: () => coordinates,
-    height: () => height,
-    isNamedPitch: () => isNamedPitch,
-    isPitch: () => isPitch,
-    midi: () => midi,
-    pitch: () => pitch
-  });
-  module.exports = __toCommonJS2(pitch_exports);
+// ../../plugins/vocaloid-cli/node_modules/@tonaljs/pitch/dist/index.js
+var require_dist = __commonJS((exports) => {
+  Object.defineProperty(exports, Symbol.toStringTag, { value: "Module" });
   function isNamedPitch(src) {
     return src !== null && typeof src === "object" && "name" in src && typeof src.name === "string" ? true : false;
   }
-  var SIZES = [0, 2, 4, 5, 7, 9, 11];
-  var chroma = ({ step, alt }) => (SIZES[step] + alt + 120) % 12;
-  var height = ({ step, alt, oct, dir = 1 }) => dir * (SIZES[step] + alt + 12 * (oct === undefined ? -100 : oct));
+  var SIZES = [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+  ];
+  var chroma = (pitch2) => isPitch(pitch2) ? (SIZES[pitch2.step] + pitch2.alt + 120) % 12 : NaN;
+  var height = (pitch2) => {
+    if (!isPitch(pitch2))
+      return NaN;
+    const { step, alt, oct, dir = 1 } = pitch2;
+    return dir * (SIZES[step] + alt + 12 * (oct === undefined ? -100 : oct));
+  };
   var midi = (pitch2) => {
+    if (!isPitch(pitch2))
+      return null;
     const h = height(pitch2);
     return pitch2.oct !== undefined && h >= -12 && h <= 115 ? h + 12 : null;
   };
   function isPitch(pitch2) {
     return pitch2 !== null && typeof pitch2 === "object" && "step" in pitch2 && typeof pitch2.step === "number" && "alt" in pitch2 && typeof pitch2.alt === "number" && !isNaN(pitch2.step) && !isNaN(pitch2.alt) ? true : false;
   }
-  var FIFTHS = [0, 2, 4, -1, 1, 3, 5];
+  var FIFTHS = [
+    0,
+    2,
+    4,
+    -1,
+    1,
+    3,
+    5
+  ];
   var STEPS_TO_OCTS = FIFTHS.map((fifths) => Math.floor(fifths * 7 / 12));
   function coordinates(pitch2) {
+    if (!isPitch(pitch2))
+      return [NaN];
     const { step, alt, oct, dir = 1 } = pitch2;
     const f = FIFTHS[step] + 7 * alt;
-    if (oct === undefined) {
+    if (oct === undefined)
       return [dir * f];
-    }
     const o = oct - STEPS_TO_OCTS[step] - 4 * alt;
     return [dir * f, dir * o];
   }
-  var FIFTHS_TO_STEPS = [3, 0, 4, 1, 5, 2, 6];
+  var FIFTHS_TO_STEPS = [
+    3,
+    0,
+    4,
+    1,
+    5,
+    2,
+    6
+  ];
   function pitch(coord) {
+    if (!Array.isArray(coord))
+      return {
+        step: NaN,
+        alt: NaN
+      };
     const [f, o, dir] = coord;
     const step = FIFTHS_TO_STEPS[unaltered(f)];
     const alt = Math.floor((f + 1) / 7);
-    if (o === undefined) {
-      return { step, alt, dir };
-    }
-    const oct = o + 4 * alt + STEPS_TO_OCTS[step];
-    return { step, alt, oct, dir };
+    if (o === undefined)
+      return {
+        step,
+        alt,
+        dir
+      };
+    return {
+      step,
+      alt,
+      oct: o + 4 * alt + STEPS_TO_OCTS[step],
+      dir
+    };
   }
   function unaltered(f) {
     const i = (f + 1) % 7;
     return i < 0 ? 7 + i : i;
   }
+  exports.chroma = chroma;
+  exports.coordinates = coordinates;
+  exports.height = height;
+  exports.isNamedPitch = isNamedPitch;
+  exports.isPitch = isPitch;
+  exports.midi = midi;
+  exports.pitch = pitch;
 });
 
-// node_modules/@tonaljs/pitch-interval/dist/index.mjs
-var exports_dist = {};
-__export(exports_dist, {
-  tokenizeInterval: () => tokenizeInterval,
-  interval: () => interval,
-  coordToInterval: () => coordToInterval
-});
-function tokenizeInterval(str) {
-  const m = REGEX.exec(`${str}`);
-  if (m === null)
-    return ["", ""];
-  return m[1] ? [m[1], m[2]] : [m[4], m[3]];
-}
-function interval(src) {
-  return typeof src === "string" ? cached(src) : import_pitch.isPitch(src) ? interval(pitchName2(src)) : import_pitch.isNamedPitch(src) ? interval(src.name) : NoInterval;
-}
-function cached(src) {
-  let value = cache.get(src);
-  if (!value) {
-    value = parse(src);
-    if (!value.empty)
-      cache.set(src, value);
-  }
-  return value;
-}
-function parse(str) {
-  const tokens = tokenizeInterval(str);
-  if (tokens[0] === "")
-    return NoInterval;
-  const num = +tokens[0];
-  const q = tokens[1];
-  const step = (Math.abs(num) - 1) % 7;
-  const t = TYPES[step];
-  if (t === "M" && q === "P")
-    return NoInterval;
-  const type = t === "M" ? "majorable" : "perfectable";
-  const name = "" + num + q;
-  const dir = num < 0 ? -1 : 1;
-  const simple = num === 8 || num === -8 ? num : dir * (step + 1);
-  const alt = qToAlt(type, q);
-  const oct = Math.floor((Math.abs(num) - 1) / 7);
-  return {
-    empty: false,
-    name,
-    num,
-    q,
-    step,
-    alt,
-    dir,
-    type,
-    simple,
-    semitones: dir * (SIZES[step] + alt + 12 * oct),
-    chroma: (dir * (SIZES[step] + alt) % 12 + 12) % 12,
-    coord: import_pitch.coordinates({
-      step,
-      alt,
-      oct,
-      dir
-    }),
-    oct
-  };
-}
-function coordToInterval(coord, forceDescending) {
-  const [f, o = 0] = coord;
-  const isDescending = f * 7 + o * 12 < 0;
-  return interval(import_pitch.pitch(forceDescending || isDescending ? [
-    -f,
-    -o,
-    -1
-  ] : [
-    f,
-    o,
-    1
-  ]));
-}
-function qToAlt(type, q) {
-  return q === "M" && type === "majorable" || q === "P" && type === "perfectable" ? 0 : q === "m" && type === "majorable" ? -1 : /^A+$/.test(q) ? q.length : /^d+$/.test(q) ? -1 * (type === "perfectable" ? q.length : q.length + 1) : 0;
-}
-function pitchName2(props) {
-  const { step, alt, oct = 0, dir } = props;
-  if (!dir)
-    return "";
-  const calcNum = step + 1 + 7 * oct;
-  const num = calcNum === 0 ? step + 1 : calcNum;
-  const d = dir < 0 ? "-" : "";
-  const type = TYPES[step] === "M" ? "majorable" : "perfectable";
-  return d + num + altToQ(type, alt);
-}
-function altToQ(type, alt) {
-  if (alt === 0)
-    return type === "majorable" ? "M" : "P";
-  else if (alt === -1 && type === "majorable")
-    return "m";
-  else if (alt > 0)
-    return fillStr("A", alt);
-  else
-    return fillStr("d", type === "perfectable" ? alt : alt + 1);
-}
-var import_pitch, fillStr = (s, n) => Array(Math.abs(n) + 1).join(s), NoInterval, REGEX, cache, SIZES, TYPES = "PMMPPMM";
-var init_dist = __esm(() => {
-  import_pitch = __toESM(require_dist(), 1);
-  NoInterval = Object.freeze({
+// ../../plugins/vocaloid-cli/node_modules/@tonaljs/pitch-interval/dist/index.js
+var require_dist2 = __commonJS((exports) => {
+  Object.defineProperty(exports, Symbol.toStringTag, { value: "Module" });
+  var _tonaljs_pitch = require_dist();
+  var fillStr = (s, n) => Array(Math.abs(n) + 1).join(s);
+  var NoInterval = Object.freeze({
     empty: true,
     name: "",
     num: NaN,
@@ -7190,9 +7102,31 @@ var init_dist = __esm(() => {
     coord: [],
     oct: NaN
   });
-  REGEX = /* @__PURE__ */ new RegExp("^(?:([-+]?\\d+)(d{1,4}|m|M|P|A{1,4})|(AA|A|P|M|m|d|dd)([-+]?\\d+))$");
-  cache = /* @__PURE__ */ new Map;
-  SIZES = [
+  var REGEX = /* @__PURE__ */ new RegExp("^(?:([-+]?\\d+)(d+|m|M|P|A+)|(A+|P|M|m|d+)([-+]?\\d+)|([-+])(A+|P|M|m|d+)(\\d+))$");
+  function tokenizeInterval(str) {
+    const m = REGEX.exec(`${str}`);
+    if (m === null)
+      return ["", ""];
+    if (m[1])
+      return [m[1], m[2]];
+    if (m[3])
+      return [m[4], m[3]];
+    return [m[5] + m[7], m[6]];
+  }
+  var cache = /* @__PURE__ */ new Map;
+  function interval(src) {
+    return typeof src === "string" ? cached(src) : (0, _tonaljs_pitch.isPitch)(src) ? interval(pitchName2(src)) : (0, _tonaljs_pitch.isNamedPitch)(src) ? interval(src.name) : NoInterval;
+  }
+  function cached(src) {
+    let value = cache.get(src);
+    if (!value) {
+      value = parse(src);
+      if (!value.empty)
+        cache.set(src, value);
+    }
+    return value;
+  }
+  var SIZES = [
     0,
     2,
     4,
@@ -7201,84 +7135,97 @@ var init_dist = __esm(() => {
     9,
     11
   ];
+  var TYPES = "PMMPPMM";
+  function parse(str) {
+    const tokens = tokenizeInterval(str);
+    if (tokens[0] === "")
+      return NoInterval;
+    const num = +tokens[0];
+    if (num === 0)
+      return NoInterval;
+    const q = tokens[1];
+    const step = (Math.abs(num) - 1) % 7;
+    const t = TYPES[step];
+    if (t === "M" ? q === "P" : q === "M" || q === "m")
+      return NoInterval;
+    const type = t === "M" ? "majorable" : "perfectable";
+    const name = "" + num + q;
+    const dir = num < 0 ? -1 : 1;
+    const simple = dir * (step === 0 && Math.abs(num) > 1 ? 8 : step + 1);
+    const alt = qToAlt(type, q);
+    const oct = Math.floor((Math.abs(num) - 1) / 7);
+    return {
+      empty: false,
+      name,
+      num,
+      q,
+      step,
+      alt,
+      dir,
+      type,
+      simple,
+      semitones: dir * (SIZES[step] + alt + 12 * oct),
+      chroma: (dir * (SIZES[step] + alt) % 12 + 12) % 12,
+      coord: (0, _tonaljs_pitch.coordinates)({
+        step,
+        alt,
+        oct,
+        dir
+      }),
+      oct
+    };
+  }
+  function coordToInterval(coord, forceDescending) {
+    if (!Array.isArray(coord))
+      return NoInterval;
+    const [f, o = 0] = coord;
+    const steps = f * 4 + o * 7;
+    const isDescending = steps < 0 || steps === 0 && f * 7 + o * 12 < 0;
+    const ivl = forceDescending || isDescending ? [
+      -f,
+      -o,
+      -1
+    ] : [
+      f,
+      o,
+      1
+    ];
+    return interval((0, _tonaljs_pitch.pitch)(ivl));
+  }
+  function qToAlt(type, q) {
+    return q === "M" && type === "majorable" || q === "P" && type === "perfectable" ? 0 : q === "m" && type === "majorable" ? -1 : /^A+$/.test(q) ? q.length : /^d+$/.test(q) ? -1 * (type === "perfectable" ? q.length : q.length + 1) : 0;
+  }
+  function pitchName2(props) {
+    const { step, alt, oct = 0, dir } = props;
+    if (!dir)
+      return "";
+    const calcNum = step + 1 + 7 * oct;
+    const num = calcNum === 0 ? step + 1 : calcNum;
+    const d = dir < 0 ? "-" : "";
+    const type = TYPES[step] === "M" ? "majorable" : "perfectable";
+    return d + num + altToQ(type, alt);
+  }
+  function altToQ(type, alt) {
+    if (alt === 0)
+      return type === "majorable" ? "M" : "P";
+    else if (alt === -1 && type === "majorable")
+      return "m";
+    else if (alt > 0)
+      return fillStr("A", alt);
+    else
+      return fillStr("d", type === "perfectable" ? alt : alt + 1);
+  }
+  exports.coordToInterval = coordToInterval;
+  exports.interval = interval;
+  exports.tokenizeInterval = tokenizeInterval;
 });
 
-// node_modules/@tonaljs/pitch-note/dist/index.mjs
-function note(src) {
-  const stringSrc = JSON.stringify(src);
-  const cached2 = cache2.get(stringSrc);
-  if (cached2)
-    return cached2;
-  const value = typeof src === "string" ? parse2(src) : import_pitch2.isPitch(src) ? note(pitchName3(src)) : import_pitch2.isNamedPitch(src) ? note(src.name) : NoNote;
-  if (!value.empty)
-    cache2.set(stringSrc, value);
-  return value;
-}
-function tokenizeNote(str) {
-  const m = REGEX2.exec(str);
-  return m ? [
-    m[1].toUpperCase(),
-    m[2].replace(/x/g, "##"),
-    m[3],
-    m[4]
-  ] : [
-    "",
-    "",
-    "",
-    ""
-  ];
-}
-function coordToNote(noteCoord) {
-  return note(import_pitch2.pitch(noteCoord));
-}
-function parse2(noteName) {
-  const tokens = tokenizeNote(noteName);
-  if (tokens[0] === "" || tokens[3] !== "")
-    return NoNote;
-  const letter = tokens[0];
-  const acc = tokens[1];
-  const octStr = tokens[2];
-  const step = (letter.charCodeAt(0) + 3) % 7;
-  const alt = accToAlt(acc);
-  const oct = octStr.length ? +octStr : undefined;
-  const coord = import_pitch2.coordinates({
-    step,
-    alt,
-    oct
-  });
-  const name = letter + acc + octStr;
-  const pc = letter + acc;
-  const chroma = (SEMI[step] + alt + 120) % 12;
-  const height = oct === undefined ? mod(SEMI[step] + alt, 12) - 1188 : SEMI[step] + alt + 12 * (oct + 1);
-  const midi = height >= 0 && height <= 127 ? height : null;
-  return {
-    empty: false,
-    acc,
-    alt,
-    chroma,
-    coord,
-    freq: oct === undefined ? null : Math.pow(2, (height - 69) / 12) * 440,
-    height,
-    letter,
-    midi,
-    name,
-    oct,
-    pc,
-    step
-  };
-}
-function pitchName3(props) {
-  const { step, alt, oct } = props;
-  const letter = stepToLetter(step);
-  if (!letter)
-    return "";
-  const pc = letter + altToAcc(alt);
-  return oct || oct === 0 ? pc + oct : pc;
-}
-var import_pitch2, fillStr2 = (s, n) => Array(Math.abs(n) + 1).join(s), NoNote, cache2, stepToLetter = (step) => "CDEFGAB".charAt(step), altToAcc = (alt) => alt < 0 ? fillStr2("b", -alt) : fillStr2("#", alt), accToAlt = (acc) => acc[0] === "b" ? -acc.length : acc.length, REGEX2, mod = (n, m) => (n % m + m) % m, SEMI;
-var init_dist2 = __esm(() => {
-  import_pitch2 = __toESM(require_dist(), 1);
-  NoNote = Object.freeze({
+// ../../plugins/vocaloid-cli/node_modules/@tonaljs/pitch-note/dist/index.js
+var require_dist3 = __commonJS((exports) => {
+  Object.defineProperty(exports, Symbol.toStringTag, { value: "Module" });
+  var _tonaljs_pitch = require_dist();
+  var fillStr = (s, n) => Array(Math.abs(n) + 1).join(s);
+  var NoNote = Object.freeze({
     empty: true,
     name: "",
     letter: "",
@@ -7292,9 +7239,40 @@ var init_dist2 = __esm(() => {
     midi: null,
     freq: null
   });
-  cache2 = /* @__PURE__ */ new Map;
-  REGEX2 = /^([a-gA-G]?)(#{1,}|b{1,}|x{1,}|)(-?\d*)\s*(.*)$/;
-  SEMI = [
+  var cache = /* @__PURE__ */ new Map;
+  var stepToLetter = (step) => "CDEFGAB".charAt(step);
+  var altToAcc = (alt) => !Number.isInteger(alt) ? "" : alt < 0 ? fillStr("b", -alt) : fillStr("#", alt);
+  var accToAlt = (acc) => typeof acc !== "string" ? 0 : acc[0] === "b" ? -acc.length : acc.length;
+  function note(src) {
+    const stringSrc = JSON.stringify(src);
+    const cached = cache.get(stringSrc);
+    if (cached)
+      return cached;
+    const value = typeof src === "string" ? parse(src) : (0, _tonaljs_pitch.isPitch)(src) ? note(pitchName2(src)) : (0, _tonaljs_pitch.isNamedPitch)(src) ? note(src.name) : NoNote;
+    if (!value.empty)
+      cache.set(stringSrc, value);
+    return value;
+  }
+  var REGEX = /^([a-gA-G]?)(#{1,}|b{1,}|x{1,}|)(-?\d+|)\s*(.*)$/;
+  function tokenizeNote(str) {
+    const m = REGEX.exec(str);
+    return m ? [
+      m[1].toUpperCase(),
+      m[2].replace(/x/g, "##"),
+      m[3],
+      m[4]
+    ] : [
+      "",
+      "",
+      "",
+      ""
+    ];
+  }
+  function coordToNote(noteCoord) {
+    return note((0, _tonaljs_pitch.pitch)(noteCoord));
+  }
+  var mod = (n, m) => (n % m + m) % m;
+  var SEMI = [
     0,
     2,
     4,
@@ -7303,102 +7281,222 @@ var init_dist2 = __esm(() => {
     9,
     11
   ];
-});
-
-// node_modules/@tonaljs/pitch-distance/dist/index.mjs
-var exports_dist2 = {};
-__export(exports_dist2, {
-  transpose: () => transpose,
-  tonicIntervalsTransposer: () => tonicIntervalsTransposer,
-  distance: () => distance
-});
-function transpose(noteName, intervalName) {
-  const note$1 = note(noteName);
-  const intervalCoord = Array.isArray(intervalName) ? intervalName : interval(intervalName).coord;
-  if (note$1.empty || !intervalCoord || intervalCoord.length < 2)
-    return "";
-  const noteCoord = note$1.coord;
-  return coordToNote(noteCoord.length === 1 ? [noteCoord[0] + intervalCoord[0]] : [noteCoord[0] + intervalCoord[0], noteCoord[1] + intervalCoord[1]]).name;
-}
-function tonicIntervalsTransposer(intervals, tonic) {
-  const len = intervals.length;
-  return (normalized) => {
-    if (!tonic)
+  function parse(noteName) {
+    const tokens = tokenizeNote(noteName);
+    if (tokens[0] === "" || tokens[3] !== "")
+      return NoNote;
+    const letter = tokens[0];
+    const acc = tokens[1];
+    const octStr = tokens[2];
+    const step = (letter.charCodeAt(0) + 3) % 7;
+    const alt = accToAlt(acc);
+    const oct = octStr.length ? Number(octStr) || 0 : undefined;
+    const coord = (0, _tonaljs_pitch.coordinates)({
+      step,
+      alt,
+      oct
+    });
+    const name = pitchName2({
+      step,
+      alt,
+      oct
+    });
+    const pc = letter + acc;
+    const chroma = (SEMI[step] + alt + 120) % 12;
+    const height = oct === undefined ? mod(SEMI[step] + alt, 12) - 1188 : SEMI[step] + alt + 12 * (oct + 1);
+    const midi = height >= 0 && height <= 127 ? height : null;
+    return {
+      empty: false,
+      acc,
+      alt,
+      chroma,
+      coord,
+      freq: oct === undefined ? null : Math.pow(2, (height - 69) / 12) * 440,
+      height,
+      letter,
+      midi,
+      name,
+      oct,
+      pc,
+      step
+    };
+  }
+  function pitchName2(props) {
+    const { step, alt, oct } = props;
+    const letter = stepToLetter(step);
+    if (!letter)
       return "";
-    const index = normalized < 0 ? (len - -normalized % len) % len : normalized % len;
-    return transpose(transpose(tonic, [0, Math.floor(normalized / len)]), intervals[index]);
-  };
-}
-function distance(fromNote, toNote) {
-  const from = note(fromNote);
-  const to = note(toNote);
-  if (from.empty || to.empty)
-    return "";
-  const fcoord = from.coord;
-  const tcoord = to.coord;
-  const fifths = tcoord[0] - fcoord[0];
-  const octs = fcoord.length === 2 && tcoord.length === 2 ? tcoord[1] - fcoord[1] : -Math.floor(fifths * 7 / 12);
-  const forceDescending = to.height === from.height && to.midi !== null && from.oct === to.oct && from.step > to.step;
-  return coordToInterval([fifths, octs], forceDescending).name;
-}
-var init_dist3 = __esm(() => {
-  init_dist();
-  init_dist2();
+    const pc = letter + altToAcc(alt);
+    return oct || oct === 0 ? pc + oct : pc;
+  }
+  exports.accToAlt = accToAlt;
+  exports.altToAcc = altToAcc;
+  exports.coordToNote = coordToNote;
+  exports.note = note;
+  exports.stepToLetter = stepToLetter;
+  exports.tokenizeNote = tokenizeNote;
 });
 
-// node_modules/@tonaljs/collection/dist/index.js
-var require_dist2 = __commonJS((exports, module) => {
-  var __defProp2 = Object.defineProperty;
-  var __getOwnPropDesc2 = Object.getOwnPropertyDescriptor;
-  var __getOwnPropNames2 = Object.getOwnPropertyNames;
-  var __hasOwnProp2 = Object.prototype.hasOwnProperty;
-  var __export2 = (target, all2) => {
-    for (var name in all2)
-      __defProp2(target, name, { get: all2[name], enumerable: true });
-  };
-  var __copyProps = (to, from, except, desc) => {
-    if (from && typeof from === "object" || typeof from === "function") {
-      for (let key of __getOwnPropNames2(from))
-        if (!__hasOwnProp2.call(to, key) && key !== except)
-          __defProp2(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc2(from, key)) || desc.enumerable });
-    }
-    return to;
-  };
-  var __toCommonJS2 = (mod2) => __copyProps(__defProp2({}, "__esModule", { value: true }), mod2);
-  var collection_exports = {};
-  __export2(collection_exports, {
-    compact: () => compact2,
-    default: () => collection_default,
-    permutations: () => permutations2,
-    range: () => range2,
-    rotate: () => rotate2,
-    shuffle: () => shuffle2
+// ../../plugins/vocaloid-cli/node_modules/@tonaljs/pitch-distance/dist/index.js
+var require_dist4 = __commonJS((exports) => {
+  Object.defineProperty(exports, Symbol.toStringTag, { value: "Module" });
+  var _tonaljs_pitch = require_dist();
+  var _tonaljs_pitch_interval = require_dist2();
+  var _tonaljs_pitch_note = require_dist3();
+  function transpose(noteName, intervalName) {
+    const note = (0, _tonaljs_pitch_note.note)(noteName);
+    const intervalCoord = Array.isArray(intervalName) ? intervalName : (0, _tonaljs_pitch_interval.interval)(intervalName).coord;
+    if (note.empty || !intervalCoord || intervalCoord.length < 2)
+      return "";
+    const noteCoord = note.coord;
+    const tr = noteCoord.length === 1 ? [noteCoord[0] + intervalCoord[0]] : [noteCoord[0] + intervalCoord[0], noteCoord[1] + intervalCoord[1]];
+    return (0, _tonaljs_pitch_note.coordToNote)(tr).name;
+  }
+  function tonicIntervalsTransposer(intervals, tonic) {
+    if (!Array.isArray(intervals))
+      return (_normalized) => "";
+    const len = intervals.length;
+    return (normalized) => {
+      if (!tonic)
+        return "";
+      const index = normalized < 0 ? (len - -normalized % len) % len : normalized % len;
+      return transpose(transpose(tonic, [0, Math.floor(normalized / len)]), intervals[index]);
+    };
+  }
+  function distance(fromNote, toNote) {
+    const from = (0, _tonaljs_pitch_note.note)(fromNote);
+    const to = (0, _tonaljs_pitch_note.note)(toNote);
+    if (from.empty || to.empty)
+      return "";
+    const fcoord = from.coord;
+    const tcoord = to.coord;
+    const fifths = tcoord[0] - fcoord[0];
+    if (fcoord.length === 2 && tcoord.length === 2)
+      return (0, _tonaljs_pitch_interval.coordToInterval)([fifths, tcoord[1] - fcoord[1]]).name;
+    const octs = -Math.floor(fifths * 4 / 7);
+    return (0, _tonaljs_pitch_interval.interval)((0, _tonaljs_pitch.pitch)([
+      fifths,
+      octs,
+      1
+    ])).name;
+  }
+  exports.distance = distance;
+  exports.tonicIntervalsTransposer = tonicIntervalsTransposer;
+  exports.transpose = transpose;
+});
+
+// ../../plugins/vocaloid-cli/node_modules/@tonaljs/abc-notation/dist/index.js
+var require_dist5 = __commonJS((exports) => {
+  Object.defineProperties(exports, {
+    __esModule: { value: true },
+    [Symbol.toStringTag]: { value: "Module" }
   });
-  module.exports = __toCommonJS2(collection_exports);
-  function ascR2(b, n) {
+  var _tonaljs_pitch_distance = require_dist4();
+  var _tonaljs_pitch_note = require_dist3();
+  var fillStr = (character, times) => Array(times + 1).join(character);
+  var REGEX = /^(_{1,}|=|\^{1,}|)([abcdefgABCDEFG])([,']*)$/;
+  function tokenize(str) {
+    const m = REGEX.exec(str);
+    if (!m)
+      return [
+        "",
+        "",
+        ""
+      ];
+    return [
+      m[1],
+      m[2],
+      m[3]
+    ];
+  }
+  function abcToScientificNotation(str) {
+    const [acc, letter, oct] = tokenize(str);
+    if (letter === "")
+      return "";
+    let o = 4;
+    for (let i = 0;i < oct.length; i++)
+      o += oct.charAt(i) === "," ? -1 : 1;
+    const a = acc[0] === "_" ? acc.replace(/_/g, "b") : acc[0] === "^" ? acc.replace(/\^/g, "#") : "";
+    return letter.charCodeAt(0) > 96 ? letter.toUpperCase() + a + (o + 1) : letter + a + o;
+  }
+  function scientificToAbcNotation(str) {
+    const n = (0, _tonaljs_pitch_note.note)(str);
+    if (n.empty || !n.oct && n.oct !== 0)
+      return "";
+    const { letter, acc, oct } = n;
+    const a = acc[0] === "b" ? acc.replace(/b/g, "_") : acc.replace(/#/g, "^");
+    const l = oct > 4 ? letter.toLowerCase() : letter;
+    const o = oct === 5 ? "" : oct > 4 ? fillStr("'", oct - 5) : fillStr(",", 4 - oct);
+    return a + l + o;
+  }
+  function transpose(note, interval) {
+    return scientificToAbcNotation((0, _tonaljs_pitch_distance.transpose)(abcToScientificNotation(note), interval));
+  }
+  function distance(from, to) {
+    return (0, _tonaljs_pitch_distance.distance)(abcToScientificNotation(from), abcToScientificNotation(to));
+  }
+  var abc_notation_default = {
+    abcToScientificNotation,
+    scientificToAbcNotation,
+    tokenize,
+    transpose,
+    distance
+  };
+  exports.abcToScientificNotation = abcToScientificNotation;
+  exports.default = abc_notation_default;
+  exports.distance = distance;
+  exports.scientificToAbcNotation = scientificToAbcNotation;
+  exports.tokenize = tokenize;
+  exports.transpose = transpose;
+});
+
+// ../../plugins/vocaloid-cli/node_modules/@tonaljs/array/dist/index.js
+var require_dist6 = __commonJS((exports) => {
+  Object.defineProperty(exports, Symbol.toStringTag, { value: "Module" });
+  var _tonaljs_pitch_note = require_dist3();
+  function ascR(b, n) {
     const a = [];
     for (;n--; a[n] = n + b)
       ;
     return a;
   }
-  function descR2(b, n) {
+  function descR(b, n) {
     const a = [];
     for (;n--; a[n] = b - n)
       ;
     return a;
   }
-  function range2(from, to) {
-    return from < to ? ascR2(from, to - from + 1) : descR2(from, from - to + 1);
+  function range(from, to) {
+    if (!isFinite(from) || !isFinite(to))
+      return [];
+    const n = Math.floor(Math.abs(to - from)) + 1;
+    return from < to ? ascR(from, n) : descR(from, n);
   }
-  function rotate2(times, arr) {
+  function rotate(times, arr) {
+    if (!Array.isArray(arr))
+      return [];
     const len = arr.length;
     const n = (times % len + len) % len;
     return arr.slice(n, len).concat(arr.slice(0, n));
   }
-  function compact2(arr) {
+  function compact(arr) {
+    if (!Array.isArray(arr))
+      return [];
     return arr.filter((n) => n === 0 || n);
   }
-  function shuffle2(arr, rnd = Math.random) {
+  function sortedNoteNames(notes) {
+    if (!Array.isArray(notes))
+      return [];
+    return notes.map((n) => (0, _tonaljs_pitch_note.note)(n)).filter((n) => !n.empty).sort((a, b) => a.height - b.height).map((n) => n.name);
+  }
+  function sortedUniqNoteNames(arr) {
+    return sortedNoteNames(arr).filter((n, i, a) => i === 0 || n !== a[i - 1]);
+  }
+  function shuffle(arr, rnd = Math.random) {
+    if (!Array.isArray(arr))
+      return [];
+    if (typeof rnd !== "function")
+      rnd = Math.random;
     let i;
     let t;
     let m = arr.length;
@@ -7410,11 +7508,86 @@ var require_dist2 = __commonJS((exports, module) => {
     }
     return arr;
   }
-  function permutations2(arr) {
-    if (arr.length === 0) {
+  function permutations(arr) {
+    if (!Array.isArray(arr))
+      return [];
+    if (arr.length === 0)
       return [[]];
+    return permutations(arr.slice(1)).reduce((acc, perm) => {
+      return acc.concat(arr.map((e, pos) => {
+        const newPerm = perm.slice();
+        newPerm.splice(pos, 0, arr[0]);
+        return newPerm;
+      }));
+    }, []);
+  }
+  exports.compact = compact;
+  exports.permutations = permutations;
+  exports.range = range;
+  exports.rotate = rotate;
+  exports.shuffle = shuffle;
+  exports.sortedNoteNames = sortedNoteNames;
+  exports.sortedUniqNoteNames = sortedUniqNoteNames;
+});
+
+// ../../plugins/vocaloid-cli/node_modules/@tonaljs/collection/dist/index.js
+var require_dist7 = __commonJS((exports) => {
+  Object.defineProperties(exports, {
+    __esModule: { value: true },
+    [Symbol.toStringTag]: { value: "Module" }
+  });
+  function ascR(b, n) {
+    const a = [];
+    for (;n--; a[n] = n + b)
+      ;
+    return a;
+  }
+  function descR(b, n) {
+    const a = [];
+    for (;n--; a[n] = b - n)
+      ;
+    return a;
+  }
+  function range(from, to) {
+    if (!isFinite(from) || !isFinite(to))
+      return [];
+    const n = Math.floor(Math.abs(to - from)) + 1;
+    return from < to ? ascR(from, n) : descR(from, n);
+  }
+  function rotate(times, arr) {
+    if (!Array.isArray(arr))
+      return [];
+    const len = arr.length;
+    const n = (times % len + len) % len;
+    return arr.slice(n, len).concat(arr.slice(0, n));
+  }
+  function compact(arr) {
+    if (!Array.isArray(arr))
+      return [];
+    return arr.filter((n) => n === 0 || n);
+  }
+  function shuffle(arr, rnd = Math.random) {
+    if (!Array.isArray(arr))
+      return [];
+    if (typeof rnd !== "function")
+      rnd = Math.random;
+    let i;
+    let t;
+    let m = arr.length;
+    while (m) {
+      i = Math.floor(rnd() * m--);
+      t = arr[m];
+      arr[m] = arr[i];
+      arr[i] = t;
     }
-    return permutations2(arr.slice(1)).reduce((acc, perm) => {
+    return arr;
+  }
+  function permutations(arr) {
+    if (!Array.isArray(arr))
+      return [];
+    if (arr.length === 0)
+      return [[]];
+    return permutations(arr.slice(1)).reduce((acc, perm) => {
       return acc.concat(arr.map((e, pos) => {
         const newPerm = perm.slice();
         newPerm.splice(pos, 0, arr[0]);
@@ -7423,76 +7596,1215 @@ var require_dist2 = __commonJS((exports, module) => {
     }, []);
   }
   var collection_default = {
-    compact: compact2,
-    permutations: permutations2,
-    range: range2,
-    rotate: rotate2,
-    shuffle: shuffle2
+    compact,
+    permutations,
+    range,
+    rotate,
+    shuffle
   };
+  exports.compact = compact;
+  exports.default = collection_default;
+  exports.permutations = permutations;
+  exports.range = range;
+  exports.rotate = rotate;
+  exports.shuffle = shuffle;
 });
 
-// node_modules/@tonaljs/interval/dist/index.js
-var require_dist3 = __commonJS((exports, module) => {
-  var __defProp2 = Object.defineProperty;
-  var __getOwnPropDesc2 = Object.getOwnPropertyDescriptor;
-  var __getOwnPropNames2 = Object.getOwnPropertyNames;
-  var __hasOwnProp2 = Object.prototype.hasOwnProperty;
-  var __export2 = (target, all3) => {
-    for (var name2 in all3)
-      __defProp2(target, name2, { get: all3[name2], enumerable: true });
-  };
-  var __copyProps = (to, from, except, desc) => {
-    if (from && typeof from === "object" || typeof from === "function") {
-      for (let key of __getOwnPropNames2(from))
-        if (!__hasOwnProp2.call(to, key) && key !== except)
-          __defProp2(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc2(from, key)) || desc.enumerable });
-    }
-    return to;
-  };
-  var __toCommonJS2 = (mod2) => __copyProps(__defProp2({}, "__esModule", { value: true }), mod2);
-  var interval_exports = {};
-  __export2(interval_exports, {
-    add: () => add2,
-    addTo: () => addTo,
-    default: () => interval_default,
-    distance: () => distance3,
-    fromSemitones: () => fromSemitones,
-    get: () => get3,
-    invert: () => invert,
-    name: () => name,
-    names: () => names2,
-    num: () => num2,
-    quality: () => quality,
-    semitones: () => semitones,
-    simplify: () => simplify,
-    subtract: () => subtract,
-    transposeFifths: () => transposeFifths
+// ../../plugins/vocaloid-cli/node_modules/@tonaljs/pcset/dist/index.js
+var require_dist8 = __commonJS((exports) => {
+  Object.defineProperties(exports, {
+    __esModule: { value: true },
+    [Symbol.toStringTag]: { value: "Module" }
   });
-  module.exports = __toCommonJS2(interval_exports);
-  var import_pitch_distance3 = (init_dist3(), __toCommonJS(exports_dist2));
-  var import_pitch_interval3 = (init_dist(), __toCommonJS(exports_dist));
-  function names2() {
+  var _tonaljs_collection = require_dist7();
+  var _tonaljs_pitch_distance = require_dist4();
+  var _tonaljs_pitch_interval = require_dist2();
+  var _tonaljs_pitch_note = require_dist3();
+  var EmptyPcset = {
+    empty: true,
+    name: "",
+    setNum: 0,
+    chroma: "000000000000",
+    normalized: "000000000000",
+    intervals: []
+  };
+  var setNumToChroma = (num2) => Number(num2).toString(2).padStart(12, "0");
+  var chromaToNumber = (chroma2) => parseInt(chroma2, 2);
+  var REGEX = /^[01]{12}$/;
+  function isChroma(set) {
+    return REGEX.test(set);
+  }
+  var isPcsetNum = (set) => Number.isInteger(set) && set >= 0 && set <= 4095;
+  var isPcset = (set) => set && isChroma(set.chroma);
+  var cache = { [EmptyPcset.chroma]: EmptyPcset };
+  function get(src) {
+    const chroma2 = isChroma(src) ? src : isPcsetNum(src) ? setNumToChroma(src) : Array.isArray(src) ? listToChroma(src) : isPcset(src) ? src.chroma : EmptyPcset.chroma;
+    return cache[chroma2] = cache[chroma2] || chromaToPcset(chroma2);
+  }
+  var pcset = get;
+  var chroma = (set) => get(set).chroma;
+  var intervals = (set) => get(set).intervals;
+  var num = (set) => get(set).setNum;
+  var IVLS = [
+    "1P",
+    "2m",
+    "2M",
+    "3m",
+    "3M",
+    "4P",
+    "5d",
+    "5P",
+    "6m",
+    "6M",
+    "7m",
+    "7M"
+  ];
+  function chromaToIntervals(chroma2) {
+    const intervals2 = [];
+    for (let i = 0;i < 12; i++)
+      if (chroma2.charAt(i) === "1")
+        intervals2.push(IVLS[i]);
+    return intervals2;
+  }
+  function notes(set) {
+    return get(set).intervals.map((ivl) => (0, _tonaljs_pitch_distance.transpose)("C", ivl));
+  }
+  function chromas() {
+    return (0, _tonaljs_collection.range)(2048, 4095).map(setNumToChroma);
+  }
+  function modes(set, normalize = true) {
+    const binary = get(set).chroma.split("");
+    return (0, _tonaljs_collection.compact)(binary.map((_, i) => {
+      const r = (0, _tonaljs_collection.rotate)(i, binary);
+      return normalize && r[0] === "0" ? null : r.join("");
+    }));
+  }
+  function isEqual(s1, s2) {
+    return get(s1).setNum === get(s2).setNum;
+  }
+  function isSubsetOf(set) {
+    const s = get(set).setNum;
+    return (notes2) => {
+      const o = get(notes2).setNum;
+      return s !== 0 && s !== o && (o & s) === o;
+    };
+  }
+  function isSupersetOf(set) {
+    const s = get(set).setNum;
+    return (notes2) => {
+      const o = get(notes2).setNum;
+      return s !== 0 && s !== o && (o | s) === o;
+    };
+  }
+  function isNoteIncludedIn(set) {
+    const s = get(set);
+    return (noteName) => {
+      const n = (0, _tonaljs_pitch_note.note)(noteName);
+      return s && !n.empty && s.chroma.charAt(n.chroma) === "1";
+    };
+  }
+  var includes = isNoteIncludedIn;
+  function filter(set) {
+    const isIncluded = isNoteIncludedIn(set);
+    return (notes2) => {
+      return Array.isArray(notes2) ? notes2.filter(isIncluded) : [];
+    };
+  }
+  var pcset_default = {
+    get,
+    chroma,
+    num,
+    intervals,
+    chromas,
+    isSupersetOf,
+    isSubsetOf,
+    isNoteIncludedIn,
+    isEqual,
+    filter,
+    modes,
+    notes,
+    pcset
+  };
+  function rotateChroma(v) {
+    return (v << 1 | v >>> 11) & 4095;
+  }
+  function chromaToPcset(chroma2) {
+    const setNum = chromaToNumber(chroma2);
+    if (setNum === 0)
+      return EmptyPcset;
+    let normalizedNum = Infinity;
+    let r = setNum;
+    for (let i = 0;i < 12; i++) {
+      if (r >= 2048 && r < normalizedNum)
+        normalizedNum = r;
+      r = rotateChroma(r);
+    }
+    return {
+      empty: false,
+      name: "",
+      setNum,
+      chroma: chroma2,
+      normalized: setNumToChroma(normalizedNum),
+      intervals: chromaToIntervals(chroma2)
+    };
+  }
+  function listToChroma(set) {
+    if (set.length === 0)
+      return EmptyPcset.chroma;
+    let pitch;
+    const binary = [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ];
+    for (let i = 0;i < set.length; i++) {
+      pitch = (0, _tonaljs_pitch_note.note)(set[i]);
+      if (pitch.empty)
+        pitch = (0, _tonaljs_pitch_interval.interval)(set[i]);
+      if (!pitch.empty)
+        binary[pitch.chroma] = 1;
+    }
+    return binary.join("");
+  }
+  exports.EmptyPcset = EmptyPcset;
+  exports.chroma = chroma;
+  exports.chromas = chromas;
+  exports.default = pcset_default;
+  exports.filter = filter;
+  exports.get = get;
+  exports.includes = includes;
+  exports.intervals = intervals;
+  exports.isChroma = isChroma;
+  exports.isEqual = isEqual;
+  exports.isNoteIncludedIn = isNoteIncludedIn;
+  exports.isSubsetOf = isSubsetOf;
+  exports.isSupersetOf = isSupersetOf;
+  exports.modes = modes;
+  exports.notes = notes;
+  exports.num = num;
+  exports.pcset = pcset;
+});
+
+// ../../plugins/vocaloid-cli/node_modules/@tonaljs/chord-type/dist/index.js
+var require_dist9 = __commonJS((exports) => {
+  Object.defineProperties(exports, {
+    __esModule: { value: true },
+    [Symbol.toStringTag]: { value: "Module" }
+  });
+  var _tonaljs_pcset = require_dist8();
+  var _tonaljs_pitch_interval = require_dist2();
+  var CHORDS = [
+    [
+      "1P 3M 5P",
+      "major",
+      "M ^  maj"
+    ],
+    [
+      "1P 3M 5P 7M",
+      "major seventh",
+      "maj7 Δ Δ7 ma7 M7 Maj7 ^7"
+    ],
+    [
+      "1P 3M 5P 7M 9M",
+      "major ninth",
+      "maj9 Δ9 ma9 M9 Maj9 ^9"
+    ],
+    [
+      "1P 3M 5P 7M 9M 11P",
+      "major eleventh",
+      "maj11 Maj11 M11 Δ11 ma11 ^11"
+    ],
+    [
+      "1P 3M 5P 7M 9M 13M",
+      "major thirteenth",
+      "maj13 Δ13 ma13 M13 Maj13 ^13"
+    ],
+    [
+      "1P 3M 5P 6M",
+      "sixth",
+      "6 add6 add13 M6"
+    ],
+    [
+      "1P 3M 5P 6M 9M",
+      "sixth added ninth",
+      "6add9 6/9 69 M69"
+    ],
+    [
+      "1P 3M 6m 7M",
+      "major seventh flat sixth",
+      "M7b6 ^7b6"
+    ],
+    [
+      "1P 3M 5P 7M 11A",
+      "major seventh sharp eleventh",
+      "maj#4 Δ#4 Δ#11 M7#11 ^7#11 maj7#11 maj#11"
+    ],
+    [
+      "1P 3M 5P 7M 9A",
+      "major seventh sharp ninth",
+      "maj7#9 M7#9 Δ#9 ^7#9"
+    ],
+    [
+      "1P 3m 5P",
+      "minor",
+      "m min -"
+    ],
+    [
+      "1P 3m 5P 7m",
+      "minor seventh",
+      "m7 min7 mi7 -7"
+    ],
+    [
+      "1P 3m 5P 7M",
+      "minor/major seventh",
+      "mMaj7 m/ma7 m/maj7 mM7 m/M7 -Δ7 mΔ -^7 -maj7"
+    ],
+    [
+      "1P 3m 5P 6M",
+      "minor sixth",
+      "m6 -6"
+    ],
+    [
+      "1P 3m 5P 7m 9M",
+      "minor ninth",
+      "m9 -9"
+    ],
+    [
+      "1P 3m 5P 7M 9M",
+      "minor/major ninth",
+      "mM9 mMaj9 -^9"
+    ],
+    [
+      "1P 3m 5P 7m 9M 11P",
+      "minor eleventh",
+      "m11 -11"
+    ],
+    [
+      "1P 3m 5P 7m 9M 13M",
+      "minor thirteenth",
+      "m13 -13"
+    ],
+    [
+      "1P 3m 5P 7M 9M 11P",
+      "minor/major eleventh",
+      "mMaj11 mM11 -^11"
+    ],
+    [
+      "1P 3m 5P 7M 9M 13M",
+      "minor/major thirteenth",
+      "mMaj13 mM13 -^13"
+    ],
+    [
+      "1P 3m 5P 6m",
+      "minor flat sixth",
+      "mb6 -b6"
+    ],
+    [
+      "1P 3m 5P 6m 7m",
+      "minor seventh flat sixth",
+      "m7b6 -7b6"
+    ],
+    [
+      "1P 3m 5P 6m 7m 9M",
+      "minor ninth flat sixth",
+      "m9b6 -9b6"
+    ],
+    [
+      "1P 3m 5d",
+      "diminished",
+      "dim ° o"
+    ],
+    [
+      "1P 3m 5d 7d",
+      "diminished seventh",
+      "dim7 °7 o7"
+    ],
+    [
+      "1P 3m 5d 7m",
+      "half-diminished",
+      "m7b5 ø ø7 -7b5 h7 h"
+    ],
+    [
+      "1P 3M 5P 7m",
+      "dominant seventh",
+      "7 dom"
+    ],
+    [
+      "1P 3M 5P 7m 9M",
+      "dominant ninth",
+      "9"
+    ],
+    [
+      "1P 3M 5P 7m 9M 13M",
+      "dominant thirteenth",
+      "13"
+    ],
+    [
+      "1P 3M 5P 7m 11A",
+      "lydian dominant seventh",
+      "7#11 7#4"
+    ],
+    [
+      "1P 3M 5P 7m 9m",
+      "dominant flat ninth",
+      "7b9"
+    ],
+    [
+      "1P 3M 5P 7m 9A",
+      "dominant sharp ninth",
+      "7#9"
+    ],
+    [
+      "1P 3M 7m 9m",
+      "altered",
+      "alt7"
+    ],
+    [
+      "1P 4P 5P",
+      "suspended fourth",
+      "sus4 sus"
+    ],
+    [
+      "1P 2M 5P",
+      "suspended second",
+      "sus2"
+    ],
+    [
+      "1P 4P 5P 7m",
+      "suspended fourth seventh",
+      "7sus4 7sus"
+    ],
+    [
+      "1P 5P 7m 9M 11P",
+      "eleventh",
+      "11"
+    ],
+    [
+      "1P 4P 5P 7m 9m",
+      "suspended fourth flat ninth",
+      "7b9sus4 b9sus phryg 7b9sus 7susb9"
+    ],
+    [
+      "1P 5P",
+      "fifth",
+      "5"
+    ],
+    [
+      "1P 3M 5A",
+      "augmented",
+      "aug + +5 ^#5"
+    ],
+    [
+      "1P 3m 5A",
+      "minor augmented",
+      "m#5 -#5 m+"
+    ],
+    [
+      "1P 3M 5A 7M",
+      "augmented seventh",
+      "maj7#5 maj7+5 +maj7 ^7#5"
+    ],
+    [
+      "1P 3M 5P 7M 9M 11A",
+      "major sharp eleventh (lydian)",
+      "maj9#11 Δ9#11 ^9#11"
+    ],
+    [
+      "1P 2M 4P 5P",
+      "",
+      "sus24 sus4add9"
+    ],
+    [
+      "1P 3M 5A 7M 9M",
+      "",
+      "maj9#5 Maj9#5"
+    ],
+    [
+      "1P 3M 5A 7m",
+      "seventh augmented fifth",
+      "7#5 +7 7+ 7aug aug7"
+    ],
+    [
+      "1P 3M 5A 7m 9A",
+      "",
+      "7#5#9 7#9#5 7alt"
+    ],
+    [
+      "1P 3M 5A 7m 9M",
+      "",
+      "9#5 9+"
+    ],
+    [
+      "1P 3M 5A 7m 9M 11A",
+      "",
+      "9#5#11"
+    ],
+    [
+      "1P 3M 5A 7m 9m",
+      "",
+      "7#5b9 7b9#5"
+    ],
+    [
+      "1P 3M 5A 7m 9m 11A",
+      "",
+      "7#5b9#11"
+    ],
+    [
+      "1P 3M 5A 9A",
+      "",
+      "+add#9"
+    ],
+    [
+      "1P 3M 5A 9M",
+      "",
+      "M#5add9 +add9"
+    ],
+    [
+      "1P 3M 5P 6M 11A",
+      "",
+      "M6#11 6#11"
+    ],
+    [
+      "1P 3M 5P 6M 7M 9M",
+      "",
+      "M7add13"
+    ],
+    [
+      "1P 3M 5P 6M 9M 11A",
+      "",
+      "69#11"
+    ],
+    [
+      "1P 3m 5P 6M 9M",
+      "",
+      "m69 -69"
+    ],
+    [
+      "1P 3M 5P 6m 7m",
+      "",
+      "7b6"
+    ],
+    [
+      "1P 3M 5P 7M 9A 11A",
+      "",
+      "maj7#9#11"
+    ],
+    [
+      "1P 3M 5P 7M 9M 11A 13M",
+      "",
+      "M13#11 maj13#11 M13+4 M13#4 ^13#11"
+    ],
+    [
+      "1P 3M 5P 7M 9m",
+      "",
+      "M7b9"
+    ],
+    [
+      "1P 3M 5P 7m 11A 13m",
+      "",
+      "7#11b13"
+    ],
+    [
+      "1P 3M 5P 7m 13M",
+      "",
+      "7add6 67 7add13"
+    ],
+    [
+      "1P 3M 5P 7m 9A 11A",
+      "",
+      "7#9#11"
+    ],
+    [
+      "1P 3M 5P 7m 9A 11A 13M",
+      "",
+      "13#9#11"
+    ],
+    [
+      "1P 3M 5P 7m 9A 11A 13m",
+      "",
+      "7#9#11b13"
+    ],
+    [
+      "1P 3M 5P 7m 9A 13M",
+      "",
+      "13#9"
+    ],
+    [
+      "1P 3M 5P 7m 9A 13m",
+      "",
+      "7#9b13"
+    ],
+    [
+      "1P 3M 5P 7m 9M 11A",
+      "",
+      "9#11 9+4 9#4"
+    ],
+    [
+      "1P 3M 5P 7m 9M 11A 13M",
+      "",
+      "13#11 13+4 13#4"
+    ],
+    [
+      "1P 3M 5P 7m 9M 11A 13m",
+      "",
+      "9#11b13"
+    ],
+    [
+      "1P 3M 5P 7m 9m 11A",
+      "",
+      "7b9#11"
+    ],
+    [
+      "1P 3M 5P 7m 9m 11A 13M",
+      "",
+      "13b9#11"
+    ],
+    [
+      "1P 3M 5P 7m 9m 11A 13m",
+      "",
+      "7b9b13#11 7b9#11b13"
+    ],
+    [
+      "1P 3M 5P 7m 9m 13M",
+      "",
+      "13b9"
+    ],
+    [
+      "1P 3M 5P 7m 9m 13m",
+      "",
+      "7b9b13"
+    ],
+    [
+      "1P 3M 5P 7m 9m 9A",
+      "",
+      "7b9#9"
+    ],
+    [
+      "1P 3M 5P 9M",
+      "",
+      "Madd9 2 add9 add2"
+    ],
+    [
+      "1P 3M 4P 5P",
+      "",
+      "Madd4 add4"
+    ],
+    [
+      "1P 3M 4P 5P 7m",
+      "",
+      "7susadd3 7sus4add3"
+    ],
+    [
+      "1P 3M 5P 9m",
+      "",
+      "Maddb9"
+    ],
+    [
+      "1P 3M 5d",
+      "",
+      "Mb5"
+    ],
+    [
+      "1P 3M 5d 6M 7m 9M",
+      "",
+      "13b5"
+    ],
+    [
+      "1P 3M 5d 7M",
+      "",
+      "M7b5 maj7b5 ^7b5"
+    ],
+    [
+      "1P 3M 5d 7M 9M",
+      "",
+      "M9b5"
+    ],
+    [
+      "1P 3M 5d 7m",
+      "",
+      "7b5"
+    ],
+    [
+      "1P 3M 5d 7m 9M",
+      "",
+      "9b5"
+    ],
+    [
+      "1P 3M 7m",
+      "",
+      "7no5"
+    ],
+    [
+      "1P 3M 7m 13m",
+      "",
+      "7b13"
+    ],
+    [
+      "1P 3M 7m 9M",
+      "",
+      "9no5"
+    ],
+    [
+      "1P 3M 7m 9M 13M",
+      "",
+      "13no5"
+    ],
+    [
+      "1P 3M 7m 9M 13m",
+      "",
+      "9b13"
+    ],
+    [
+      "1P 3m 4P 5P",
+      "",
+      "madd4 -add4"
+    ],
+    [
+      "1P 3m 5P 6m 7M",
+      "",
+      "mMaj7b6"
+    ],
+    [
+      "1P 3m 5P 6m 7M 9M",
+      "",
+      "mMaj9b6"
+    ],
+    [
+      "1P 3m 5P 7m 11P",
+      "",
+      "m7add11 m7add4"
+    ],
+    [
+      "1P 3m 5P 9M",
+      "",
+      "madd9 madd2 -add9 -add2"
+    ],
+    [
+      "1P 3m 5d 6M 7M",
+      "",
+      "o7M7"
+    ],
+    [
+      "1P 3m 5d 7M",
+      "",
+      "oM7 o^7"
+    ],
+    [
+      "1P 3m 6m 7M",
+      "",
+      "mb6M7"
+    ],
+    [
+      "1P 3m 6m 7m",
+      "",
+      "m7#5"
+    ],
+    [
+      "1P 3m 6m 7m 9M",
+      "",
+      "m9#5"
+    ],
+    [
+      "1P 3m 5A 7m 9M 11P",
+      "",
+      "m11A"
+    ],
+    [
+      "1P 3m 6m 9m",
+      "",
+      "mb6b9"
+    ],
+    [
+      "1P 3m 5d 7m 9M",
+      "",
+      "m9b5 h9 ø9"
+    ],
+    [
+      "1P 4P 5A 7M",
+      "",
+      "M7#5sus4"
+    ],
+    [
+      "1P 4P 5A 7M 9M",
+      "",
+      "M9#5sus4"
+    ],
+    [
+      "1P 4P 5A 7m",
+      "",
+      "7#5sus4"
+    ],
+    [
+      "1P 4P 5P 7M",
+      "",
+      "M7sus4"
+    ],
+    [
+      "1P 4P 5P 7M 9M",
+      "",
+      "M9sus4"
+    ],
+    [
+      "1P 4P 5P 7m 9M",
+      "",
+      "9sus4 9sus"
+    ],
+    [
+      "1P 4P 5P 7m 9M 13M",
+      "",
+      "13sus4 13sus"
+    ],
+    [
+      "1P 4P 5P 7m 9m 13m",
+      "",
+      "7sus4b9b13 7b9b13sus4 7susb9b13"
+    ],
+    [
+      "1P 4P 7m 10m",
+      "",
+      "quartal 4"
+    ],
+    [
+      "1P 5P 7m 9m 11P",
+      "",
+      "11b9"
+    ]
+  ];
+  var NoChordType = {
+    ..._tonaljs_pcset.EmptyPcset,
+    name: "",
+    quality: "Unknown",
+    family: "",
+    complexity: 0,
+    intervals: [],
+    aliases: []
+  };
+  var dictionary = [];
+  var index = Object.create(null);
+  function get(type) {
+    return index[type] || NoChordType;
+  }
+  var chordType = get;
+  function names() {
+    return dictionary.map((chord) => chord.name).filter((x) => x);
+  }
+  function symbols() {
+    return dictionary.map((chord) => chord.aliases[0]).filter((x) => x);
+  }
+  function keys2() {
+    return Object.keys(index);
+  }
+  function all2() {
+    return dictionary.slice();
+  }
+  var entries = all2;
+  function removeAll() {
+    dictionary = [];
+    index = Object.create(null);
+  }
+  function add(intervals, aliases, fullName) {
+    const quality = getQuality(intervals);
+    const chord = {
+      ...(0, _tonaljs_pcset.get)(intervals),
+      name: fullName || "",
+      quality,
+      family: family(intervals),
+      complexity: complexity(intervals),
+      intervals,
+      aliases
+    };
+    dictionary.push(chord);
+    if (chord.name)
+      index[chord.name] = chord;
+    index[chord.setNum] = chord;
+    index[chord.chroma] = chord;
+    chord.aliases.forEach((alias) => addAlias(chord, alias));
+  }
+  function addAlias(chord, alias) {
+    index[alias] = chord;
+  }
+  function getQuality(intervals) {
+    const has = (interval) => intervals.indexOf(interval) !== -1;
+    return has("5A") ? "Augmented" : has("3M") ? "Major" : has("5d") ? "Diminished" : has("3m") ? "Minor" : "Unknown";
+  }
+  function family(intervals) {
+    if (!Array.isArray(intervals) || !intervals.length)
+      return "";
+    const find = (...nums) => intervals.find((ivl) => nums.includes(parseInt(ivl, 10)));
+    const third = find(3, 10)?.slice(-1);
+    const fifth = find(5)?.slice(-1);
+    const seventh = find(7)?.slice(-1);
+    if (third === "M")
+      return seventh === "m" ? "dominant" : fifth === "A" ? "augmented" : "major";
+    if (third === "m")
+      return fifth !== "d" ? "minor" : seventh === "m" ? "half-diminished" : "diminished";
+    if (find(2, 4, 11))
+      return "suspended";
+    if (seventh === "m")
+      return "dominant";
+    if (seventh === "M")
+      return "major";
+    if (fifth === "d")
+      return "diminished";
+    if (fifth === "A")
+      return "augmented";
+    return "power";
+  }
+  function complexity(intervals) {
+    if (!Array.isArray(intervals))
+      return 0;
+    const ivls = intervals.map((name) => (0, _tonaljs_pitch_interval.interval)(name)).filter((i) => !i.empty);
+    return Math.max(0, new Set(ivls.map((i) => i.chroma)).size - 3) + 2 * outsideMajorScale([...new Set(ivls.map((i) => i.coord[0]))]);
+  }
+  function outsideMajorScale(fifths) {
+    const inside = fifths.map((low) => fifths.filter((f) => f >= low && f <= low + 6).length);
+    return fifths.length - Math.max(0, ...inside);
+  }
+  CHORDS.forEach(([ivls, fullName, names2]) => add(ivls.split(" "), names2.split(" "), fullName));
+  dictionary.sort((a, b) => a.setNum - b.setNum);
+  var chord_type_default = {
+    names,
+    symbols,
+    get,
+    all: all2,
+    add,
+    family,
+    complexity,
+    removeAll,
+    keys: keys2,
+    entries,
+    chordType
+  };
+  exports.add = add;
+  exports.addAlias = addAlias;
+  exports.all = all2;
+  exports.chordType = chordType;
+  exports.complexity = complexity;
+  exports.default = chord_type_default;
+  exports.entries = entries;
+  exports.family = family;
+  exports.get = get;
+  exports.keys = keys2;
+  exports.names = names;
+  exports.removeAll = removeAll;
+  exports.symbols = symbols;
+});
+
+// ../../plugins/vocaloid-cli/node_modules/@tonaljs/chord-detect/dist/index.js
+var require_dist10 = __commonJS((exports) => {
+  Object.defineProperties(exports, {
+    __esModule: { value: true },
+    [Symbol.toStringTag]: { value: "Module" }
+  });
+  var _tonaljs_chord_type = require_dist9();
+  var _tonaljs_pcset = require_dist8();
+  var _tonaljs_pitch_distance = require_dist4();
+  var _tonaljs_pitch_interval = require_dist2();
+  var _tonaljs_pitch_note = require_dist3();
+  var namedSet = (notes) => {
+    const pcToName = notes.reduce((record, n) => {
+      const chroma = (0, _tonaljs_pitch_note.note)(n).chroma;
+      if (chroma !== undefined)
+        record[chroma] = record[chroma] || (0, _tonaljs_pitch_note.note)(n).name;
+      return record;
+    }, {});
+    return (chroma) => pcToName[chroma];
+  };
+  var simpleIntervals = (chordType) => chordType.intervals.map((name) => {
+    const ivl = (0, _tonaljs_pitch_interval.interval)(name);
+    return `${(ivl.simple - 1) % 7 + 1}${ivl.q}`;
+  });
+  var isUnusual = (chordType) => {
+    const ivls = simpleIntervals(chordType);
+    const has = (ivl) => ivls.includes(ivl);
+    const third = has("3M") || has("3m");
+    const seventh = has("7M") || has("7m");
+    const alteredFifth = has("5d") && (has("3m") || seventh) || has("5A") && !has("3m");
+    const dominant = has("3M") && has("7m");
+    return !has("5P") && !alteredFifth && !dominant || (has("5P") || has("5d")) && has("3m") && has("6m") || third && !seventh && has("6M") && has("4P") || has("5d") && has("6M") && has("7M");
+  };
+  function detect(source, options = {}) {
+    if (!Array.isArray(source))
+      return [];
+    const valid = source.map((n) => (0, _tonaljs_pitch_note.note)(n)).filter((n) => !n.empty);
+    if (valid.length === 0)
+      return [];
+    const lowest = valid.every((n) => n.oct !== undefined) ? valid.reduce((low, n, i) => n.height < valid[low].height ? i : low, 0) : 0;
+    return findMatches([valid[lowest], ...valid.filter((_, i) => i !== lowest)].map((n) => n.pc), 1, options).filter((chord) => chord.weight).sort((a, b) => b.weight - a.weight).map((chord) => chord.name);
+  }
+  var BITMASK = {
+    anyThirds: 384,
+    perfectFifth: 16,
+    nonPerfectFifths: 40,
+    anySeventh: 3
+  };
+  var testChromaNumber = (bitmask) => (chromaNumber) => Boolean(chromaNumber & bitmask);
+  var hasAnyThird = testChromaNumber(BITMASK.anyThirds);
+  var hasPerfectFifth = testChromaNumber(BITMASK.perfectFifth);
+  var hasAnySeventh = testChromaNumber(BITMASK.anySeventh);
+  var hasNonPerfectFifth = testChromaNumber(BITMASK.nonPerfectFifths);
+  function hasAnyThirdAndPerfectFifthAndAnySeventh(chordType) {
+    const chromaNumber = parseInt(chordType.chroma, 2);
+    return hasAnyThird(chromaNumber) && hasPerfectFifth(chromaNumber) && hasAnySeventh(chromaNumber);
+  }
+  function withPerfectFifth(chroma) {
+    const chromaNumber = parseInt(chroma, 2);
+    return hasNonPerfectFifth(chromaNumber) ? chroma : (chromaNumber | 16).toString(2);
+  }
+  function addPerfectFifth(chroma) {
+    return (parseInt(chroma, 2) | 16).toString(2);
+  }
+  var NO_FIFTH = 0.4;
+  var COMPOSED_ONE = 0.6;
+  var COMPOSED_MORE = 0.45;
+  function isRootless(chordType) {
+    const ivls = simpleIntervals(chordType);
+    const has = (ivl) => ivls.includes(ivl);
+    const seventh = has("7M") || has("7m");
+    return has("7d") || has("5A") || has("6M") && !seventh;
+  }
+  var TENSIONS = [
+    [1, "b9"],
+    [2, "9"],
+    [3, "#9"],
+    [5, "11"],
+    [6, "#11"],
+    [8, "b13"],
+    [9, "13"]
+  ];
+  var NATURAL = [
+    "9",
+    "11",
+    "13"
+  ];
+  var DEGREE = {
+    1: [9, false],
+    2: [9, true],
+    3: [9, false],
+    5: [11, true],
+    6: [11, false],
+    8: [13, false],
+    9: [13, true]
+  };
+  function isComposable(chordType) {
+    if (chordType.aliases.some((alias) => alias.includes("add")))
+      return false;
+    const ivls = simpleIntervals(chordType);
+    const has = (ivl) => ivls.includes(ivl);
+    const third = has("3M") || has("3m") || has("4P") || has("2M");
+    const seventh = has("7M") || has("7m") || has("7d") || has("6M");
+    return third && seventh && !isUnusual(chordType);
+  }
+  function composedName(mode, isExcluded) {
+    const notes = parseInt(mode, 2);
+    const size = (chordType) => chordType.chroma.split("1").length - 1;
+    let best;
+    for (const chordType of (0, _tonaljs_chord_type.all)()) {
+      if (isExcluded(chordType) || !isComposable(chordType))
+        continue;
+      const chroma = parseInt(chordType.chroma, 2);
+      if ((chroma & notes) !== chroma || chroma === notes)
+        continue;
+      const tensions = tensionsOver(notes, chordType);
+      if (tensions === undefined)
+        continue;
+      const candidate = {
+        name: written(chordType.aliases[0], tensions),
+        size: size(chordType),
+        natural: tensions.natural.length,
+        tensions: tensions.all.length,
+        rootless: isRootless(chordType)
+      };
+      if (!best || candidate.size > best.size || candidate.size === best.size && candidate.natural < best.natural)
+        best = candidate;
+    }
+    return best && {
+      name: best.name,
+      tensions: best.tensions,
+      rootless: best.rootless
+    };
+  }
+  function written(alias, tensions) {
+    const runOn = alias + tensions.altered.join("");
+    if (Array.from({ length: runOn.length - alias.length }, (_, i) => runOn.slice(0, alias.length + i + 1)).some((prefix) => !(0, _tonaljs_chord_type.get)(prefix).empty))
+      return `${alias}(${tensions.all.join(",")})`;
+    return runOn + (tensions.natural.length ? `(${tensions.natural.join(",")})` : "");
+  }
+  function tensionsOver(notes, base) {
+    const chroma = parseInt(base.chroma, 2);
+    const altered = [];
+    const natural = [];
+    const tensions = [];
+    const degrees = base.intervals.map((ivl) => (0, _tonaljs_pitch_interval.interval)(ivl)).filter((ivl) => ivl.num >= 9).map((ivl) => DEGREE[ivl.chroma]).filter((degree) => degree !== undefined);
+    for (let semitones = 1;semitones < 12; semitones++) {
+      const bit = 1 << 11 - semitones;
+      if (!(notes & bit) || chroma & bit)
+        continue;
+      const tension = TENSIONS.find(([st]) => st === semitones);
+      if (!tension)
+        return;
+      degrees.push(DEGREE[semitones]);
+      (NATURAL.includes(tension[1]) ? natural : altered).push(tension[1]);
+      tensions.push(tension[1]);
+    }
+    if (degrees.some(([degree, isNatural]) => isNatural && degrees.some(([d, n]) => d === degree && !n)))
+      return;
+    return {
+      altered,
+      natural,
+      all: tensions
+    };
+  }
+  function findMatches(notes, weight, options) {
+    const tonic = notes[0];
+    const tonicChroma = (0, _tonaljs_pitch_note.note)(tonic).chroma;
+    const noteName = namedSet(notes);
+    const allModes = (0, _tonaljs_pcset.modes)(notes, false);
+    const exclude = options.exclude ?? [];
+    const isExcluded = (chordType) => exclude.some((t) => t === chordType.name || chordType.aliases.includes(t));
+    const found = [];
+    const add = (chordTypes, index, readingWeight, suffix = "") => {
+      const baseNote = noteName(index);
+      const spelled = (chordType) => chordType.intervals.filter((ivl) => notes.includes((0, _tonaljs_pitch_distance.transpose)(baseNote, ivl))).length;
+      chordTypes.sort((a, b) => spelled(b) - spelled(a));
+      const rarity = chordTypes.every(isUnusual) ? 0.1 : 1;
+      chordTypes.forEach((chordType) => {
+        const chordName = chordType.aliases[0] + suffix;
+        if (index !== tonicChroma)
+          found.push({
+            weight: 0.5 * rarity * readingWeight,
+            name: `${baseNote}${chordName}/${tonic}`
+          });
+        else
+          found.push({
+            weight: rarity * readingWeight,
+            name: `${baseNote}${chordName}`
+          });
+      });
+    };
+    allModes.forEach((mode, index) => {
+      const modeWithPerfectFifth = options.assumePerfectFifth && withPerfectFifth(mode);
+      const chordTypes = (0, _tonaljs_chord_type.all)().filter((chordType) => {
+        if (isExcluded(chordType))
+          return false;
+        if (options.assumePerfectFifth && hasAnyThirdAndPerfectFifthAndAnySeventh(chordType))
+          return chordType.chroma === modeWithPerfectFifth;
+        return chordType.chroma === mode;
+      });
+      add(chordTypes, index, weight);
+      let withoutFifthCount = 0;
+      if (options.missingFifth !== false && !options.assumePerfectFifth && chordTypes.length === 0) {
+        const fifth = addPerfectFifth(mode);
+        const withoutFifth = (0, _tonaljs_chord_type.all)().filter((chordType) => !isExcluded(chordType) && hasAnyThirdAndPerfectFifthAndAnySeventh(chordType) && chordType.chroma === fifth);
+        add(withoutFifth, index, NO_FIFTH * weight, "no5");
+        withoutFifthCount = withoutFifth.length;
+      }
+      if (options.compose !== false && index === tonicChroma && chordTypes.length === 0 && withoutFifthCount === 0) {
+        const composed = composedName(mode, isExcluded);
+        if (composed) {
+          const reading = composed.tensions === 1 && !composed.rootless ? COMPOSED_ONE : COMPOSED_MORE;
+          found.push({
+            weight: reading * weight,
+            name: `${tonic}${composed.name}`
+          });
+        }
+      }
+    });
+    return found;
+  }
+  var chord_detect_default = { detect };
+  exports.default = chord_detect_default;
+  exports.detect = detect;
+});
+
+// ../../plugins/vocaloid-cli/node_modules/@tonaljs/interval/dist/index.js
+var require_dist11 = __commonJS((exports) => {
+  Object.defineProperties(exports, {
+    __esModule: { value: true },
+    [Symbol.toStringTag]: { value: "Module" }
+  });
+  var _tonaljs_pitch = require_dist();
+  var _tonaljs_pitch_distance = require_dist4();
+  var _tonaljs_pitch_interval = require_dist2();
+  function names() {
     return "1P 2M 3M 4P 5P 6m 7m".split(" ");
   }
-  var get3 = import_pitch_interval3.interval;
-  var name = (name2) => (0, import_pitch_interval3.interval)(name2).name;
-  var semitones = (name2) => (0, import_pitch_interval3.interval)(name2).semitones;
-  var quality = (name2) => (0, import_pitch_interval3.interval)(name2).q;
-  var num2 = (name2) => (0, import_pitch_interval3.interval)(name2).num;
+  var get = _tonaljs_pitch_interval.interval;
+  var name = (name2) => (0, _tonaljs_pitch_interval.interval)(name2).name;
+  var semitones = (name2) => (0, _tonaljs_pitch_interval.interval)(name2).semitones;
+  var quality = (name2) => (0, _tonaljs_pitch_interval.interval)(name2).q;
+  var num = (name2) => (0, _tonaljs_pitch_interval.interval)(name2).num;
   function simplify(name2) {
-    const i = (0, import_pitch_interval3.interval)(name2);
+    const i = (0, _tonaljs_pitch_interval.interval)(name2);
     return i.empty ? "" : i.simple + i.q;
   }
   function invert(name2) {
-    const i = (0, import_pitch_interval3.interval)(name2);
-    if (i.empty) {
+    const i = (0, _tonaljs_pitch_interval.interval)(name2);
+    if (i.empty)
       return "";
-    }
-    const step = (7 - i.step) % 7;
+    const inverted = 9 - Math.abs(i.simple);
+    const step = inverted === 8 ? 0 : inverted - 1;
+    const oct = inverted === 8 ? 1 : 0;
     const alt = i.type === "perfectable" ? -i.alt : -(i.alt + 1);
-    return (0, import_pitch_interval3.interval)({ step, alt, oct: i.oct, dir: i.dir }).name;
+    return (0, _tonaljs_pitch_interval.interval)({
+      step,
+      alt,
+      oct,
+      dir: i.dir
+    }).name;
   }
-  var IN = [1, 2, 2, 3, 3, 4, 5, 5, 6, 6, 7, 7];
+  function pitchClass(name2) {
+    const i = (0, _tonaljs_pitch_interval.interval)(name2);
+    if (i.empty)
+      return "";
+    const fifths = i.coord[0];
+    const octs = -Math.floor(fifths * 4 / 7);
+    return (0, _tonaljs_pitch_interval.interval)((0, _tonaljs_pitch.pitch)([
+      fifths,
+      octs,
+      1
+    ])).name;
+  }
+  function negate(name2) {
+    return multiply(name2, -1);
+  }
+  function abs(name2) {
+    const i = (0, _tonaljs_pitch_interval.interval)(name2);
+    if (i.empty)
+      return "";
+    const named = (0, _tonaljs_pitch_interval.coordToInterval)(i.coord);
+    return named.dir < 0 ? negate(named.name) : named.name;
+  }
+  function multiply(name2, times) {
+    const i = (0, _tonaljs_pitch_interval.interval)(name2);
+    if (i.empty || !Number.isInteger(times))
+      return "";
+    const [fifths, octs] = i.coord;
+    return (0, _tonaljs_pitch_interval.coordToInterval)([fifths * times, octs * times]).name;
+  }
+  var IN = [
+    1,
+    2,
+    2,
+    3,
+    3,
+    4,
+    5,
+    5,
+    6,
+    6,
+    7,
+    7
+  ];
   var IQ = "P m M m M P d P m M m M".split(" ");
   function fromSemitones(semitones2) {
     const d = semitones2 < 0 ? -1 : 1;
@@ -7501,95 +8813,1697 @@ var require_dist3 = __commonJS((exports, module) => {
     const o = Math.floor(n / 12);
     return d * (IN[c] + 7 * o) + IQ[c];
   }
-  var distance3 = import_pitch_distance3.distance;
-  var add2 = combinator((a, b) => [a[0] + b[0], a[1] + b[1]]);
-  var addTo = (interval2) => (other) => add2(interval2, other);
+  var distance = _tonaljs_pitch_distance.distance;
+  var add = combinator((a, b) => [a[0] + b[0], a[1] + b[1]]);
+  var addTo = (interval) => (other) => add(interval, other);
   var subtract = combinator((a, b) => [a[0] - b[0], a[1] - b[1]]);
-  function transposeFifths(interval2, fifths) {
-    const ivl = get3(interval2);
+  function transposeFifths(interval, fifths) {
+    const ivl = get(interval);
     if (ivl.empty)
       return "";
     const [nFifths, nOcts, dir] = ivl.coord;
-    return (0, import_pitch_interval3.coordToInterval)([nFifths + fifths, nOcts, dir]).name;
+    return (0, _tonaljs_pitch_interval.coordToInterval)([
+      nFifths + fifths,
+      nOcts,
+      dir
+    ]).name;
+  }
+  function consonance(name2, options = {}) {
+    const i = (0, _tonaljs_pitch_interval.interval)(name2);
+    if (i.empty)
+      return "";
+    const simple = (Math.abs(i.num) - 1) % 7 + 1;
+    if (i.q === "P") {
+      if (simple === 1 || simple === 5)
+        return "perfect";
+      if (simple === 4 && options.consonantFourth)
+        return "perfect";
+      return "dissonant";
+    }
+    if ((i.q === "M" || i.q === "m") && (simple === 3 || simple === 6))
+      return "imperfect";
+    return "dissonant";
+  }
+  function isConsonant(name2, options = {}) {
+    const c = consonance(name2, options);
+    return c === "perfect" || c === "imperfect";
   }
   var interval_default = {
-    names: names2,
-    get: get3,
+    names,
+    get,
     name,
-    num: num2,
+    num,
     semitones,
     quality,
     fromSemitones,
-    distance: distance3,
+    distance,
     invert,
     simplify,
-    add: add2,
+    pitchClass,
+    negate,
+    abs,
+    multiply,
+    add,
     addTo,
     subtract,
-    transposeFifths
+    transposeFifths,
+    consonance,
+    isConsonant
   };
   function combinator(fn) {
     return (a, b) => {
-      const coordA = (0, import_pitch_interval3.interval)(a).coord;
-      const coordB = (0, import_pitch_interval3.interval)(b).coord;
+      const coordA = (0, _tonaljs_pitch_interval.interval)(a).coord;
+      const coordB = (0, _tonaljs_pitch_interval.interval)(b).coord;
       if (coordA && coordB) {
         const coord = fn(coordA, coordB);
-        return (0, import_pitch_interval3.coordToInterval)(coord).name;
+        return (0, _tonaljs_pitch_interval.coordToInterval)(coord).name;
       }
     };
   }
+  exports.abs = abs;
+  exports.add = add;
+  exports.addTo = addTo;
+  exports.consonance = consonance;
+  exports.default = interval_default;
+  exports.distance = distance;
+  exports.fromSemitones = fromSemitones;
+  exports.get = get;
+  exports.invert = invert;
+  exports.isConsonant = isConsonant;
+  exports.multiply = multiply;
+  exports.name = name;
+  exports.names = names;
+  exports.negate = negate;
+  exports.num = num;
+  exports.pitchClass = pitchClass;
+  exports.quality = quality;
+  exports.semitones = semitones;
+  exports.simplify = simplify;
+  exports.subtract = subtract;
+  exports.transposeFifths = transposeFifths;
 });
 
-// node_modules/@tonaljs/duration-value/dist/index.js
-var require_dist4 = __commonJS((exports, module) => {
-  var __defProp2 = Object.defineProperty;
-  var __getOwnPropDesc2 = Object.getOwnPropertyDescriptor;
-  var __getOwnPropNames2 = Object.getOwnPropertyNames;
-  var __hasOwnProp2 = Object.prototype.hasOwnProperty;
-  var __export2 = (target, all4) => {
-    for (var name in all4)
-      __defProp2(target, name, { get: all4[name], enumerable: true });
-  };
-  var __copyProps = (to, from, except, desc) => {
-    if (from && typeof from === "object" || typeof from === "function") {
-      for (let key of __getOwnPropNames2(from))
-        if (!__hasOwnProp2.call(to, key) && key !== except)
-          __defProp2(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc2(from, key)) || desc.enumerable });
-    }
-    return to;
-  };
-  var __toCommonJS2 = (mod2) => __copyProps(__defProp2({}, "__esModule", { value: true }), mod2);
-  var duration_value_exports = {};
-  __export2(duration_value_exports, {
-    default: () => duration_value_default,
-    fraction: () => fraction,
-    get: () => get5,
-    names: () => names3,
-    shorthands: () => shorthands,
-    value: () => value
+// ../../plugins/vocaloid-cli/node_modules/@tonaljs/scale-type/dist/index.js
+var require_dist12 = __commonJS((exports) => {
+  Object.defineProperties(exports, {
+    __esModule: { value: true },
+    [Symbol.toStringTag]: { value: "Module" }
   });
-  module.exports = __toCommonJS2(duration_value_exports);
+  var _tonaljs_pcset = require_dist8();
+  var SCALES = [
+    [
+      "1P 2M 3M 5P 6M",
+      "major pentatonic",
+      "pentatonic"
+    ],
+    [
+      "1P 2M 3M 4P 5P 6M 7M",
+      "major",
+      "ionian"
+    ],
+    [
+      "1P 2M 3m 4P 5P 6m 7m",
+      "minor",
+      "aeolian"
+    ],
+    ["1P 2M 3m 3M 5P 6M", "major blues"],
+    [
+      "1P 3m 4P 5d 5P 7m",
+      "minor blues",
+      "blues"
+    ],
+    ["1P 2M 3m 4P 5P 6M 7M", "melodic minor"],
+    ["1P 2M 3m 4P 5P 6m 7M", "harmonic minor"],
+    ["1P 2M 3M 4P 5P 6M 7m 7M", "bebop"],
+    [
+      "1P 2M 3m 4P 5d 6m 6M 7M",
+      "diminished",
+      "whole-half diminished"
+    ],
+    ["1P 2M 3m 4P 5P 6M 7m", "dorian"],
+    ["1P 2M 3M 4A 5P 6M 7M", "lydian"],
+    [
+      "1P 2M 3M 4P 5P 6M 7m",
+      "mixolydian",
+      "dominant"
+    ],
+    ["1P 2m 3m 4P 5P 6m 7m", "phrygian"],
+    ["1P 2m 3m 4P 5d 6m 7m", "locrian"],
+    ["1P 3M 4P 5P 7M", "ionian pentatonic"],
+    [
+      "1P 3M 4P 5P 7m",
+      "mixolydian pentatonic",
+      "indian"
+    ],
+    ["1P 2M 4P 5P 6M", "ritusen"],
+    ["1P 2M 4P 5P 7m", "egyptian"],
+    ["1P 3M 4P 5d 7m", "neapolitan major pentatonic"],
+    ["1P 3m 4P 5P 6m", "vietnamese 1"],
+    ["1P 2m 3m 5P 6m", "pelog"],
+    ["1P 2m 4P 5P 6m", "kumoijoshi"],
+    ["1P 2M 3m 5P 6m", "hirajoshi"],
+    ["1P 2m 4P 5d 7m", "iwato"],
+    ["1P 2m 4P 5P 7m", "in-sen"],
+    [
+      "1P 3M 4A 5P 7M",
+      "lydian pentatonic",
+      "chinese"
+    ],
+    ["1P 3m 4P 6m 7m", "malkos raga"],
+    [
+      "1P 3m 4P 5d 7m",
+      "locrian pentatonic",
+      "minor seven flat five pentatonic"
+    ],
+    [
+      "1P 3m 4P 5P 7m",
+      "minor pentatonic",
+      "vietnamese 2"
+    ],
+    ["1P 3m 4P 5P 6M", "minor six pentatonic"],
+    [
+      "1P 2M 3m 5P 6M",
+      "flat three pentatonic",
+      "kumoi"
+    ],
+    ["1P 2M 3M 5P 6m", "flat six pentatonic"],
+    ["1P 2m 3M 5P 6M", "scriabin"],
+    ["1P 3M 5d 6m 7m", "whole tone pentatonic"],
+    ["1P 3M 4A 5A 7M", "lydian #5p pentatonic"],
+    ["1P 3M 4A 5P 7m", "lydian dominant pentatonic"],
+    ["1P 3m 4P 5P 7M", "minor #7m pentatonic"],
+    ["1P 3m 4d 5d 7m", "super locrian pentatonic"],
+    ["1P 2M 3m 4P 5P 7M", "minor hexatonic"],
+    ["1P 2A 3M 5P 5A 7M", "augmented"],
+    ["1P 2M 4P 5P 6M 7m", "piongio"],
+    ["1P 2m 3M 4A 6M 7m", "prometheus neapolitan"],
+    ["1P 2M 3M 4A 6M 7m", "prometheus"],
+    ["1P 2m 3M 5d 6m 7m", "mystery #1"],
+    ["1P 2m 3M 4P 5A 6M", "six tone symmetric"],
+    [
+      "1P 2M 3M 4A 5A 6A",
+      "whole tone",
+      "messiaen's mode #1"
+    ],
+    ["1P 2m 4P 4A 5P 7M", "messiaen's mode #5"],
+    [
+      "1P 2M 3M 4P 5d 6m 7m",
+      "locrian major",
+      "arabian"
+    ],
+    ["1P 2m 3M 4A 5P 6m 7M", "double harmonic lydian"],
+    [
+      "1P 2m 2A 3M 4A 6m 7m",
+      "altered",
+      "super locrian",
+      "diminished whole tone",
+      "pomeroy"
+    ],
+    [
+      "1P 2M 3m 4P 5d 6m 7m",
+      "locrian #2",
+      "half-diminished",
+      "aeolian b5"
+    ],
+    [
+      "1P 2M 3M 4P 5P 6m 7m",
+      "mixolydian b6",
+      "melodic minor fifth mode",
+      "hindu"
+    ],
+    [
+      "1P 2M 3M 4A 5P 6M 7m",
+      "lydian dominant",
+      "lydian b7",
+      "overtone"
+    ],
+    ["1P 2M 3M 4A 5A 6M 7M", "lydian augmented"],
+    [
+      "1P 2m 3m 4P 5P 6M 7m",
+      "dorian b2",
+      "phrygian #6",
+      "melodic minor second mode"
+    ],
+    [
+      "1P 2m 3m 4d 5d 6m 7d",
+      "ultralocrian",
+      "superlocrian bb7",
+      "superlocrian diminished"
+    ],
+    [
+      "1P 2m 3m 4P 5d 6M 7m",
+      "locrian 6",
+      "locrian natural 6",
+      "locrian sharp 6"
+    ],
+    ["1P 2A 3M 4P 5P 5A 7M", "augmented heptatonic"],
+    [
+      "1P 2M 3m 4A 5P 6M 7m",
+      "dorian #4",
+      "ukrainian dorian",
+      "romanian minor",
+      "altered dorian"
+    ],
+    [
+      "1P 2M 3m 4A 5P 6M 7M",
+      "lydian diminished",
+      "lydian b3"
+    ],
+    [
+      "1P 2M 3M 4A 5A 7m 7M",
+      "leading whole tone",
+      "lydian augmented #6"
+    ],
+    ["1P 2M 3M 4A 5P 6m 7m", "lydian minor"],
+    [
+      "1P 2m 3M 4P 5P 6m 7m",
+      "phrygian dominant",
+      "spanish",
+      "phrygian major",
+      "freygish",
+      "spanish gypsy"
+    ],
+    [
+      "1P 2m 3m 4P 5P 6m 7M",
+      "neapolitan minor",
+      "balinese"
+    ],
+    ["1P 2m 3m 4P 5P 6M 7M", "neapolitan major"],
+    ["1P 2M 3M 4P 5P 6m 7M", "harmonic major"],
+    [
+      "1P 2m 3M 4P 5P 6m 7M",
+      "double harmonic major",
+      "gypsy",
+      "byzantine",
+      "gypsy major"
+    ],
+    ["1P 2M 3m 4A 5P 6m 7M", "hungarian minor"],
+    ["1P 2A 3M 4A 5P 6M 7m", "hungarian major"],
+    ["1P 2m 3M 4P 5d 6M 7m", "oriental"],
+    ["1P 2m 3m 3M 4A 5P 7m", "flamenco"],
+    ["1P 2m 3m 4A 5P 6m 7M", "todi raga"],
+    ["1P 2m 3M 4P 5d 6m 7M", "persian"],
+    ["1P 2m 3M 5d 6m 7m 7M", "enigmatic"],
+    [
+      "1P 2M 3M 4P 5A 6M 7M",
+      "major augmented",
+      "major #5",
+      "ionian augmented",
+      "ionian #5"
+    ],
+    ["1P 2A 3M 4A 5P 6M 7M", "lydian #9"],
+    ["1P 2M 3m 4P 5d 6M 7m", "dorian b5"],
+    ["1P 2m 3m 4d 5P 6m 7m", "phrygian b4"],
+    [
+      "1P 2m 3M 4P 5P 6M 7m",
+      "mixolydian b2",
+      "mixolydian b9"
+    ],
+    [
+      "1P 2A 3M 4A 5A 6M 7M",
+      "lydian augmented #2",
+      "lydian #2 #5"
+    ],
+    ["1P 2m 3m 4P 5d 6m 7d", "locrian bb7"],
+    [
+      "1P 2M 3M 4A 5A 6M 7m",
+      "lydian augmented dominant",
+      "lydian #5 b7",
+      "mixolydian #4 #5"
+    ],
+    [
+      "1P 2M 3m 4d 5d 6m 7m",
+      "locrian #2 b4",
+      "half-diminished b4",
+      "semilocrian b4"
+    ],
+    [
+      "1P 2m 3d 4d 5d 6m 7m",
+      "altered bb3",
+      "superlocrian bb3"
+    ],
+    ["1P 2M 3M 4A 5P 6A 7M", "lydian #6"],
+    [
+      "1P 2M 3M 4P 5A 6M 7m",
+      "mixolydian augmented",
+      "mixolydian #5"
+    ],
+    ["1P 2M 3m 4A 5P 6m 7m", "aeolian #4"],
+    [
+      "1P 2m 3M 4P 5d 6m 7m",
+      "locrian dominant",
+      "locrian natural 3"
+    ],
+    [
+      "1P 2A 3M 4P 5P 6M 7M",
+      "ionian #2",
+      "major #2"
+    ],
+    [
+      "1P 2m 3d 4d 5d 6m 7d",
+      "ultralocrian bb3",
+      "superlocrian bb3 bb7"
+    ],
+    ["1P 2A 3M 4A 5P 6A 7M", "lydian #2 #6"],
+    [
+      "1P 2m 3m 4d 5P 6m 7d",
+      "ultraphrygian",
+      "phrygian b4 bb7"
+    ],
+    [
+      "1P 2A 3M 4P 5A 6M 7M",
+      "ionian augmented #2",
+      "ionian #2 #5"
+    ],
+    ["1P 2m 3d 4P 5d 6m 7d", "locrian bb3 bb7"],
+    ["1P 2m 2M 4P 4A 5P 6m 7M", "messiaen's mode #4"],
+    ["1P 2m 3M 4P 4A 5P 6m 7M", "purvi raga"],
+    ["1P 2m 3m 3M 4P 5P 6m 7m", "spanish heptatonic"],
+    ["1P 2M 3m 3M 4P 5P 6M 7m", "bebop minor"],
+    ["1P 2M 3M 4P 5P 5A 6M 7M", "bebop major"],
+    ["1P 2m 3m 4P 5d 5P 6m 7m", "bebop locrian"],
+    ["1P 2M 3m 4P 5P 6m 7m 7M", "minor bebop"],
+    ["1P 2M 3M 4P 5d 5P 6M 7M", "ichikosucho"],
+    ["1P 2M 3m 4P 5P 6m 6M 7M", "minor six diminished"],
+    [
+      "1P 2m 3m 3M 4A 5P 6M 7m",
+      "half-whole diminished",
+      "dominant diminished",
+      "messiaen's mode #2"
+    ],
+    ["1P 3m 3M 4P 5P 6M 7m 7M", "kafi raga"],
+    ["1P 2M 3M 4P 4A 5A 6A 7M", "messiaen's mode #6"],
+    ["1P 2M 3m 3M 4P 5d 5P 6M 7m", "composite blues"],
+    ["1P 2M 3m 3M 4A 5P 6m 7m 7M", "messiaen's mode #3"],
+    ["1P 2m 2M 3m 4P 4A 5P 6m 6M 7M", "messiaen's mode #7"],
+    ["1P 2m 2M 3m 3M 4P 5d 5P 6m 6M 7m 7M", "chromatic"]
+  ];
+  var FAMILIES = [
+    ["1P 2M 3M 4P 5P 6M 7M", "major"],
+    ["1P 2M 3m 4P 5P 6M 7M", "melodic minor"],
+    ["1P 2M 3m 4P 5P 6m 7M", "harmonic minor"],
+    ["1P 2M 3M 4P 5P 6m 7M", "harmonic major"],
+    ["1P 2m 3m 4P 5P 6M 7M", "neapolitan major"],
+    ["1P 2m 3m 4P 5P 6m 7M", "neapolitan minor"],
+    ["1P 2m 3M 4P 5P 6m 7M", "double harmonic major"],
+    ["1P 2M 3M 5P 6M", "major pentatonic"]
+  ];
+  var NoScaleType = {
+    ..._tonaljs_pcset.EmptyPcset,
+    intervals: [],
+    aliases: [],
+    family: "",
+    degree: 0
+  };
+  var NoFamily = {
+    family: "",
+    degree: 0
+  };
+  var families = Object.create(null);
+  FAMILIES.forEach(([ivls, family]) => {
+    (0, _tonaljs_pcset.modes)(ivls.split(" ")).forEach((chroma, i) => {
+      families[chroma] = {
+        family,
+        degree: i + 1
+      };
+    });
+  });
+  var dictionary = [];
+  var index = Object.create(null);
+  function names() {
+    return dictionary.map((scale) => scale.name);
+  }
+  function get(type) {
+    return index[type] || NoScaleType;
+  }
+  var scaleType = get;
+  function all2() {
+    return dictionary.slice();
+  }
+  var entries = all2;
+  function keys2() {
+    return Object.keys(index);
+  }
+  function removeAll() {
+    dictionary = [];
+    index = Object.create(null);
+  }
+  function add(intervals, name, aliases = []) {
+    const set = (0, _tonaljs_pcset.get)(intervals);
+    const family = families[set.chroma] || NoFamily;
+    const scale = {
+      ...set,
+      name,
+      intervals,
+      aliases,
+      ...family
+    };
+    dictionary.push(scale);
+    index[scale.name] = scale;
+    index[scale.setNum] = scale;
+    index[scale.chroma] = scale;
+    scale.aliases.forEach((alias) => addAlias(scale, alias));
+    return scale;
+  }
+  function addAlias(scale, alias) {
+    index[alias] = scale;
+  }
+  SCALES.forEach(([ivls, name, ...aliases]) => add(ivls.split(" "), name, aliases));
+  var scale_type_default = {
+    names,
+    get,
+    all: all2,
+    add,
+    removeAll,
+    keys: keys2,
+    entries,
+    scaleType
+  };
+  exports.NoScaleType = NoScaleType;
+  exports.add = add;
+  exports.addAlias = addAlias;
+  exports.all = all2;
+  exports.default = scale_type_default;
+  exports.entries = entries;
+  exports.get = get;
+  exports.keys = keys2;
+  exports.names = names;
+  exports.removeAll = removeAll;
+  exports.scaleType = scaleType;
+});
+
+// ../../plugins/vocaloid-cli/node_modules/@tonaljs/chord/dist/index.js
+var require_dist13 = __commonJS((exports) => {
+  Object.defineProperties(exports, {
+    __esModule: { value: true },
+    [Symbol.toStringTag]: { value: "Module" }
+  });
+  var _tonaljs_chord_detect = require_dist10();
+  var _tonaljs_chord_type = require_dist9();
+  var _tonaljs_interval = require_dist11();
+  var _tonaljs_pcset = require_dist8();
+  var _tonaljs_pitch_distance = require_dist4();
+  var _tonaljs_pitch_note = require_dist3();
+  var _tonaljs_scale_type = require_dist12();
+  var SEVENTHS = [
+    "7m",
+    "7M",
+    "7d"
+  ];
+  var TONES = {
+    "2": "9M",
+    "4": "4P",
+    "6": "6M",
+    b6: "6m",
+    "9": "9M",
+    b9: "9m",
+    "#9": "9A",
+    "+9": "9A",
+    "11": "11P",
+    "#11": "11A",
+    "+11": "11A",
+    "#4": "11A",
+    "+4": "11A",
+    "13": "13M",
+    b13: "13m",
+    b5: "5d",
+    "#5": "5A",
+    "+5": "5A"
+  };
+  var FIFTHS = ["5d", "5A"];
+  var BARE = [
+    "6",
+    "9",
+    "11",
+    "13"
+  ];
+  var MAJOR_SEVENTH = [
+    "maj7",
+    "Maj7",
+    "ma7",
+    "M7",
+    "Δ7",
+    "^7"
+  ];
+  var DIMINISHED_EXTENSION = /^(dim|o|°)(9|11)(?!\d)/;
+  var EXTENSIONS = {
+    "9": ["9M"],
+    "11": ["9M", "11P"]
+  };
+  var TOKEN = /^(add)?([b#+]?\d+|no[35]|sus[24]?|maj7|Maj7|ma7|M7|Δ7|\^7)/;
+  function composeChordType(symbol) {
+    const dim2 = DIMINISHED_EXTENSION.exec(symbol);
+    if (dim2) {
+      const rest = symbol.slice(dim2[0].length);
+      const changes = rest ? parseChanges(rest) : [];
+      const dim7 = (0, _tonaljs_chord_type.get)("dim7").intervals;
+      return changes && compose([...dim7, ...EXTENSIONS[dim2[2]]], changes);
+    }
+    for (let cut = symbol.length - 1;cut >= 0; cut--) {
+      const rest = symbol.slice(cut);
+      if (cut === 0 && !/^(\(|add|no)/.test(rest))
+        continue;
+      const base = (0, _tonaljs_chord_type.get)(symbol.slice(0, cut));
+      if (base.empty)
+        continue;
+      const changes = parseChanges(rest);
+      const composed = changes && compose(base.intervals, changes);
+      if (composed)
+        return composed;
+    }
+  }
+  function compose(base, changes) {
+    let intervals = base;
+    for (const change of changes) {
+      intervals = change(intervals);
+      if (!intervals)
+        return;
+    }
+    return new Set(intervals).size === intervals.length ? chordTypeOf(sortIntervals(intervals)) : undefined;
+  }
+  function parseChanges(src) {
+    const changes = [];
+    let rest = src;
+    let inParens = false;
+    while (rest.length)
+      if (inParens && /^[,\s]/.test(rest))
+        rest = rest.slice(1);
+      else if (!inParens && /^\s*\(/.test(rest)) {
+        rest = rest.replace(/^\s*\(/, "");
+        inParens = true;
+        if (rest[0] === ")")
+          return;
+      } else if (inParens && rest[0] === ")") {
+        rest = rest.slice(1);
+        inParens = false;
+      } else {
+        const m = TOKEN.exec(rest);
+        const change = m && changeOf(m[1] === "add", m[2], inParens);
+        if (!m || !change)
+          return;
+        changes.push(change);
+        rest = rest.slice(m[0].length);
+      }
+    return inParens || !changes.length ? undefined : changes;
+  }
+  function changeOf(add, token, inParens) {
+    if (token === "no3")
+      return without(["3m", "3M"]);
+    if (token === "no5")
+      return without([
+        "5P",
+        "5d",
+        "5A"
+      ]);
+    if (token.startsWith("sus")) {
+      const sus = token === "sus2" ? "2M" : "4P";
+      return add ? undefined : (ivls) => [...without(["3m", "3M"])(ivls), sus];
+    }
+    if (MAJOR_SEVENTH.includes(token)) {
+      if (add)
+        return;
+      return (ivls) => !inParens && ivls.some((ivl) => SEVENTHS.includes(ivl)) ? undefined : [...without(["7m", "7d"])(ivls), "7M"];
+    }
+    const interval = TONES[token];
+    if (!interval)
+      return;
+    const natural = /^\d/.test(token);
+    if (add ? FIFTHS.includes(interval) : natural && !BARE.includes(token))
+      return;
+    if (!add && natural && !inParens)
+      return;
+    return natural ? withInterval(interval) : altered(interval);
+  }
+  function without(remove) {
+    return (ivls) => ivls.filter((ivl) => !remove.includes(ivl));
+  }
+  function withInterval(interval) {
+    return (ivls) => ivls.includes(interval) ? ivls : [...ivls, interval];
+  }
+  function altered(interval) {
+    const num = interval.slice(0, -1);
+    const natural = num + ([
+      "4",
+      "5",
+      "11"
+    ].includes(num) ? "P" : "M");
+    return (ivls) => withInterval(interval)(without([natural])(ivls));
+  }
+  function sortIntervals(intervals) {
+    return intervals.map((ivl, i) => [
+      (0, _tonaljs_interval.semitones)(ivl),
+      i,
+      ivl
+    ]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(([, , ivl]) => ivl);
+  }
+  function chordTypeOf(intervals) {
+    const same = (other) => other.length === intervals.length && other.every((ivl) => intervals.includes(ivl));
+    const listed = (0, _tonaljs_chord_type.all)().find((type) => same(type.intervals));
+    if (listed)
+      return listed;
+    return {
+      ...(0, _tonaljs_pcset.get)(intervals),
+      name: "",
+      quality: qualityOf(intervals),
+      family: (0, _tonaljs_chord_type.family)(intervals),
+      complexity: (0, _tonaljs_chord_type.complexity)(intervals),
+      intervals,
+      aliases: []
+    };
+  }
+  function qualityOf(intervals) {
+    return intervals.includes("5A") ? "Augmented" : intervals.includes("3M") ? "Major" : intervals.includes("5d") ? "Diminished" : intervals.includes("3m") ? "Minor" : "Unknown";
+  }
+  function degreeNumber(num) {
+    return num === 9 || num === 11 || num === 13 ? num : (num - 1) % 7 + 1;
+  }
+  function intervalToDegree(ivl) {
+    const i = (0, _tonaljs_interval.get)(ivl);
+    if (i.empty || i.dir < 0)
+      return "";
+    return (i.alt < 0 ? "b".repeat(-i.alt) : "#".repeat(i.alt)) + degreeNumber(i.num);
+  }
+  var DEGREE = /^(b*|#*)([1-9]\d*)$/;
+  function degreeToInterval(degree) {
+    const m = DEGREE.exec(degree);
+    if (!m)
+      return "";
+    const [, acc, numStr] = m;
+    const num = +numStr;
+    const alt = acc[0] === "b" ? -acc.length : acc.length;
+    return num + ([
+      1,
+      4,
+      5
+    ].includes((num - 1) % 7 + 1) ? alt === 0 ? "P" : alt > 0 ? "A".repeat(alt) : "d".repeat(-alt) : alt === 0 ? "M" : alt === -1 ? "m" : alt > 0 ? "A".repeat(alt) : "d".repeat(-alt - 1));
+  }
+  function degreeNum(degree) {
+    const m = DEGREE.exec(degree);
+    return m ? +m[2] : NaN;
+  }
+  var PROBABLE = [
+    "1",
+    "b9",
+    "9",
+    "b3",
+    "3",
+    "11",
+    "#11",
+    "5",
+    "b13",
+    "13",
+    "b7",
+    "7"
+  ];
+  function probableDegree(semitones, degrees2) {
+    const has2 = (num) => degrees2.some((d) => degreeNum(d) === num);
+    const s = (semitones % 12 + 12) % 12;
+    return s === 3 && degrees2.includes("3") ? "#9" : s === 5 && !has2(3) ? "4" : s === 9 && !has2(7) ? "6" : PROBABLE[s];
+  }
+  function sortByImportance(degrees2) {
+    const find = (...nums) => nums.map((num) => degrees2.find((d) => degreeNum(d) === num)).find((d) => d !== undefined);
+    const third = find(3, 4, 2, 11);
+    const fifth = find(5);
+    const seventh2 = find(7, 6);
+    const root = find(1);
+    const extensions = degrees2.filter((d) => d !== third && d !== fifth && d !== seventh2 && d !== root);
+    const named = extensions.reduce((top, d) => top === undefined || degreeNum(d) > degreeNum(top) ? d : top, undefined);
+    const isAltered = (d) => d[0] === "b" || d[0] === "#";
+    const altered2 = extensions.filter((d) => d !== named && isAltered(d));
+    const implied = extensions.filter((d) => d !== named && !isAltered(d));
+    return [
+      third,
+      seventh2,
+      fifth !== "5" ? fifth : undefined,
+      named,
+      ...altered2,
+      root,
+      ...implied,
+      fifth === "5" ? fifth : undefined
+    ].filter((d) => d !== undefined);
+  }
+  function baseTensions(formula2) {
+    const has2 = (...degrees2) => degrees2.some((d) => formula2.includes(d));
+    if (has2("b3")) {
+      if (has2("b5") && has2("bb7"))
+        return [
+          "9",
+          "11",
+          "b13",
+          "7"
+        ];
+      if (has2("b5"))
+        return [
+          "9",
+          "11",
+          "b13"
+        ];
+      if (has2("7"))
+        return [
+          "9",
+          "11",
+          "13"
+        ];
+      if (has2("6"))
+        return [
+          "9",
+          "11",
+          "7"
+        ];
+      return ["9", "11"];
+    }
+    if (has2("3")) {
+      if (has2("b7") && has2("#5"))
+        return ["9", "#11"];
+      if (has2("b7"))
+        return [
+          "b9",
+          "9",
+          "#9",
+          "#11",
+          "b13",
+          "13"
+        ];
+      if (has2("#5"))
+        return ["9", "#11"];
+      if (has2("6"))
+        return [
+          "9",
+          "#11",
+          "7"
+        ];
+      return [
+        "9",
+        "#11",
+        "13"
+      ];
+    }
+    if (has2("b7"))
+      return [
+        "b9",
+        "9",
+        "13"
+      ];
+    return [
+      "9",
+      "11",
+      "13"
+    ];
+  }
+  function degreePc(degree) {
+    const ivl = degreeToInterval(degree);
+    return ivl ? ((0, _tonaljs_interval.semitones)(ivl) % 12 + 12) % 12 : -1;
+  }
+  function tensionsOf(formula2) {
+    if (!formula2.length)
+      return [];
+    const tones = new Set(formula2.map(degreePc));
+    const has2 = (d) => formula2.includes(d);
+    const major = has2("3");
+    return baseTensions(formula2).filter((t) => {
+      if (tones.has(degreePc(t)))
+        return false;
+      if (major && t === "9" && (has2("b9") || has2("#9")))
+        return false;
+      if (major && (t === "b9" || t === "#9") && has2("9"))
+        return false;
+      if (t === "b13" && has2("13"))
+        return false;
+      if (t === "13" && has2("b13"))
+        return false;
+      return true;
+    });
+  }
+  function slotPcs(formula2) {
+    const has2 = (...degrees2) => degrees2.some((d) => formula2.includes(d));
+    const pcs = [];
+    if (has2("b3", "3"))
+      pcs.push(3, 4);
+    if (has2("b5", "5", "#5"))
+      pcs.push(6, 7, 8);
+    if (has2("bb7"))
+      pcs.push(9, 10, 11);
+    else if (has2("b7", "7"))
+      pcs.push(10, 11);
+    return new Set(pcs);
+  }
+  function clashes(pc, tones, slots, tensions2) {
+    if (tones.has(pc) || tensions2.has(pc))
+      return false;
+    return tones.has((pc + 11) % 12) || slots.has(pc);
+  }
+  var COMMON_CHORD_SCALES = [
+    "major",
+    "dorian",
+    "phrygian",
+    "lydian",
+    "mixolydian",
+    "aeolian",
+    "locrian",
+    "melodic minor",
+    "dorian b2",
+    "lydian augmented",
+    "lydian dominant",
+    "mixolydian b6",
+    "locrian #2",
+    "altered",
+    "harmonic minor",
+    "locrian 6",
+    "major augmented",
+    "dorian #4",
+    "phrygian dominant",
+    "lydian #9",
+    "ultralocrian",
+    "whole-half diminished",
+    "half-whole diminished",
+    "whole tone"
+  ];
+  function chromaPcs(chroma, from = 0) {
+    const pcs = [];
+    for (let i = 0;i < chroma.length; i++)
+      if (chroma[i] === "1")
+        pcs.push((i - from + 12) % 12);
+    return pcs;
+  }
+  var simple = (degree) => (degreeNum(degree) - 1) % 7 + 1;
+  var pcDistance = (a, b) => {
+    const d = ((b - a) % 12 + 12) % 12;
+    return d > 6 ? d - 12 : d;
+  };
+  function closest(candidates, degree) {
+    if (candidates.includes(degree))
+      return degree;
+    const pc = degreePc(degree);
+    let best = candidates[0];
+    let bestDist = Infinity;
+    for (const candidate of candidates) {
+      const d = pcDistance(pc, degreePc(candidate));
+      const dist = Math.abs(d) - (d > 0 ? 0.5 : 0);
+      if (dist < bestDist) {
+        best = candidate;
+        bestDist = dist;
+      }
+    }
+    return best;
+  }
+  function fitDegreeIn(degree, formula2, tensions2, scale) {
+    const num = simple(degree);
+    const pc = degreePc(degree);
+    if (Number.isNaN(num) || pc < 0 || !formula2.length)
+      return "";
+    const sameNumber = (list) => list.filter((d) => simple(d) === num);
+    if (formula2.includes(degree))
+      return degree;
+    const inScale = !scale || scale.some((d) => degreePc(d) === pc);
+    if (tensions2.includes(degree) && inScale)
+      return degree;
+    const tones = sameNumber(formula2);
+    if (tones.length)
+      return closest(tones, degree);
+    const samePc = formula2.find((d) => degreePc(d) === pc);
+    if (samePc)
+      return samePc;
+    if (scale) {
+      const step = scale.find((d) => simple(d) === num);
+      if (step)
+        return step.replace(/\d+$/, "") + degreeNum(degree);
+    }
+    const available = sameNumber(tensions2);
+    if (available.length)
+      return closest(available, degree);
+    if (num === 3) {
+      const sus = formula2.find((d) => simple(d) === 4 || simple(d) === 2);
+      if (sus)
+        return sus;
+    }
+    return degree;
+  }
+  var CONTAINED_TYPES = [
+    "M",
+    "m",
+    "dim",
+    "aug",
+    "maj7",
+    "7",
+    "m7",
+    "m7b5",
+    "dim7",
+    "mMaj7",
+    "6",
+    "m6"
+  ].map((name) => ({
+    name,
+    symbol: name === "M" ? "" : name,
+    intervals: (0, _tonaljs_chord_type.get)(name).intervals
+  }));
+  var accidentals$1 = (pc) => pc.length - 1;
+  function rooted(chordName) {
+    const chord2 = get(chordName);
+    return chord2.empty || !chord2.tonic ? undefined : chord2;
+  }
+  var has = (chordName, ...degrees2) => {
+    const f = formula(chordName);
+    return degrees2.every((d) => f.includes(d));
+  };
+  var isDominant = (chordName) => has(chordName, "3", "b7");
+  var isTarget = (chordName) => has(chordName, "5");
+  var seventh = (root) => (0, _tonaljs_pitch_note.note)(root).pc + "7";
+  function tritoneSubstitute(chordName) {
+    const chord2 = rooted(chordName);
+    if (!chord2 || !isDominant(chordName))
+      return "";
+    const flat = (0, _tonaljs_pitch_distance.transpose)(chord2.tonic, "5d");
+    const sharp = (0, _tonaljs_pitch_distance.transpose)(chord2.tonic, "4A");
+    return transpose(chordName, accidentals$1(sharp) < accidentals$1(flat) ? "4A" : "5d");
+  }
+  function secondaryDominant(chordName) {
+    const chord2 = rooted(chordName);
+    if (!chord2 || !isTarget(chordName))
+      return "";
+    return seventh((0, _tonaljs_pitch_distance.transpose)(chord2.tonic, "5P"));
+  }
+  function relatedTwo(chordName, options = {}) {
+    const chord2 = rooted(chordName);
+    if (!chord2 || !isDominant(chordName))
+      return "";
+    const minor = options.minor ?? has(chordName, "b9");
+    return (0, _tonaljs_pitch_note.note)((0, _tonaljs_pitch_distance.transpose)(chord2.tonic, "5P")).pc + (minor ? "m7b5" : "m7");
+  }
+  function backdoor(chordName) {
+    const chord2 = rooted(chordName);
+    if (!chord2 || !isTarget(chordName))
+      return "";
+    return seventh((0, _tonaljs_pitch_distance.transpose)(chord2.tonic, "-2M"));
+  }
+  function passingDiminished(from, to) {
+    const a = rooted(from);
+    const b = rooted(to);
+    if (!a || !b)
+      return "";
+    const step = (0, _tonaljs_pitch_distance.transpose)(a.tonic, "2M");
+    if ((0, _tonaljs_pitch_note.note)(step).pc !== (0, _tonaljs_pitch_note.note)(b.tonic).pc)
+      return "";
+    return (0, _tonaljs_pitch_note.note)((0, _tonaljs_pitch_distance.transpose)(b.tonic, "-2m")).pc + "dim7";
+  }
+  function contained(chordName) {
+    const chord2 = rooted(chordName);
+    if (!chord2)
+      return [];
+    const pcs = new Set(chord2.notes.map((n) => (0, _tonaljs_pitch_note.note)(n).pc));
+    const root = (0, _tonaljs_pitch_note.note)(chord2.tonic).pc;
+    const found = [];
+    for (const tone of chord2.notes) {
+      const pc = (0, _tonaljs_pitch_note.note)(tone).pc;
+      if (pc === root || found.some((f) => f.symbol.startsWith(pc + "|")))
+        continue;
+      const fits = CONTAINED_TYPES.map((type) => ({
+        symbol: pc + "|" + type.symbol,
+        notes: type.intervals.map((ivl) => (0, _tonaljs_pitch_note.note)((0, _tonaljs_pitch_distance.transpose)(pc, ivl)).pc)
+      })).filter((c) => c.notes.every((n) => pcs.has(n)));
+      const largest = fits.filter((c) => !fits.some((other) => other.notes.length > c.notes.length && c.notes.every((n) => other.notes.includes(n))));
+      found.push(...largest.sort((a, b) => b.notes.length - a.notes.length));
+    }
+    return found.filter((c) => !found.some((other) => other.notes.length > c.notes.length && c.notes.every((n) => other.notes.includes(n)))).map((c) => c.symbol.replace("|", ""));
+  }
+  var PLAIN = [
+    "C",
+    "Db",
+    "D",
+    "Eb",
+    "E",
+    "F",
+    "F#",
+    "G",
+    "Ab",
+    "A",
+    "Bb",
+    "B"
+  ];
+  var simpleRoot = (pc) => accidentals$1(pc) < 2 ? pc : PLAIN[(0, _tonaljs_pitch_note.note)(pc).chroma];
+  function containing(noteName, options = {}) {
+    const n = (0, _tonaljs_pitch_note.note)(noteName);
+    if (n.empty)
+      return [];
+    const types = options.types ?? [
+      "maj7",
+      "7",
+      "m7"
+    ];
+    const result = [];
+    for (const type of types) {
+      const chordType = (0, _tonaljs_chord_type.get)(type);
+      if (chordType.empty)
+        return [];
+      const symbol = chordType.aliases.includes(type) ? type : chordType.aliases[0];
+      const f = formula(symbol);
+      for (const degree of [...f, ...tensionsOf(f)]) {
+        const ivl = degreeToInterval(degree);
+        const root = simpleRoot((0, _tonaljs_pitch_note.note)((0, _tonaljs_pitch_distance.transpose)(n.pc, "-" + ivl)).pc);
+        if (!root || getChord(symbol, root).empty)
+          continue;
+        result.push({
+          chord: root + (symbol === "M" ? "" : symbol),
+          degree
+        });
+      }
+    }
+    return result;
+  }
+  function substitutes(chordName, options = {}) {
+    const chord2 = rooted(chordName);
+    if (!chord2)
+      return [];
+    const result = [];
+    const kinds = options.kinds;
+    const add = (kind, ...chords) => {
+      if ((!kinds || kinds.includes(kind)) && chords.every((c) => c))
+        result.push({
+          chords,
+          kind
+        });
+    };
+    const name = chordName;
+    if (isDominant(name)) {
+      add("tritone substitute", tritoneSubstitute(name));
+      add("backdoor", backdoor((0, _tonaljs_pitch_distance.transpose)(chord2.tonic, "4P")));
+    }
+    for (const c of contained(name))
+      add("contained", c);
+    if (isDominant(name))
+      add("related ii", relatedTwo(name, { minor: options.minor }), name);
+    const next = options.next;
+    if (next && rooted(next)) {
+      const same = (approach) => approach && rooted(approach)?.symbol === chord2.symbol ? "" : approach;
+      const dominant = secondaryDominant(next);
+      add("secondary dominant", name, same(dominant));
+      add("substitute dominant", name, same(tritoneSubstitute(dominant)));
+      add("passing diminished", name, passingDiminished(name, next));
+    }
+    return result;
+  }
+  var FLATS = "C Db D Eb E F Gb G Ab A Bb B".split(" ");
+  var LETTERS = "FCGDAEB";
+  var SEMITONES = {
+    C: 0,
+    D: 2,
+    E: 4,
+    F: 5,
+    G: 7,
+    A: 9,
+    B: 11
+  };
+  var mod = (n, m) => (n % m + m) % m;
+  var alterationOf = (fifths) => Math.floor((fifths + 1) / 7);
+  var accidentals = (fifths) => Math.abs(alterationOf(fifths));
+  var inWindow = (chroma, lo) => lo + mod(mod(7 * chroma, 12) - lo, 12);
+  function nameOf(fifths, midi) {
+    const letter = LETTERS[mod(fifths + 1, 7)];
+    const alt = alterationOf(fifths);
+    const pc = letter + (alt < 0 ? "b".repeat(-alt) : "#".repeat(alt));
+    return midi === null ? pc : pc + ((midi - SEMITONES[letter] - alt) / 12 - 1);
+  }
+  function readInput(value) {
+    if (typeof value === "number") {
+      if (!Number.isFinite(value))
+        return null;
+      const midi = Math.round(value);
+      return {
+        chroma: mod(midi, 12),
+        midi
+      };
+    }
+    if (typeof value !== "string")
+      return null;
+    const n = (0, _tonaljs_pitch_note.note)(value);
+    if (n.empty)
+      return null;
+    return n.oct === undefined ? {
+      chroma: n.chroma,
+      midi: null
+    } : {
+      chroma: n.chroma,
+      midi: n.midi
+    };
+  }
+  function compact(chromas) {
+    let best = [];
+    let span = Infinity;
+    let acc = Infinity;
+    for (let lo = -13;lo <= 7; lo++) {
+      const fifths = chromas.map((c) => inWindow(c, lo));
+      const s = Math.max(...fifths) - Math.min(...fifths);
+      const a = fifths.reduce((sum, f) => sum + accidentals(f), 0);
+      if (s < span || s === span && a < acc) {
+        best = fifths;
+        span = s;
+        acc = a;
+      }
+    }
+    return best;
+  }
+  function asChord(chromas, names) {
+    const symbol = (0, _tonaljs_chord_detect.detect)(names)[0];
+    if (!symbol)
+      return null;
+    const chord2 = get(symbol);
+    if (chord2.empty || !chord2.tonic)
+      return null;
+    const root = (0, _tonaljs_pitch_note.note)(chord2.tonic).coord[0];
+    let best = null;
+    let score = [];
+    for (const r of [root, root > 0 ? root - 12 : root + 12]) {
+      const tonic = nameOf(r, null);
+      const notes2 = chord2.intervals.filter((i) => !i.startsWith("-")).map((i) => (0, _tonaljs_pitch_note.note)((0, _tonaljs_pitch_distance.transpose)(tonic, i)));
+      const fifths = chromas.map((c) => notes2.find((n) => !n.empty && n.chroma === c)?.coord[0]);
+      if (fifths.some((f) => f === undefined))
+        return null;
+      const s = [
+        accidentals(r),
+        notes2.reduce((sum, n) => sum + accidentals(n.coord[0]), 0),
+        r
+      ];
+      if (!best || s[0] < score[0] || s[0] === score[0] && (s[1] < score[1] || s[1] === score[1] && s[2] < score[2])) {
+        best = fifths;
+        score = s;
+      }
+    }
+    return best;
+  }
+  function spell(notes2) {
+    if (!Array.isArray(notes2))
+      return [];
+    const inputs = notes2.map(readInput);
+    const valid = inputs.filter((x) => x !== null);
+    if (!valid.length)
+      return notes2.map(() => "");
+    const chromas = valid.map((x) => x.chroma);
+    const fifths = asChord(chromas, valid.map((x) => x.midi === null ? FLATS[x.chroma] : FLATS[x.chroma] + (Math.floor(x.midi / 12) - 1))) ?? compact(chromas);
+    let i = 0;
+    return inputs.map((x) => x === null ? "" : nameOf(fifths[i++], x.midi));
+  }
+  var NoChord = {
+    empty: true,
+    name: "",
+    symbol: "",
+    root: "",
+    bass: "",
+    rootDegree: 0,
+    type: "",
+    tonic: null,
+    setNum: NaN,
+    quality: "Unknown",
+    family: "",
+    complexity: 0,
+    chroma: "",
+    normalized: "",
+    aliases: [],
+    notes: [],
+    intervals: []
+  };
+  var NoChordSymbol = {
+    ...NoChord,
+    empty: false,
+    name: "no chord",
+    symbol: "N.C.",
+    type: "no chord",
+    aliases: ["N.C.", "NC"]
+  };
+  var isNoChord = (name) => /^N\.?C\.?$/i.test(name);
+  function tokenize(name) {
+    if (typeof name !== "string")
+      return [
+        "",
+        "",
+        ""
+      ];
+    const [letter, acc, oct, type] = (0, _tonaljs_pitch_note.tokenizeNote)(name);
+    if (letter === "")
+      return tokenizeBass("", name);
+    else if (letter === "A" && type === "ug")
+      return tokenizeBass("", "aug");
+    else
+      return tokenizeBass(letter + acc, oct + type);
+  }
+  function tokenizeBass(note, chord2) {
+    const split = chord2.split("/");
+    if (split.length === 1)
+      return [
+        note,
+        split[0],
+        ""
+      ];
+    const [letter, acc, oct, type] = (0, _tonaljs_pitch_note.tokenizeNote)(split[1]);
+    if (letter !== "" && oct === "" && type === "")
+      return [
+        note,
+        split[0],
+        letter + acc
+      ];
+    else
+      return [
+        note,
+        chord2,
+        ""
+      ];
+  }
+  function get(src) {
+    if (Array.isArray(src))
+      return getChord(src[1] || "", src[0], src[2]);
+    else if (typeof src !== "string" || src === "")
+      return NoChord;
+    else {
+      const [tonic, type, bass3] = tokenize(src);
+      const chord2 = getChord(type, tonic, bass3);
+      return chord2.empty ? getChord(src) : chord2;
+    }
+  }
+  function getChord(typeName, optionalTonic, optionalBass) {
+    if (typeof typeName !== "string")
+      return NoChord;
+    if (!optionalTonic && !optionalBass && isNoChord(typeName))
+      return NoChordSymbol;
+    let listed = (0, _tonaljs_chord_type.get)(typeName);
+    let composed = listed.empty ? composeChordType(typeName) : undefined;
+    const compact2 = typeName.replace(/\s+/g, "");
+    if (listed.empty && !composed && compact2 !== typeName) {
+      typeName = compact2;
+      listed = (0, _tonaljs_chord_type.get)(typeName);
+      composed = listed.empty ? composeChordType(typeName) : undefined;
+    }
+    const type = composed || listed;
+    const tonic = (0, _tonaljs_pitch_note.note)(optionalTonic || "");
+    const bass3 = (0, _tonaljs_pitch_note.note)(optionalBass || "");
+    if (type.empty || optionalTonic && tonic.empty || optionalBass && bass3.empty)
+      return NoChord;
+    const bassInterval = (0, _tonaljs_pitch_distance.distance)(tonic.pc, bass3.pc);
+    const bassIndex = type.intervals.indexOf(bassInterval);
+    const hasRoot = bassIndex >= 0;
+    const root = hasRoot ? bass3 : (0, _tonaljs_pitch_note.note)("");
+    const rootDegree = bassIndex === -1 ? NaN : bassIndex + 1;
+    const hasBass = bass3.pc && bass3.pc !== tonic.pc;
+    const intervals = Array.from(type.intervals);
+    if (hasRoot)
+      for (let i = 1;i < rootDegree; i++) {
+        const num = intervals[0][0];
+        const quality = intervals[0][1];
+        const newNum = parseInt(num, 10) + 7;
+        intervals.push(`${newNum}${quality}`);
+        intervals.shift();
+      }
+    else if (hasBass) {
+      const ivl = (0, _tonaljs_interval.subtract)((0, _tonaljs_pitch_distance.distance)(tonic.pc, bass3.pc), "8P");
+      if (ivl)
+        intervals.unshift(ivl);
+    }
+    const notes2 = tonic.empty ? [] : intervals.map((i) => (0, _tonaljs_pitch_distance.transpose)(tonic.pc, i));
+    typeName = composed || type.aliases.indexOf(typeName) !== -1 ? typeName : type.aliases[0];
+    const symbol = `${tonic.empty ? "" : tonic.pc}${typeName}${hasRoot && rootDegree > 1 ? "/" + root.pc : hasBass ? "/" + bass3.pc : ""}`;
+    const tonicName = optionalTonic ? tonic.pc : "";
+    const name = `${type.name ? `${tonicName ? tonicName + " " : ""}${type.name}` : tonicName + typeName}${hasRoot && rootDegree > 1 ? " over " + root.pc : hasBass ? " over " + bass3.pc : ""}`;
+    return {
+      ...type,
+      name,
+      symbol,
+      tonic: tonic.pc,
+      type: type.name,
+      root: root.pc,
+      bass: hasBass ? bass3.pc : "",
+      intervals,
+      rootDegree,
+      notes: notes2
+    };
+  }
+  var chord = get;
+  function transpose(chordName, interval) {
+    const [tonic, type, bass3] = tokenize(chordName);
+    if (!tonic)
+      return chordName;
+    const tr = (0, _tonaljs_pitch_distance.transpose)(bass3, interval);
+    const slash = tr ? "/" + tr : "";
+    return (0, _tonaljs_pitch_distance.transpose)(tonic, interval) + type + slash;
+  }
+  function chordScales(name, options) {
+    const s = get(name);
+    const isChordIncluded = (0, _tonaljs_pcset.isSupersetOf)(s.chroma);
+    const names = (0, _tonaljs_scale_type.all)().filter((scale) => isChordIncluded(scale.chroma)).map((scale) => scale.name);
+    if (!options?.key)
+      return names;
+    return rankScales(name, names, options);
+  }
+  function chordScale(name, options = {}) {
+    const chord2 = get(name);
+    if (chord2.empty || !chord2.tonic)
+      return "";
+    const ranked = rankScales(name, chordScales(name), options);
+    return ranked.length ? `${chord2.tonic} ${ranked[0]}` : "";
+  }
+  function chordPcs(name, tensions2) {
+    const chord2 = get(name);
+    const root = (0, _tonaljs_pitch_note.note)(chord2.tonic || "");
+    if (chord2.empty || root.empty)
+      return;
+    const f = formula(name);
+    const tones = new Set(f.map(degreePc));
+    const bass3 = (0, _tonaljs_pitch_note.note)(chord2.bass);
+    if (!bass3.empty)
+      tones.add((bass3.chroma - root.chroma + 12) % 12);
+    const list = tensions2 ?? tensionsOf(f);
+    return {
+      root: root.chroma,
+      tones,
+      slots: slotPcs(f),
+      tensions: new Set(list.map(degreePc).filter((pc) => pc >= 0))
+    };
+  }
+  function keyPcs(key, from) {
+    const i = key.indexOf(" ");
+    if (i === -1)
+      return;
+    const tonic = (0, _tonaljs_pitch_note.note)(key.slice(0, i));
+    const type = (0, _tonaljs_scale_type.get)(key.slice(i + 1));
+    if (tonic.empty || type.empty)
+      return;
+    return chromaPcs(type.chroma, (from - tonic.chroma + 12) % 12);
+  }
+  function rankScales(name, names, options) {
+    const pcs = chordPcs(name, options.tensions);
+    if (!pcs)
+      return [];
+    const key = options.key ? keyPcs(options.key, pcs.root) : undefined;
+    if (options.key && !key)
+      return [];
+    const inKey = new Set(key ?? []);
+    const common = COMMON_CHORD_SCALES.map((n) => (0, _tonaljs_scale_type.get)(n).name);
+    return names.map((scaleName, i) => {
+      const scale = chromaPcs((0, _tonaljs_scale_type.get)(scaleName).chroma);
+      const out = key ? scale.filter((pc) => !inKey.has(pc)).length : 0;
+      const order = common.indexOf(scaleName);
+      const agrees = !scale.some((pc) => pcs.slots.has(pc) && !pcs.tones.has(pc) && !pcs.tensions.has(pc));
+      return {
+        scaleName,
+        group: key !== undefined && out === 0 && scale.length === inKey.size ? 0 : order === -1 ? 3 : agrees ? 1 : 2,
+        out,
+        notSeven: scale.length === 7 ? 0 : 1,
+        shared: key ? scale.length - out : 0,
+        order: order === -1 ? common.length + i : order
+      };
+    }).sort((a, b) => a.group - b.group || a.out - b.out || a.notSeven - b.notSeven || b.shared - a.shared || a.order - b.order).map((r) => r.scaleName);
+  }
+  function tensions(name) {
+    return tensionsOf(formula(name));
+  }
+  function classify(name, noteName, options = {}) {
+    const pcs = chordPcs(name, options.tensions);
+    const n = (0, _tonaljs_pitch_note.note)(noteName);
+    if (!pcs || n.empty)
+      return "";
+    const scaleName = options.scale ?? (options.key ? chordScale(name, {
+      key: options.key,
+      tensions: options.tensions
+    }) : undefined);
+    const scale = scaleName === undefined ? undefined : keyPcs(scaleName, pcs.root);
+    if (scaleName !== undefined && !scale)
+      return "";
+    const pc = (n.chroma - pcs.root + 12) % 12;
+    if (pcs.tones.has(pc))
+      return "chord tone";
+    if (clashes(pc, pcs.tones, pcs.slots, pcs.tensions))
+      return "avoid";
+    return (scale ? new Set(scale) : pcs.tensions).has(pc) ? "tension" : "outside";
+  }
+  function extended(chordName) {
+    const s = get(chordName);
+    const isSuperset = (0, _tonaljs_pcset.isSupersetOf)(s.chroma);
+    return (0, _tonaljs_chord_type.all)().filter((chord2) => isSuperset(chord2.chroma)).map((chord2) => s.tonic + chord2.aliases[0]);
+  }
+  function reduced(chordName) {
+    const s = get(chordName);
+    const isSubset = (0, _tonaljs_pcset.isSubsetOf)(s.chroma);
+    return (0, _tonaljs_chord_type.all)().filter((chord2) => isSubset(chord2.chroma)).map((chord2) => s.tonic + chord2.aliases[0]);
+  }
+  function notes(chordName, tonic) {
+    const chord2 = get(chordName);
+    const note = tonic || chord2.tonic;
+    if (!note || chord2.empty)
+      return [];
+    return chord2.intervals.map((ivl) => (0, _tonaljs_pitch_distance.transpose)(note, ivl));
+  }
+  function degrees(chordName, tonic) {
+    const chord2 = get(chordName);
+    const note = tonic || tonicOf(chordName) || chord2.tonic;
+    const transpose2 = (0, _tonaljs_pitch_distance.tonicIntervalsTransposer)(chord2.intervals, note);
+    return (degree) => degree ? transpose2(degree > 0 ? degree - 1 : degree) : "";
+  }
+  function steps(chordName, tonic) {
+    const chord2 = get(chordName);
+    const note = tonic || tonicOf(chordName) || chord2.tonic;
+    return (0, _tonaljs_pitch_distance.tonicIntervalsTransposer)(chord2.intervals, note);
+  }
+  function bass2(chordName, octave) {
+    const chord2 = get(chordName);
+    const pc = (0, _tonaljs_pitch_note.note)(chord2.bass || chord2.tonic || "").pc;
+    if (chord2.empty || !pc)
+      return "";
+    if (octave === undefined)
+      return pc;
+    return Number.isInteger(octave) ? pc + octave : "";
+  }
+  function typeIntervals(chord2) {
+    const ivls = chord2.intervals;
+    if (chord2.rootDegree > 1) {
+      const moved = ivls.length - (chord2.rootDegree - 1);
+      return [...ivls.slice(moved).map((ivl) => {
+        const [, num, quality] = /^(\d+)(.*)$/.exec(ivl) || [];
+        return `${+num - 7}${quality}`;
+      }), ...ivls.slice(0, moved)];
+    }
+    return chord2.bass ? ivls.slice(1) : ivls;
+  }
+  function formula(chordName) {
+    const chord2 = get(chordName);
+    return chord2.empty ? [] : typeIntervals(chord2).map(intervalToDegree);
+  }
+  function degreeOf(chordName, noteName) {
+    const chord2 = get(chordName);
+    const tonic = (0, _tonaljs_pitch_note.note)(chord2.tonic || "");
+    const n = (0, _tonaljs_pitch_note.note)(noteName);
+    if (chord2.empty || tonic.empty || n.empty)
+      return "";
+    const dist = (n.chroma - tonic.chroma + 12) % 12;
+    const ivls = typeIntervals(chord2);
+    const degrees2 = ivls.map(intervalToDegree);
+    const index = ivls.findIndex((ivl) => (0, _tonaljs_interval.semitones)(ivl) % 12 === dist);
+    return index !== -1 ? degrees2[index] : probableDegree(dist, degrees2);
+  }
+  function noteOf(chordName, degree) {
+    const chord2 = get(chordName);
+    const ivl = typeof degree === "string" ? degreeToInterval(degree) : "";
+    return chord2.empty || !chord2.tonic || !ivl ? "" : (0, _tonaljs_pitch_distance.transpose)(chord2.tonic, ivl);
+  }
+  function degreesByImportance(chordName) {
+    return sortByImportance(formula(chordName));
+  }
+  function tonicOf(chordName) {
+    return Array.isArray(chordName) && chordName.length > 1 ? chordName[0] : undefined;
+  }
+  function scaleDegrees(scaleName, root) {
+    const i = scaleName.indexOf(" ");
+    if (i === -1)
+      return;
+    const tonic = (0, _tonaljs_pitch_note.note)(scaleName.slice(0, i));
+    const type = (0, _tonaljs_scale_type.get)(scaleName.slice(i + 1));
+    if (tonic.empty || type.empty)
+      return;
+    return type.intervals.map((ivl) => intervalToDegree((0, _tonaljs_pitch_distance.distance)(root, (0, _tonaljs_pitch_distance.transpose)(tonic.pc, ivl))));
+  }
+  function fitDegree(degree, to, options = {}) {
+    if (typeof degree !== "string")
+      return "";
+    const f = formula(to);
+    if (!f.length)
+      return "";
+    let scale;
+    if (options.scale) {
+      const root = get(to).tonic || "C";
+      scale = scaleDegrees(options.scale, root);
+      if (!scale)
+        return "";
+    }
+    return fitDegreeIn(degree, f, tensionsOf(f), scale);
+  }
+  function fitNote(noteName, from, to, options = {}) {
+    const n = (0, _tonaljs_pitch_note.note)(noteName);
+    const source = get(from);
+    const target = get(to);
+    const fromRoot = (0, _tonaljs_pitch_note.note)(source.tonic || "");
+    const toRoot = (0, _tonaljs_pitch_note.note)(target.tonic || "");
+    if (n.empty || source.empty || target.empty || fromRoot.empty || toRoot.empty)
+      return "";
+    const role = degreeOf(from, n.name);
+    const fromFormula = formula(from);
+    const sameType = fromFormula.join(" ") === formula(to).join(" ");
+    const kept = sameType || options.keep === "non-chord" && !fromFormula.includes(role);
+    const fitted = fitDegree(role, to, options);
+    if (!fitted)
+      return "";
+    const degree = kept ? role : fitted;
+    const toBass = options.bass && degree === "1" && target.bass;
+    if (sameType && fromRoot.name === toRoot.name && !toBass)
+      return n.name;
+    const pc = toBass ? target.bass : noteOf(to, degree);
+    if (!pc || n.height === undefined || n.oct === undefined)
+      return pc;
+    let motion = ((toRoot.chroma - fromRoot.chroma) % 12 + 12) % 12;
+    if (motion > 6)
+      motion -= 12;
+    const moved = n.height + motion;
+    const base = (0, _tonaljs_pitch_note.note)(pc + "0").height;
+    const below = Math.floor((moved - base) / 12);
+    const lower = base + 12 * below;
+    return pc + (lower + 12 - moved <= moved - lower ? below + 1 : below);
+  }
+  var chord_default = {
+    getChord,
+    get,
+    detect: _tonaljs_chord_detect.detect,
+    chordScales,
+    chordScale,
+    tensions,
+    classify,
+    extended,
+    reduced,
+    tokenize,
+    transpose,
+    degrees,
+    steps,
+    notes,
+    chord,
+    formula,
+    degreeOf,
+    noteOf,
+    fitDegree,
+    fitNote,
+    degreesByImportance,
+    bass: bass2,
+    tritoneSubstitute,
+    containing,
+    substitutes,
+    spell
+  };
+  exports.bass = bass2;
+  exports.chord = chord;
+  exports.chordScale = chordScale;
+  exports.chordScales = chordScales;
+  exports.classify = classify;
+  exports.containing = containing;
+  exports.default = chord_default;
+  exports.degreeOf = degreeOf;
+  exports.degrees = degrees;
+  exports.degreesByImportance = degreesByImportance;
+  Object.defineProperty(exports, "detect", {
+    enumerable: true,
+    get: function() {
+      return _tonaljs_chord_detect.detect;
+    }
+  });
+  exports.extended = extended;
+  exports.fitDegree = fitDegree;
+  exports.fitNote = fitNote;
+  exports.formula = formula;
+  exports.get = get;
+  exports.getChord = getChord;
+  exports.noteOf = noteOf;
+  exports.notes = notes;
+  exports.reduced = reduced;
+  exports.spell = spell;
+  exports.steps = steps;
+  exports.substitutes = substitutes;
+  exports.tensions = tensions;
+  exports.tokenize = tokenize;
+  exports.transpose = transpose;
+  exports.tritoneSubstitute = tritoneSubstitute;
+});
+
+// ../../plugins/vocaloid-cli/node_modules/@tonaljs/duration-value/dist/index.js
+var require_dist14 = __commonJS((exports) => {
+  Object.defineProperties(exports, {
+    __esModule: { value: true },
+    [Symbol.toStringTag]: { value: "Module" }
+  });
   var DATA = [
     [
       0.125,
       "dl",
-      ["large", "duplex longa", "maxima", "octuple", "octuple whole"]
+      [
+        "large",
+        "duplex longa",
+        "maxima",
+        "octuple",
+        "octuple whole"
+      ]
     ],
-    [0.25, "l", ["long", "longa"]],
-    [0.5, "d", ["double whole", "double", "breve"]],
-    [1, "w", ["whole", "semibreve"]],
-    [2, "h", ["half", "minim"]],
-    [4, "q", ["quarter", "crotchet"]],
-    [8, "e", ["eighth", "quaver"]],
-    [16, "s", ["sixteenth", "semiquaver"]],
-    [32, "t", ["thirty-second", "demisemiquaver"]],
-    [64, "sf", ["sixty-fourth", "hemidemisemiquaver"]],
-    [128, "h", ["hundred twenty-eighth"]],
-    [256, "th", ["two hundred fifty-sixth"]]
+    [
+      0.25,
+      "l",
+      ["long", "longa"]
+    ],
+    [
+      0.5,
+      "d",
+      [
+        "double whole",
+        "double",
+        "breve"
+      ]
+    ],
+    [
+      1,
+      "w",
+      ["whole", "semibreve"]
+    ],
+    [
+      2,
+      "h",
+      ["half", "minim"]
+    ],
+    [
+      4,
+      "q",
+      ["quarter", "crotchet"]
+    ],
+    [
+      8,
+      "e",
+      ["eighth", "quaver"]
+    ],
+    [
+      16,
+      "s",
+      ["sixteenth", "semiquaver"]
+    ],
+    [
+      32,
+      "t",
+      ["thirty-second", "demisemiquaver"]
+    ],
+    [
+      64,
+      "sf",
+      ["sixty-fourth", "hemidemisemiquaver"]
+    ],
+    [
+      128,
+      "ht",
+      ["hundred twenty-eighth"]
+    ],
+    [
+      256,
+      "th",
+      ["two hundred fifty-sixth"]
+    ]
   ];
-  var data_default = DATA;
   var VALUES = [];
-  data_default.forEach(([denominator, shorthand, names22]) => add3(denominator, shorthand, names22));
+  DATA.forEach(([denominator, shorthand, names2]) => add(denominator, shorthand, names2));
   var NoDuration = {
     empty: true,
     name: "",
@@ -7599,30 +10513,41 @@ var require_dist4 = __commonJS((exports, module) => {
     dots: "",
     names: []
   };
-  function names3() {
-    return VALUES.reduce((names22, duration) => {
-      duration.names.forEach((name) => names22.push(name));
-      return names22;
+  function names() {
+    return VALUES.reduce((names2, duration) => {
+      duration.names.forEach((name) => names2.push(name));
+      return names2;
     }, []);
   }
   function shorthands() {
     return VALUES.map((dur) => dur.shorthand);
   }
-  var REGEX5 = /^([^.]+)(\.*)$/;
-  function get5(name) {
-    const [_, simple, dots] = REGEX5.exec(name) || [];
+  var REGEX = /^([^.]+)(\.*)$/;
+  function get(name) {
+    const [_, simple, dots] = REGEX.exec(name) || [];
     const base = VALUES.find((dur) => dur.shorthand === simple || dur.names.includes(simple));
-    if (!base) {
+    if (!base)
       return NoDuration;
-    }
     const fraction2 = calcDots(base.fraction, dots.length);
     const value2 = fraction2[0] / fraction2[1];
-    return { ...base, name, dots, value: value2, fraction: fraction2 };
+    return {
+      ...base,
+      name,
+      dots,
+      value: value2,
+      fraction: fraction2
+    };
   }
-  var value = (name) => get5(name).value;
-  var fraction = (name) => get5(name).fraction;
-  var duration_value_default = { names: names3, shorthands, get: get5, value, fraction };
-  function add3(denominator, shorthand, names22) {
+  var value = (name) => get(name).value;
+  var fraction = (name) => get(name).fraction;
+  var duration_value_default = {
+    names,
+    shorthands,
+    get,
+    value,
+    fraction
+  };
+  function add(denominator, shorthand, names2) {
     VALUES.push({
       empty: false,
       dots: "",
@@ -7630,7 +10555,7 @@ var require_dist4 = __commonJS((exports, module) => {
       value: 1 / denominator,
       fraction: denominator < 1 ? [1 / denominator, 1] : [1, denominator],
       shorthand,
-      names: names22
+      names: names2
     });
   }
   function calcDots(fraction2, dots) {
@@ -7638,48 +10563,4017 @@ var require_dist4 = __commonJS((exports, module) => {
     let numerator = fraction2[0] * pow;
     let denominator = fraction2[1] * pow;
     const base = numerator;
-    for (let i = 0;i < dots; i++) {
+    for (let i = 0;i < dots; i++)
       numerator += base / Math.pow(2, i + 1);
-    }
     while (numerator % 2 === 0 && denominator % 2 === 0) {
       numerator /= 2;
       denominator /= 2;
     }
     return [numerator, denominator];
   }
+  exports.default = duration_value_default;
+  exports.fraction = fraction;
+  exports.get = get;
+  exports.names = names;
+  exports.shorthands = shorthands;
+  exports.value = value;
 });
 
-// node_modules/@tonaljs/rhythm-pattern/dist/index.js
-var require_dist5 = __commonJS((exports, module) => {
-  var __defProp2 = Object.defineProperty;
-  var __getOwnPropDesc2 = Object.getOwnPropertyDescriptor;
-  var __getOwnPropNames2 = Object.getOwnPropertyNames;
-  var __hasOwnProp2 = Object.prototype.hasOwnProperty;
-  var __export2 = (target, all5) => {
-    for (var name2 in all5)
-      __defProp2(target, name2, { get: all5[name2], enumerable: true });
-  };
-  var __copyProps = (to, from, except, desc) => {
-    if (from && typeof from === "object" || typeof from === "function") {
-      for (let key of __getOwnPropNames2(from))
-        if (!__hasOwnProp2.call(to, key) && key !== except)
-          __defProp2(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc2(from, key)) || desc.enumerable });
-    }
-    return to;
-  };
-  var __toCommonJS2 = (mod2) => __copyProps(__defProp2({}, "__esModule", { value: true }), mod2);
-  var rhythm_patterm_exports = {};
-  __export2(rhythm_patterm_exports, {
-    binary: () => binary,
-    euclid: () => euclid,
-    hex: () => hex,
-    onsets: () => onsets,
-    probability: () => probability,
-    random: () => random,
-    rotate: () => rotate4
+// ../../plugins/vocaloid-cli/node_modules/@tonaljs/time-signature/dist/index.js
+var require_dist15 = __commonJS((exports) => {
+  Object.defineProperties(exports, {
+    __esModule: { value: true },
+    [Symbol.toStringTag]: { value: "Module" }
   });
-  module.exports = __toCommonJS2(rhythm_patterm_exports);
+  var NONE = {
+    empty: true,
+    name: "",
+    upper: undefined,
+    lower: undefined,
+    type: undefined,
+    additive: []
+  };
+  var NAMES = [
+    "4/4",
+    "3/4",
+    "2/4",
+    "2/2",
+    "12/8",
+    "9/8",
+    "6/8",
+    "3/8"
+  ];
+  function names() {
+    return NAMES.slice();
+  }
+  var REGEX = /^(\d*\d(?:\+\d)*)\/(\d+)$/;
+  var ALIASES = /* @__PURE__ */ new Map([
+    ["C", "4/4"],
+    ["c", "4/4"],
+    ["C|", "2/2"],
+    ["¢", "2/2"]
+  ]);
+  var CACHE = /* @__PURE__ */ new Map;
+  function get(literal) {
+    const stringifiedLiteral = JSON.stringify(literal);
+    const cached = CACHE.get(stringifiedLiteral);
+    if (cached)
+      return cached;
+    const ts = build(parse(literal));
+    if (!ts.empty)
+      CACHE.set(stringifiedLiteral, ts);
+    return ts;
+  }
+  function parse(literal) {
+    if (typeof literal === "string") {
+      const [_, up2, low] = REGEX.exec(ALIASES.get(literal) ?? literal) || [];
+      return parse([up2, low]);
+    }
+    if (!Array.isArray(literal))
+      return [0, 0];
+    const [up, down] = literal;
+    const denominator = +down;
+    if (typeof up === "number")
+      return [up, denominator];
+    if (typeof up !== "string")
+      return [0, 0];
+    const list = up.split("+").map((n) => +n);
+    return list.length === 1 ? [list[0], denominator] : [list, denominator];
+  }
+  var time_signature_default = {
+    names,
+    parse,
+    get
+  };
+  var isPowerOfTwo = (x) => Math.log(x) / Math.log(2) % 1 === 0;
+  var isPositiveInteger = (x) => Number.isInteger(x) && x > 0;
+  function build([up, down]) {
+    const parts = Array.isArray(up) ? up : [up];
+    if (!parts.every(isPositiveInteger) || !isPositiveInteger(down))
+      return NONE;
+    const upper = parts.reduce((a, b) => a + b, 0);
+    const lower = down;
+    const name = Array.isArray(up) ? `${up.join("+")}/${down}` : `${up}/${down}`;
+    const additive = Array.isArray(up) ? up : [];
+    return {
+      empty: false,
+      name,
+      type: lower === 4 || lower === 2 ? "simple" : lower >= 8 && isPowerOfTwo(lower) && upper % 3 === 0 ? "compound" : isPowerOfTwo(lower) ? "irregular" : "irrational",
+      upper,
+      lower,
+      additive
+    };
+  }
+  exports.default = time_signature_default;
+  exports.get = get;
+  exports.names = names;
+  exports.parse = parse;
+});
+
+// ../../plugins/vocaloid-cli/node_modules/@tonaljs/time/dist/index.js
+var require_dist16 = __commonJS((exports) => {
+  Object.defineProperty(exports, Symbol.toStringTag, { value: "Module" });
+  var _tonaljs_duration_value = require_dist14();
+  var _tonaljs_time_signature = require_dist15();
+  var NO_METER = {
+    empty: true,
+    name: "",
+    bar: [0, 1],
+    beat: [0, 1],
+    pulses: []
+  };
+  function gcd(a, b) {
+    while (b !== 0) {
+      const t = a % b;
+      a = b;
+      b = t;
+    }
+    return Math.abs(a);
+  }
+  function isReduced(value) {
+    if (!Array.isArray(value) || value.length !== 2)
+      return false;
+    const [n, d] = value;
+    return Number.isSafeInteger(n) && Number.isSafeInteger(d) && d > 0 && (n === 0 ? d === 1 && !Object.is(n, -0) : gcd(n, d) === 1);
+  }
+  function terms(value) {
+    if (Array.isArray(value) && value.length === 2) {
+      const [n, d] = value;
+      if (Number.isSafeInteger(n) && Number.isSafeInteger(d) && d !== 0)
+        return d > 0 ? value : [-n, -d];
+    }
+    return frac(value);
+  }
+  function cross(a, b) {
+    if (!Array.isArray(a) || !Array.isArray(b))
+      return null;
+    if (a.length !== 2 || b.length !== 2)
+      return null;
+    const [an, ad] = a;
+    const [bn, bd] = b;
+    if (!Number.isSafeInteger(an) || !Number.isSafeInteger(ad) || !Number.isSafeInteger(bn) || !Number.isSafeInteger(bd) || ad === 0 || bd === 0)
+      return null;
+    const l = an * bd;
+    const r = bn * ad;
+    if (!Number.isSafeInteger(l) || !Number.isSafeInteger(r))
+      return null;
+    return Math.sign(l - r) * Math.sign(ad) * Math.sign(bd) + 0;
+  }
+  function addTerms(x, y) {
+    if (!x || !y)
+      return null;
+    const p = x[0] * y[1];
+    const q = y[0] * x[1];
+    if (!Number.isSafeInteger(p) || !Number.isSafeInteger(q))
+      return null;
+    return reduce(p + q, x[1] * y[1]);
+  }
+  function mulTerms(x, y) {
+    return x && y ? reduce(x[0] * y[0], x[1] * y[1]) : null;
+  }
+  function invert(x) {
+    return x && [x[1], x[0]];
+  }
+  function reduce(n, d) {
+    if (!Number.isSafeInteger(n) || !Number.isSafeInteger(d) || d === 0)
+      return null;
+    const g = gcd(n, d) || 1;
+    const sign = d < 0 ? -1 : 1;
+    return [sign * n / g + 0, sign * d / g];
+  }
+  var GRID = 1024;
+  function fromNumber(value) {
+    if (!Number.isFinite(value))
+      return null;
+    const scaled = value * GRID;
+    return Number.isInteger(scaled) ? reduce(scaled, GRID) : null;
+  }
+  var FRACTION_STRING = /^(-?\d+)\/(\d+)$/;
+  var NUMBER_STRING = /^-?\d+(\.\d+)?$/;
+  function fraction(value) {
+    if (typeof value === "number")
+      return fromNumber(value);
+    if (typeof value === "string") {
+      const text = value.trim();
+      const match = FRACTION_STRING.exec(text);
+      if (match)
+        return reduce(+match[1], +match[2]);
+      return NUMBER_STRING.test(text) ? fromNumber(+text) : null;
+    }
+    if (Array.isArray(value) && value.length === 2)
+      return reduce(value[0], value[1]);
+    return null;
+  }
+  function frac(value) {
+    return isReduced(value) ? value : fraction(value);
+  }
+  function add(a, b) {
+    const fast = addTerms(terms(a), terms(b));
+    if (fast)
+      return fast;
+    const x = frac(a);
+    const y = frac(b);
+    return x && y ? reduce(x[0] * y[1] + y[0] * x[1], x[1] * y[1]) : null;
+  }
+  function sub(a, b) {
+    const y = terms(b);
+    return y ? add(a, [-y[0], y[1]]) : null;
+  }
+  function mul(a, b) {
+    return mulTerms(terms(a), terms(b)) ?? mulTerms(frac(a), frac(b));
+  }
+  function div(a, b) {
+    const x = terms(a);
+    const y = terms(b);
+    return (y && mulTerms(x, [y[1], y[0]])) ?? mulTerms(frac(a), invert(frac(b)));
+  }
+  function compare(a, b) {
+    const sign = cross(a, b);
+    if (sign !== null)
+      return sign;
+    const x = frac(a);
+    const y = frac(b);
+    return x && y ? Math.sign(x[0] * y[1] - y[0] * x[1]) : 0;
+  }
+  function equal(a, b) {
+    const sign = cross(a, b);
+    if (sign !== null)
+      return sign === 0;
+    const x = frac(a);
+    const y = frac(b);
+    return !!x && !!y && x[0] === y[0] && x[1] === y[1];
+  }
+  function toNumber(value) {
+    const x = terms(value);
+    return x ? x[0] / x[1] + 0 : null;
+  }
+  function toString(value) {
+    const x = frac(value);
+    if (!x)
+      return "";
+    return x[1] === 1 ? `${x[0]}` : `${x[0]}/${x[1]}`;
+  }
+  function meter(timeSignature) {
+    if (isMeter(timeSignature))
+      return timeSignature;
+    const ts = (0, _tonaljs_time_signature.get)(timeSignature);
+    if (ts.empty)
+      return NO_METER;
+    const lower = ts.lower;
+    const upper = Array.isArray(ts.upper) ? ts.upper.reduce((a, b) => a + b, 0) : ts.upper;
+    if (!Number.isSafeInteger(upper * 4))
+      return NO_METER;
+    const note = (count) => reduce(count * 4, lower);
+    const pulses = ts.additive.length ? ts.additive.map(note) : ts.type === "compound" ? Array.from({ length: upper / 3 }, () => note(3)) : Array.from({ length: upper }, () => note(1));
+    return {
+      empty: false,
+      name: ts.name,
+      bar: note(upper),
+      beat: note(1),
+      pulses
+    };
+  }
+  function isMeter(value) {
+    if (typeof value !== "object" || value === null || Array.isArray(value))
+      return false;
+    const { bar, beat, pulses } = value;
+    return !!frac(bar) && !!frac(beat) && Array.isArray(pulses) && pulses.every((p) => frac(p));
+  }
+  function sum(values) {
+    let total = [0, 1];
+    for (const value of values)
+      total = value === null || total === null ? null : add(total, value);
+    return total;
+  }
+  function duration(name) {
+    const value = (0, _tonaljs_duration_value.get)(name);
+    return value.empty ? null : reduce(value.fraction[0] * 4, value.fraction[1]);
+  }
+  var BAR_BEAT = /^(\d+):(\d+)(?:\+(\d+)\/(\d+))?$/;
+  function fromBarBeat(text, timeSignature) {
+    const m = meter(timeSignature);
+    const match = typeof text === "string" ? BAR_BEAT.exec(text.trim()) : null;
+    if (m.empty || !match)
+      return null;
+    const bar = +match[1];
+    const beat = +match[2];
+    const offset = match[3] ? [+match[3], +match[4]] : [0, 1];
+    const beats = div(m.bar, m.beat);
+    if (!beats || bar < 1 || beat < 1 || beat > beats[0] / beats[1])
+      return null;
+    if (offset[1] === 0 || offset[0] >= offset[1])
+      return null;
+    return sum([
+      mul(bar - 1, m.bar),
+      mul(beat - 1, m.beat),
+      mul(offset, m.beat)
+    ]);
+  }
+  function toBarBeat(position, timeSignature) {
+    const m = meter(timeSignature);
+    const pos = frac(position);
+    if (m.empty || !pos || pos[0] < 0)
+      return "";
+    const bars2 = div(pos, m.bar);
+    if (!bars2)
+      return "";
+    const bar = Math.floor(bars2[0] / bars2[1]);
+    const inBar = sub(pos, mul(bar, m.bar) ?? NaN);
+    const beats = inBar && div(inBar, m.beat);
+    if (!beats)
+      return "";
+    const beat = Math.floor(beats[0] / beats[1]);
+    const offset = sub(beats, beat);
+    const rest = offset[0] === 0 ? "" : `+${offset[0]}/${offset[1]}`;
+    return `${bar + 1}:${beat + 1}${rest}`;
+  }
+  function metricWeight(position, timeSignature) {
+    const m = meterOf(timeSignature);
+    const pos = frac(position);
+    if (m.empty || !pos || !m.pulses.length)
+      return null;
+    let unit = pos[1];
+    for (const f of [
+      m.bar,
+      m.beat,
+      ...m.pulses
+    ])
+      unit = unit / gcd(unit, f[1]) * f[1];
+    const int = (f) => f[0] * unit / f[1];
+    const bar = int(m.bar);
+    const at = int(pos);
+    if (!Number.isSafeInteger(at) || !Number.isSafeInteger(bar))
+      return null;
+    const x = (at % bar + bar) % bar;
+    if (x === 0)
+      return 1;
+    let level = 0;
+    const pulses = m.pulses.map(int);
+    const n = pulses.length;
+    const equal2 = pulses.every((p) => p === pulses[0]);
+    for (let size = n;equal2 && size % 2 === 0 && size > 2; ) {
+      size /= 2;
+      level++;
+      if (x % (size * pulses[0]) === 0)
+        return weight(level);
+    }
+    if (n > 1)
+      level++;
+    let start = 0;
+    let span = pulses[0];
+    for (const pulse of pulses) {
+      if (x < start + pulse) {
+        span = pulse;
+        break;
+      }
+      start += pulse;
+    }
+    if (x === start)
+      return weight(level);
+    let a = x - start;
+    let b = span;
+    let g = gcd(a, b);
+    a /= g;
+    b /= g;
+    let beats = span / int(m.beat);
+    for (let i = 0;i < 64; i++) {
+      level++;
+      const byBeats = Number.isInteger(beats) && beats > 1;
+      const split = smallestPrime(byBeats ? beats : b);
+      beats = byBeats ? beats / split : 0;
+      a = a * split % b;
+      if (a === 0)
+        return weight(level);
+      g = gcd(a, b);
+      a /= g;
+      b /= g;
+    }
+    return null;
+  }
+  var weight = (level) => 2 ** -level;
+  var METERS = /* @__PURE__ */ new Map;
+  function meterOf(timeSignature) {
+    if (typeof timeSignature !== "string")
+      return meter(timeSignature);
+    let m = METERS.get(timeSignature);
+    if (!m) {
+      m = meter(timeSignature);
+      if (METERS.size < 1000)
+        METERS.set(timeSignature, m);
+    }
+    return m;
+  }
+  function smallestPrime(n) {
+    for (let p = 2;p * p <= n; p++)
+      if (n % p === 0)
+        return p;
+    return n;
+  }
+  function onsets(pattern, step, start = 0) {
+    const size = frac(step);
+    const from = frac(start);
+    if (!Array.isArray(pattern) || !size || !from)
+      return [];
+    if (!pattern.every((x) => x === 0 || x === 1))
+      return [];
+    const positions = [];
+    for (let i = 0;i < pattern.length; i++) {
+      if (pattern[i] !== 1)
+        continue;
+      const position = sum([from, mul(size, i)]);
+      if (!position)
+        return [];
+      positions.push(position);
+    }
+    return positions;
+  }
+  exports.add = add;
+  exports.compare = compare;
+  exports.div = div;
+  exports.duration = duration;
+  exports.equal = equal;
+  exports.fraction = fraction;
+  exports.fromBarBeat = fromBarBeat;
+  exports.meter = meter;
+  exports.metricWeight = metricWeight;
+  exports.mul = mul;
+  exports.onsets = onsets;
+  exports.sub = sub;
+  exports.toBarBeat = toBarBeat;
+  exports.toNumber = toNumber;
+  exports.toString = toString;
+});
+
+// ../../plugins/vocaloid-cli/node_modules/@tonaljs/chart/dist/index.js
+var require_dist17 = __commonJS((exports) => {
+  Object.defineProperty(exports, Symbol.toStringTag, { value: "Module" });
+  var _tonaljs_chord = require_dist13();
+  var _tonaljs_time = require_dist16();
+  var EMPTY = {
+    empty: true,
+    bars: [],
+    problems: []
+  };
+  var CHORD = /^([A-G]|N\.?C\.?(@|$))/;
+  var NO_CHORD = /^N\.?C\.?$/;
+  var METER = /^\d+(\+\d+)*\/\d+$/;
+  var LABELS = /\[[^\]]*\]|<[^>]*>|\{[^}]*\}/g;
+  var MARKS = {
+    segno: "segno",
+    coda: "coda",
+    tocoda: "toCoda",
+    fine: "fine",
+    dc: "D.C.",
+    dcalfine: "D.C. al Fine",
+    dcalcoda: "D.C. al Coda",
+    ds: "D.S.",
+    dsalfine: "D.S. al Fine",
+    dsalcoda: "D.S. al Coda",
+    ...Object.fromEntries(["D.C.", "D.S."].flatMap((jump) => [
+      "1st",
+      "2nd",
+      "3rd"
+    ].flatMap((n) => {
+      const key = `${jump[2].toLowerCase() === "c" ? "dc" : "ds"}al${n}`;
+      const value = `${jump} al ${n} ending`;
+      return [[`${key}ending`, value], [`${key}end`, value]];
+    })))
+  };
+  var markOf = (label) => label[0] === "<" ? MARKS[label.slice(1, -1).toLowerCase().replace(/[.\s]/g, "")] : undefined;
+  function isClosing(label) {
+    if (/^\{(re|db)/.test(label))
+      return true;
+    const mark = markOf(label);
+    return !!mark && mark !== "segno" && mark !== "coda";
+  }
+  var BAR_LINE = /:\|(\|)?(?:x(\d+))?(\d+(?:,\d+)*)?(:)?|(\|\|?):|(\|\|?)(\d+(?:,\d+)*)(?![\d/+])|\|\||\|/g;
+  function markBarLines(line) {
+    const lines = [];
+    for (const m of line.matchAll(BAR_LINE)) {
+      const [text, double, times, endings, start, startBar, endingBar, ending] = m;
+      const close = [];
+      const open = [];
+      if (text.startsWith(":|")) {
+        close.push(times ? `{re:${times}}` : "{re}");
+        if (double)
+          close.push("{db}");
+        if (endings)
+          open.push(`{e:${endings}}`);
+        if (start)
+          open.push("{rs}");
+      } else if (startBar) {
+        if (startBar === "||")
+          close.push("{db}");
+        open.push("{rs}");
+      } else if (endingBar) {
+        if (endingBar === "||")
+          close.push("{db}");
+        open.push(`{e:${ending}}`);
+      } else if (text === "||")
+        close.push("{db}");
+      const plain = !close.length && !open.length;
+      const bar = {
+        from: m.index,
+        to: m.index + text.length,
+        close,
+        open,
+        plain
+      };
+      const before = lines[lines.length - 1];
+      const between = before ? line.slice(before.to, bar.from) : "x";
+      if (before && !between.trim() && !(before.plain && plain)) {
+        before.to = bar.to;
+        before.close.push(...close);
+        before.open.push(...open);
+        before.plain = plain;
+      } else {
+        if (before && !between.trim())
+          bar.empty = true;
+        lines.push(bar);
+      }
+    }
+    let result = "";
+    let from = 0;
+    for (const bar of lines) {
+      result += line.slice(from, bar.from);
+      if (bar.empty)
+        result += " {empty} ";
+      result += ` ${bar.close.join(" ")} | ${bar.open.join(" ")} `;
+      from = bar.to;
+    }
+    return result + line.slice(from);
+  }
+  var POSITION = /^(.*)@(\d+(?:\+\d+\/\d+)?)$/;
+  function splitPosition(word) {
+    const match = POSITION.exec(word);
+    return match ? [match[1], match[2]] : [word, undefined];
+  }
+  function parse(text, options) {
+    if (typeof text !== "string")
+      return EMPTY;
+    const start = (0, _tonaljs_time.meter)(options?.meter ?? "4/4");
+    let meterName = start.empty ? "4/4" : start.name;
+    const bars2 = [];
+    const problems2 = [];
+    let pending = [];
+    let previous = [];
+    const readBar = (words, labels) => {
+      const number = bars2.length + 1;
+      const problem = (message) => problems2.push(`bar ${number}: ${message}`);
+      const bar = {
+        meter: meterName,
+        chords: []
+      };
+      let items = [];
+      for (const label of labels)
+        if (label.startsWith("["))
+          bar.section = label.slice(1, -1).trim();
+        else if (label === "{empty}")
+          continue;
+        else if (label === "{rs}")
+          bar.repeatStart = true;
+        else if (label.startsWith("{e:")) {
+          const numbers = label.slice(3, -1).split(",").map(Number);
+          if (numbers.every((n) => n > 0))
+            bar.ending = numbers;
+          else
+            problem(`invalid ending "${label.slice(3, -1)}"`);
+        } else if (isClosing(label))
+          closeBar(bar, label);
+        else if (markOf(label) === "segno")
+          bar.segno = true;
+        else if (markOf(label) === "coda")
+          bar.coda = true;
+        else
+          problem(`unknown mark "${label}"`);
+      for (const word of words)
+        if (METER.test(word)) {
+          if ((0, _tonaljs_time.meter)(word).empty)
+            problem(`invalid meter "${word}"`);
+          else
+            bar.meter = meterName = (0, _tonaljs_time.meter)(word).name;
+        } else if (word === "%")
+          items = [...items, ...previous.map((item) => ({ ...item }))];
+        else if (CHORD.test(word)) {
+          const [symbol, position2] = splitPosition(word);
+          items.push({
+            value: symbol,
+            position: position2
+          });
+        } else if (items.length) {
+          const last = items[items.length - 1];
+          const [qualifier, position2] = splitPosition(word);
+          last.value += ` ${qualifier}`;
+          if (position2)
+            last.position = position2;
+        } else
+          problem(`unknown word "${word}"`);
+      for (const item of items)
+        if (NO_CHORD.test(item.value))
+          item.value = "N.C.";
+        else if ((0, _tonaljs_chord.get)(item.value).empty)
+          problem(`unknown chord "${item.value}"`);
+      bar.chords = place(items, (0, _tonaljs_time.meter)(bar.meter), problem).map((chord) => chord.value === "N.C." ? {
+        ...chord,
+        rest: true
+      } : chord);
+      if (items.length)
+        previous = items;
+      bars2.push(bar);
+    };
+    const closeBar = (bar, label) => {
+      const mark = markOf(label);
+      if (label === "{db}")
+        bar.doubleBar = true;
+      else if (label.startsWith("{re"))
+        bar.repeatEnd = label === "{re}" ? 2 : +label.slice(4, -1);
+      else if (mark === "toCoda")
+        bar.toCoda = true;
+      else if (mark === "fine")
+        bar.fine = true;
+      else if (mark)
+        bar.jump = mark;
+    };
+    for (const line of text.split(`
+`)) {
+      const segments2 = markBarLines(line).split("|");
+      segments2.forEach((segment, i) => {
+        const labels = segment.match(LABELS) ?? [];
+        const words = segment.replace(LABELS, " ").split(/\s+/).filter(Boolean);
+        const outside = i === 0 || i === segments2.length - 1;
+        const hasChord = words.some((w) => CHORD.test(w) || w === "%");
+        const onlyMarks = !words.length && labels.length > 0 && !labels.includes("{empty}");
+        if (outside && !hasChord || onlyMarks) {
+          const last = bars2[bars2.length - 1];
+          for (const label of labels.filter(isClosing))
+            if (last)
+              closeBar(last, label);
+          pending = [
+            ...pending,
+            ...labels.filter((l) => !isClosing(l)),
+            ...words
+          ];
+          return;
+        }
+        const all2 = [
+          ...pending,
+          ...labels,
+          ...words
+        ];
+        pending = [];
+        readBar(all2.filter((w) => !/^[[<{]/.test(w)), all2.filter((w) => /^[[<{]/.test(w)));
+      });
+    }
+    if (!bars2.length)
+      return EMPTY;
+    return {
+      empty: false,
+      bars: bars2,
+      problems: problems2
+    };
+  }
+  function place(items, m, problem) {
+    const n = items.length;
+    const pulses = m.pulses;
+    const starts = [];
+    let at = [0, 1];
+    for (const pulse of pulses) {
+      starts.push(at);
+      at = (0, _tonaljs_time.add)(at, pulse);
+    }
+    const explicit = items.map((item) => {
+      if (!item.position)
+        return;
+      const position2 = (0, _tonaljs_time.fromBarBeat)(`1:${item.position}`, m);
+      if (!position2)
+        problem(`invalid position "@${item.position}"`);
+      return position2 ?? undefined;
+    });
+    if (explicit.every((p) => p === undefined)) {
+      if (n <= pulses.length) {
+        const each = Math.floor(pulses.length / n);
+        const extra = pulses.length % n;
+        let pulse = 0;
+        return items.map((item, i) => {
+          const chord = {
+            value: item.value,
+            at: starts[pulse]
+          };
+          pulse += each + (i < extra ? 1 : 0);
+          return chord;
+        });
+      }
+      return items.map((item, i) => ({
+        value: item.value,
+        at: (0, _tonaljs_time.mul)(m.bar, [i, n])
+      }));
+    }
+    const chords2 = [];
+    items.forEach((item, i) => {
+      const before = chords2[i - 1]?.at;
+      let position2 = explicit[i];
+      if (position2 && before && (0, _tonaljs_time.compare)(position2, before) <= 0)
+        problem(`"${item.value}" is placed before the chord before it`);
+      if (!position2) {
+        position2 = before ? starts.find((s) => (0, _tonaljs_time.compare)(s, before) > 0) ?? before : [0, 1];
+        if (before && (0, _tonaljs_time.compare)(position2, before) <= 0)
+          problem(`no room for "${item.value}" after the chord before it`);
+      }
+      chords2.push({
+        value: item.value,
+        at: position2
+      });
+    });
+    return chords2;
+  }
+  function problems(chart) {
+    if (!isChart(chart))
+      return [];
+    return [...Array.isArray(chart.problems) ? chart.problems : [], ...structure(chart).problems];
+  }
+  function isChart(value) {
+    return typeof value === "object" && value !== null && Array.isArray(value.bars);
+  }
+  function structure(chart) {
+    const bars2 = chart.bars;
+    const problems2 = [];
+    const problem = (i, message) => problems2.push(`bar ${i + 1}: ${message}`);
+    const repeats = /* @__PURE__ */ new Map;
+    const endings = /* @__PURE__ */ new Map;
+    let open = -1;
+    let afterEnd = 0;
+    let group = null;
+    let lastGroup = null;
+    let groupStart = 0;
+    const closeGroup = (end) => {
+      const last = group?.[group.length - 1];
+      if (last && last.end < 0)
+        last.end = end ?? last.bar;
+      if (group && !group.some((e) => repeats.has(e.end)))
+        problem(group[0].bar, `ending ${group[0].numbers} has no repeat end`);
+      if (group) {
+        lastGroup = group;
+        afterEnd = Math.max(afterEnd, ...group.map((e) => e.end + 1));
+      }
+      group = null;
+    };
+    const highestOf = (endings2) => Math.max(...endings2.filter((e) => !e.late).flatMap((e) => e.numbers));
+    bars2.forEach((bar, i) => {
+      if (group && (bar.repeatStart || bar.section !== undefined && !bar.ending))
+        closeGroup();
+      if (bar.repeatStart) {
+        if (open >= 0)
+          problem(i, "a repeat starts inside another repeat");
+        open = i;
+      }
+      if (bar.ending) {
+        const late = !group && !bar.repeatStart && open < 0 && lastGroup !== null && Math.min(...bar.ending) === highestOf(lastGroup) + 1;
+        if (late)
+          group = lastGroup;
+        if (!group) {
+          group = [];
+          groupStart = open >= 0 ? open : afterEnd;
+        } else {
+          const before = group[group.length - 1];
+          if (before.end < 0) {
+            problem(before.bar, `ending ${before.numbers} has no repeat end`);
+            before.end = i - 1;
+          }
+        }
+        const ending = {
+          bar: i,
+          numbers: bar.ending,
+          end: -1,
+          group
+        };
+        if (late)
+          ending.late = true;
+        group.push(ending);
+        endings.set(i, ending);
+      }
+      if (bar.repeatEnd !== undefined) {
+        const start = group ? groupStart : open >= 0 ? open : afterEnd;
+        const highest = group ? highestOf(group) : 0;
+        const passes = Math.max(bar.repeatEnd, highest);
+        if (!Number.isInteger(passes) || passes < 1)
+          problem(i, `invalid number of passes`);
+        repeats.set(i, {
+          start,
+          passes
+        });
+        const last = group?.[group.length - 1];
+        if (last && last.end < 0)
+          last.end = i;
+        open = -1;
+        afterEnd = i + 1;
+      }
+      if (group && bar.doubleBar)
+        closeGroup(i);
+    });
+    closeGroup();
+    if (open >= 0)
+      problem(open, "a repeat starts without a repeat end");
+    for (const ending of endings.values()) {
+      const highest = highestOf(ending.group);
+      for (const e of ending.group) {
+        const repeat = repeats.get(e.end);
+        if (repeat)
+          repeat.passes = Math.max(repeat.passes, highest);
+      }
+    }
+    const inside = bars2.map(() => false);
+    const mark = (from, to) => {
+      for (let i = from;i <= to; i++)
+        inside[i] = true;
+    };
+    repeats.forEach((repeat, end) => mark(repeat.start, end));
+    endings.forEach((ending) => mark(ending.bar, ending.end));
+    const starts = new Set([...repeats.values()].map((r) => r.start));
+    const jump = jumpOf(bars2, problem);
+    for (const ending of endings.values())
+      if (ending.late && !ending.numbers.includes(jump?.ending ?? NaN))
+        problem(ending.bar, `ending ${ending.numbers} is after its group, and no jump goes to it`);
+    return {
+      jump,
+      repeats,
+      starts,
+      endings,
+      inside,
+      problems: problems2
+    };
+  }
+  function jumpOf(bars2, problem) {
+    const at = {};
+    const once = (name, label, i) => {
+      if (at[name] === undefined)
+        at[name] = i;
+      else
+        problem(i, `a second ${label}`);
+    };
+    bars2.forEach((bar2, i) => {
+      if (bar2.segno)
+        once("segno", "<Segno>", i);
+      if (bar2.coda)
+        once("coda", "<Coda>", i);
+      if (bar2.toCoda)
+        once("toCoda", "<To Coda>", i);
+      if (bar2.fine)
+        once("fine", "<Fine>", i);
+      if (bar2.jump)
+        once("jump", "jump", i);
+    });
+    const { segno, coda, toCoda, fine } = at;
+    let bar = at.jump;
+    let jump = bar !== undefined ? bars2[bar].jump : undefined;
+    if (!jump && toCoda !== undefined && coda !== undefined && toCoda < coda) {
+      bar = coda - 1;
+      jump = "D.C. al Coda";
+    }
+    const codaAlone = !jump && coda !== undefined && toCoda === undefined && coda > 0;
+    const alFine = jump?.endsWith("al Fine");
+    const alCoda = jump?.endsWith("al Coda");
+    const alEnding = /al (\d)\w\w ending$/.exec(jump ?? "");
+    const endingNumber = alEnding ? Number(alEnding[1]) : undefined;
+    let ok2 = true;
+    const fail = (i, message) => {
+      problem(i, message);
+      ok2 = false;
+    };
+    if (fine !== undefined && jump && !alFine && !alEnding)
+      fail(fine, "<Fine> without a D.C. al Fine or D.S. al Fine");
+    if (!alCoda && toCoda !== undefined)
+      fail(toCoda, "<To Coda> without a D.C. al Coda or D.S. al Coda");
+    if (!alCoda && !codaAlone && coda !== undefined)
+      fail(coda, "<Coda> without a D.C. al Coda or D.S. al Coda");
+    if (codaAlone)
+      return ok2 ? {
+        bar: coda - 1,
+        target: 0,
+        coda,
+        codaAlone: true
+      } : undefined;
+    if (!jump || bar === undefined)
+      return;
+    const ds = jump.startsWith("D.S.");
+    if (ds && segno === undefined)
+      fail(bar, `${jump} without a <Segno>`);
+    if (ds && segno !== undefined && segno > bar)
+      fail(segno, "<Segno> after the jump");
+    if (alFine && fine === undefined)
+      fail(bar, `${jump} without a <Fine>`);
+    if (alFine && fine !== undefined && fine > bar)
+      fail(fine, "<Fine> after the jump");
+    if (alCoda && (toCoda === undefined || coda === undefined))
+      fail(bar, `${jump} without a <To Coda> and a <Coda>`);
+    else if (alCoda && (toCoda > bar || coda <= bar))
+      fail(coda, "<To Coda> must come before the jump, and <Coda> after it");
+    if (endingNumber !== undefined && !bars2.some((b) => b.ending?.includes(endingNumber)))
+      fail(bar, `${jump} without an ending ${endingNumber}`);
+    if (!ok2)
+      return;
+    const target = ds ? segno : 0;
+    if (endingNumber !== undefined)
+      return {
+        bar,
+        target,
+        stop: fine,
+        ending: endingNumber
+      };
+    if (alFine)
+      return {
+        bar,
+        target,
+        stop: fine
+      };
+    if (alCoda)
+      return {
+        bar,
+        target,
+        stop: toCoda,
+        coda
+      };
+    return {
+      bar,
+      target
+    };
+  }
+  var MAX_BARS = 1e5;
+  function playOrder(chart, choruses, repeatsOnJump) {
+    const { jump, repeats, starts, endings, inside, problems: problems2 } = structure(chart);
+    if (problems2.length)
+      return [];
+    const endingOf = /* @__PURE__ */ new Map;
+    endings.forEach((e) => {
+      for (let i = e.bar;i <= e.end; i++)
+        endingOf.set(i, e);
+    });
+    const steps = [];
+    const walk = (from, stop, chorus, afterJump, forced) => {
+      const noRepeats = afterJump && !repeatsOnJump;
+      let pass = 1;
+      let back = false;
+      let i = from;
+      while (i < chart.bars.length) {
+        if (steps.length > MAX_BARS)
+          return false;
+        if (starts.has(i) && !back)
+          pass = 1;
+        back = false;
+        const ending = endings.get(i);
+        const isForced = forced !== undefined && !!ending?.group.some((e) => e.numbers.includes(forced));
+        const choice = isForced ? forced : noRepeats ? Infinity : pass;
+        if (ending?.late && !ending.numbers.includes(choice)) {
+          i = ending.end + 1;
+          continue;
+        }
+        if (ending && !ending.numbers.includes(choice)) {
+          const target = ending.group.find((e) => e.numbers.includes(choice) && (!e.late || isForced));
+          const written = ending.group.filter((e) => !e.late);
+          const last = written[written.length - 1];
+          if (target && target.bar < i) {
+            i = Math.max(...written.map((e) => e.end)) + 1;
+            continue;
+          }
+          const next = target ? target.bar : repeats.has(last.end) ? last.end + 1 : last.bar;
+          if (next !== i) {
+            i = next;
+            continue;
+          }
+        }
+        const step = {
+          bar: i,
+          chorus,
+          pass: inside[i] ? pass : 1
+        };
+        const inEnding = endingOf.get(i);
+        if (inEnding)
+          step.ending = inEnding.numbers.includes(choice) ? choice : Math.max(...inEnding.numbers);
+        steps.push(step);
+        if (!inside[i])
+          pass = 1;
+        const repeat = repeats.get(i);
+        if (!noRepeats && repeat && pass < repeat.passes) {
+          pass++;
+          i = repeat.start;
+          back = true;
+          continue;
+        }
+        if (i === stop)
+          return true;
+        i++;
+      }
+      return true;
+    };
+    if (!jump) {
+      for (let chorus = 1;chorus <= choruses; chorus++)
+        if (!walk(0, undefined, chorus, false))
+          return [];
+      return steps;
+    }
+    if (jump.codaAlone) {
+      for (let chorus = 1;chorus <= choruses; chorus++)
+        if (!walk(0, jump.bar, chorus, false))
+          return [];
+      if (!walk(jump.coda, undefined, choruses, false))
+        return [];
+      return steps;
+    }
+    if (jump.stop === undefined && jump.coda === undefined && jump.ending === undefined) {
+      for (let chorus = 1;chorus <= choruses; chorus++) {
+        if (!walk(0, jump.bar, chorus, false))
+          return [];
+        if (!walk(jump.target, undefined, chorus, true))
+          return [];
+      }
+      return steps;
+    }
+    for (let chorus = 1;chorus <= choruses; chorus++)
+      if (!walk(chorus === 1 ? 0 : jump.target, jump.bar, chorus, false))
+        return [];
+    if (!walk(jump.target, jump.stop, choruses, true, jump.ending))
+      return [];
+    if (jump.coda !== undefined && !walk(jump.coda, undefined, choruses, false))
+      return [];
+    return steps;
+  }
+  var chorusesOf = (options) => {
+    const choruses = options?.choruses ?? 1;
+    return Number.isInteger(choruses) && choruses > 0 ? choruses : 0;
+  };
+  function unroll(chart, options) {
+    const choruses = chorusesOf(options);
+    if (!isChart(chart) || chart.empty || !choruses)
+      return [];
+    const sections = [];
+    let name = "";
+    chart.bars.forEach((bar, i) => {
+      if (bar.section !== undefined)
+        name = bar.section;
+      sections[i] = name;
+    });
+    let start = [0, 1];
+    const played = playOrder(chart, choruses, options?.repeatsOnJump === true).map((step, index) => {
+      const bar = chart.bars[step.bar];
+      const duration = (0, _tonaljs_time.meter)(bar.meter).bar;
+      const played2 = {
+        bar: step.bar,
+        index,
+        start,
+        duration,
+        meter: bar.meter,
+        section: sections[step.bar],
+        sectionBar: 0,
+        sectionLength: 0,
+        chorus: step.chorus,
+        pass: step.pass
+      };
+      if (step.ending !== undefined)
+        played2.ending = step.ending;
+      start = (0, _tonaljs_time.add)(start, duration);
+      return played2;
+    });
+    let runStart = 0;
+    played.forEach((bar, i) => {
+      const before = played[i - 1];
+      if (!before || chart.bars[bar.bar].section !== undefined || bar.section !== before.section || bar.chorus !== before.chorus)
+        runStart = i;
+      bar.sectionBar = i - runStart;
+    });
+    for (let i = played.length - 1, end = played.length;i >= 0; i--) {
+      played[i].sectionLength = end - (i - played[i].sectionBar);
+      if (played[i].sectionBar === 0)
+        end = i;
+    }
+    return played;
+  }
+  function chords(chart, options) {
+    const played = unroll(chart, options);
+    const list = [];
+    for (const bar of played)
+      for (const chord of chart.bars[bar.bar].chords)
+        list.push({
+          value: chord.value,
+          start: (0, _tonaljs_time.add)(bar.start, chord.at),
+          bar: bar.index,
+          ...chord.rest ? { rest: true } : {}
+        });
+    const last = played[played.length - 1];
+    const end = last ? (0, _tonaljs_time.add)(last.start, last.duration) : null;
+    return list.map((chord, i) => ({
+      ...chord,
+      duration: (0, _tonaljs_time.sub)(list[i + 1]?.start ?? end ?? 0, chord.start)
+    }));
+  }
+  function chordAt2(chords2, position2) {
+    const at = (0, _tonaljs_time.fraction)(position2);
+    if (!Array.isArray(chords2) || !chords2.length || !at)
+      return null;
+    let lo = 0;
+    let hi = chords2.length - 1;
+    if ((0, _tonaljs_time.compare)(chords2[0].start, at) > 0)
+      return null;
+    while (lo < hi) {
+      const mid = lo + hi + 1 >> 1;
+      if ((0, _tonaljs_time.compare)(chords2[mid].start, at) <= 0)
+        lo = mid;
+      else
+        hi = mid - 1;
+    }
+    const chord = chords2[lo];
+    const end = (0, _tonaljs_time.add)(chord.start, chord.duration);
+    return end && (0, _tonaljs_time.compare)(at, end) < 0 ? chord : null;
+  }
+  function position(played, text) {
+    if (!Array.isArray(played) || typeof text !== "string")
+      return null;
+    const match = /^(\d+):(.+)$/.exec(text.trim());
+    const bar = match ? played[+match[1] - 1] : undefined;
+    if (!match || !bar || +match[1] < 1)
+      return null;
+    const inBar = (0, _tonaljs_time.fromBarBeat)(`1:${match[2]}`, bar.meter);
+    return inBar ? (0, _tonaljs_time.add)(bar.start, inBar) : null;
+  }
+  function fromForm(sections, form, options) {
+    if (typeof sections !== "object" || sections === null)
+      return EMPTY;
+    if (typeof form !== "string")
+      return EMPTY;
+    const has = (name) => Object.prototype.hasOwnProperty.call(sections, name) && typeof sections[name] === "string";
+    const names = [];
+    for (const token of form.split(/\s+/).filter(Boolean)) {
+      const [, name, times] = /^(.+?)(?:\*(\d+))?$/.exec(token);
+      const count = times === undefined ? 1 : +times;
+      const letters = name.split("");
+      const list = has(name) ? [name] : letters.length > 1 && letters.every(has) ? letters : undefined;
+      if (!list)
+        return {
+          ...EMPTY,
+          problems: [`unknown section "${name}"`]
+        };
+      for (let i = 0;i < count; i++)
+        names.push(...list);
+    }
+    if (!names.length)
+      return EMPTY;
+    const parsed = /* @__PURE__ */ new Map;
+    const problems2 = [];
+    for (const name of new Set(names)) {
+      const chart = parse(sections[name], options);
+      parsed.set(name, chart);
+      if (chart.empty)
+        problems2.push(`section "${name}" has no bars`);
+      for (const problem of chart.problems)
+        problems2.push(`section "${name}", ${problem}`);
+    }
+    const bars2 = names.flatMap((name) => parsed.get(name).bars.map((bar, i) => i === 0 ? {
+      ...bar,
+      section: name
+    } : { ...bar }));
+    if (!bars2.length)
+      return {
+        ...EMPTY,
+        problems: problems2
+      };
+    return {
+      empty: false,
+      bars: bars2,
+      problems: problems2
+    };
+  }
+  function toText(chart) {
+    if (!isChart(chart) || chart.empty)
+      return "";
+    const lines = [];
+    let line = "";
+    let inLine = 0;
+    let meterName = "4/4";
+    const empty = (bar) => !!bar && !bar.chords.length;
+    const padBefore = (text, bar) => empty(bar) && text !== "|" ? `${text} |` : text;
+    const padAfter = (text, bar) => empty(bar) && text !== "|" ? `| ${text}` : text;
+    chart.bars.forEach((bar, i) => {
+      const before = chart.bars[i - 1];
+      const left = barLineBefore(bar);
+      if (!before || bar.section !== undefined || inLine === 4) {
+        if (before)
+          lines.push(`${line} ${padAfter(barLineAfter(before), before)}`);
+        const start = padBefore(left, bar);
+        line = bar.section !== undefined ? `[${bar.section}] ${start}` : start;
+        inLine = 0;
+      } else {
+        const right = barLineAfter(before);
+        const join4 = right === "|" ? left : left === "|" ? right : /\d$/.test(right) ? `${right} ${left}` : `${right}${left.slice(1)}`;
+        line += ` ${padBefore(padAfter(join4, before), bar)}`;
+      }
+      const words = [];
+      const marksOnly = !bar.chords.length && !!(bar.segno || bar.coda || bar.toCoda || bar.fine || bar.jump);
+      if (bar.meter !== meterName || marksOnly)
+        words.push(bar.meter);
+      meterName = bar.meter;
+      if (bar.segno)
+        words.push("<Segno>");
+      if (bar.coda)
+        words.push("<Coda>");
+      words.push(...chordsText(bar));
+      if (bar.toCoda)
+        words.push("<To Coda>");
+      if (bar.fine)
+        words.push("<Fine>");
+      if (bar.jump)
+        words.push(`<${bar.jump}>`);
+      line += words.length ? ` ${words.join(" ")}` : " ";
+      inLine++;
+    });
+    const last = chart.bars[chart.bars.length - 1];
+    lines.push(`${line} ${padAfter(barLineAfter(last), last)}`);
+    return lines.join(`
+`);
+  }
+  function barLineBefore(bar) {
+    const marks = [];
+    if (bar.repeatStart)
+      marks.push("|:");
+    if (bar.ending)
+      marks.push(`|${bar.ending.join(",")}`);
+    return marks.length ? marks.join(" ") : "|";
+  }
+  function barLineAfter(bar) {
+    if (bar.repeatEnd !== undefined) {
+      const times = bar.repeatEnd === 2 ? "" : `x${bar.repeatEnd}`;
+      return `:|${bar.doubleBar ? "|" : ""}${times}`;
+    }
+    return bar.doubleBar ? "||" : "|";
+  }
+  function chordsText(bar) {
+    const m = (0, _tonaljs_time.meter)(bar.meter);
+    const placed = place(bar.chords.map((c) => ({ value: c.value })), m, () => {
+      return;
+    });
+    const moved = bar.chords.some((c, i) => !placed[i] || (0, _tonaljs_time.compare)(c.at, placed[i].at) !== 0);
+    return bar.chords.map((c) => moved ? `${c.value}@${(0, _tonaljs_time.toBarBeat)(c.at, m).slice(2)}` : c.value);
+  }
+  function transpose(chart, interval) {
+    if (!isChart(chart) || chart.empty)
+      return EMPTY;
+    if (!(0, _tonaljs_chord.transpose)("C", interval))
+      return EMPTY;
+    return {
+      ...chart,
+      bars: chart.bars.map((bar) => ({
+        ...bar,
+        chords: bar.chords.map((chord) => ({
+          ...chord,
+          value: chord.value === "N.C." ? chord.value : (0, _tonaljs_chord.transpose)(chord.value, interval) || chord.value
+        }))
+      }))
+    };
+  }
+  function barAt(played, position2) {
+    const at = (0, _tonaljs_time.fraction)(position2);
+    if (!Array.isArray(played) || !played.length || !at)
+      return null;
+    if ((0, _tonaljs_time.compare)(played[0].start, at) > 0)
+      return null;
+    let lo = 0;
+    let hi = played.length - 1;
+    while (lo < hi) {
+      const mid = lo + hi + 1 >> 1;
+      if ((0, _tonaljs_time.compare)(played[mid].start, at) <= 0)
+        lo = mid;
+      else
+        hi = mid - 1;
+    }
+    const bar = played[lo];
+    const end = (0, _tonaljs_time.add)(bar.start, bar.duration);
+    return end && (0, _tonaljs_time.compare)(at, end) < 0 ? bar : null;
+  }
+  exports.barAt = barAt;
+  exports.chordAt = chordAt2;
+  exports.chords = chords;
+  exports.fromForm = fromForm;
+  exports.parse = parse;
+  exports.position = position;
+  exports.problems = problems;
+  exports.toText = toText;
+  exports.transpose = transpose;
+  exports.unroll = unroll;
+});
+
+// ../../plugins/vocaloid-cli/node_modules/@tonaljs/midi/dist/index.js
+var require_dist18 = __commonJS((exports) => {
+  Object.defineProperties(exports, {
+    __esModule: { value: true },
+    [Symbol.toStringTag]: { value: "Module" }
+  });
+  var _tonaljs_pitch_note = require_dist3();
+  function isMidi(arg) {
+    const n = typeof arg === "string" && arg.trim() !== "" ? +arg : typeof arg === "number" ? arg : NaN;
+    return n >= 0 && n <= 127;
+  }
+  function toMidi(note) {
+    if (isMidi(note))
+      return +note;
+    const n = (0, _tonaljs_pitch_note.note)(note);
+    return n.empty ? null : n.midi;
+  }
+  function midiToFreq(midi, tuning = 440) {
+    return Math.pow(2, (midi - 69) / 12) * tuning;
+  }
+  var L2 = Math.log(2);
+  var L440 = Math.log(440);
+  function freqToMidi(freq) {
+    const v = 12 * (Math.log(freq) - L440) / L2 + 69;
+    return Math.round(v * 100) / 100;
+  }
+  var SHARPS = "C C# D D# E F F# G G# A A# B".split(" ");
+  var FLATS = "C Db D Eb E F Gb G Ab A Bb B".split(" ");
+  var LETTERS = "FCGDAEB";
+  var SEMITONES = {
+    C: 0,
+    D: 2,
+    E: 4,
+    F: 5,
+    G: 7,
+    A: 9,
+    B: 11
+  };
+  function windowOf(key) {
+    const m = /^\s*(\S+?)(?:\s+(major|minor))?\s*$/i.exec(key);
+    if (!m)
+      return null;
+    const tonic = (0, _tonaljs_pitch_note.note)(m[1]);
+    if (tonic.empty || tonic.oct !== undefined)
+      return null;
+    const minor = m[2] !== undefined && m[2].toLowerCase() === "minor";
+    return tonic.coord[0] + (minor ? -5 : -4);
+  }
+  function midiToNoteName(midi, options = {}) {
+    if (isNaN(midi) || midi === -Infinity || midi === Infinity)
+      return "";
+    midi = Math.round(midi);
+    const chroma2 = (midi % 12 + 12) % 12;
+    const lo = typeof options.key === "string" ? windowOf(options.key) : null;
+    if (lo !== null) {
+      const fifths = lo + ((7 * chroma2 % 12 - lo) % 12 + 12) % 12;
+      const letter = LETTERS[((fifths + 1) % 7 + 7) % 7];
+      const alt = Math.floor((fifths + 1) / 7);
+      const pc2 = letter + (alt < 0 ? "b".repeat(-alt) : "#".repeat(alt));
+      if (options.pitchClass)
+        return pc2;
+      return pc2 + ((midi - SEMITONES[letter] - alt) / 12 - 1);
+    }
+    const pc = (options.sharps === true ? SHARPS : FLATS)[chroma2];
+    if (options.pitchClass)
+      return pc;
+    return pc + (Math.floor(midi / 12) - 1);
+  }
+  function chroma(midi) {
+    return (midi % 12 + 12) % 12;
+  }
+  function pcsetFromChroma(chroma2) {
+    return chroma2.split("").reduce((pcset2, val, index) => {
+      if (index < 12 && val === "1")
+        pcset2.push(index);
+      return pcset2;
+    }, []);
+  }
+  function pcsetFromMidi(midi) {
+    return midi.filter((n) => Number.isFinite(n)).map((n) => chroma(Math.round(n))).sort((a, b) => a - b).filter((n, i, a) => i === 0 || n !== a[i - 1]);
+  }
+  function pcset(notes) {
+    return Array.isArray(notes) ? pcsetFromMidi(notes) : typeof notes === "string" ? pcsetFromChroma(notes) : [];
+  }
+  function pcsetNearest(notes) {
+    const set = pcset(notes);
+    return (midi) => {
+      if (!isFinite(midi))
+        return;
+      let nearest;
+      for (const pc of set) {
+        const note = pc + 12 * Math.round((midi - pc) / 12);
+        if (nearest === undefined || Math.abs(note - midi) < Math.abs(nearest - midi) || Math.abs(note - midi) === Math.abs(nearest - midi) && note > nearest)
+          nearest = note;
+      }
+      return nearest;
+    };
+  }
+  function pcsetSteps(notes, tonic) {
+    const set = pcset(notes);
+    const len = set.length;
+    return (step) => {
+      const index = step < 0 ? (len - -step % len) % len : step % len;
+      const octaves = Math.floor(step / len);
+      return set[index] + octaves * 12 + tonic;
+    };
+  }
+  function pcsetDegrees(notes, tonic) {
+    const steps = pcsetSteps(notes, tonic);
+    return (degree) => {
+      if (degree === 0)
+        return;
+      return steps(degree > 0 ? degree - 1 : degree);
+    };
+  }
+  var midi_default = {
+    chroma,
+    freqToMidi,
+    isMidi,
+    midiToFreq,
+    midiToNoteName,
+    pcsetNearest,
+    pcset,
+    pcsetDegrees,
+    pcsetSteps,
+    toMidi
+  };
+  exports.chroma = chroma;
+  exports.default = midi_default;
+  exports.freqToMidi = freqToMidi;
+  exports.isMidi = isMidi;
+  exports.midiToFreq = midiToFreq;
+  exports.midiToNoteName = midiToNoteName;
+  exports.pcset = pcset;
+  exports.pcsetDegrees = pcsetDegrees;
+  exports.pcsetNearest = pcsetNearest;
+  exports.pcsetSteps = pcsetSteps;
+  exports.toMidi = toMidi;
+});
+
+// ../../plugins/vocaloid-cli/node_modules/@tonaljs/note/dist/index.js
+var require_dist19 = __commonJS((exports) => {
+  Object.defineProperties(exports, {
+    __esModule: { value: true },
+    [Symbol.toStringTag]: { value: "Module" }
+  });
+  var _tonaljs_midi = require_dist18();
+  var _tonaljs_pitch_distance = require_dist4();
+  var _tonaljs_pitch_note = require_dist3();
+  var NAMES = [
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "A",
+    "B"
+  ];
+  var toName = (n) => n.name;
+  var onlyNotes = (array) => (Array.isArray(array) ? array : []).map(_tonaljs_pitch_note.note).filter((n) => !n.empty);
+  function names(array) {
+    if (array === undefined)
+      return NAMES.slice();
+    else if (!Array.isArray(array))
+      return [];
+    else
+      return onlyNotes(array).map(toName);
+  }
+  var get = _tonaljs_pitch_note.note;
+  var name = (note) => get(note).name;
+  var pitchClass = (note) => get(note).pc;
+  var accidentals = (note) => get(note).acc;
+  var octave = (note) => get(note).oct;
+  var midi = (note) => get(note).midi;
+  var freq = (note) => get(note).freq;
+  var chroma = (note) => get(note).chroma;
+  function fromMidi(midi2) {
+    return (0, _tonaljs_midi.midiToNoteName)(midi2);
+  }
+  function fromFreq(freq2) {
+    return (0, _tonaljs_midi.midiToNoteName)((0, _tonaljs_midi.freqToMidi)(freq2));
+  }
+  function fromFreqSharps(freq2) {
+    return (0, _tonaljs_midi.midiToNoteName)((0, _tonaljs_midi.freqToMidi)(freq2), { sharps: true });
+  }
+  function fromMidiSharps(midi2) {
+    return (0, _tonaljs_midi.midiToNoteName)(midi2, { sharps: true });
+  }
+  var distance = _tonaljs_pitch_distance.distance;
+  var transpose = _tonaljs_pitch_distance.transpose;
+  var tr = _tonaljs_pitch_distance.transpose;
+  var transposeBy = (interval) => (note) => transpose(note, interval);
+  var trBy = transposeBy;
+  var transposeFrom = (note) => (interval) => transpose(note, interval);
+  var trFrom = transposeFrom;
+  function transposeFifths(noteName, fifths) {
+    return transpose(noteName, [fifths, 0]);
+  }
+  var trFifths = transposeFifths;
+  function transposeOctaves(noteName, octaves) {
+    return transpose(noteName, [0, octaves]);
+  }
+  var octavesInto = (low, high, lowest, highest) => [Math.ceil((low - lowest) / 12), Math.floor((high - highest) / 12)];
+  var fewest = (from, to) => from > 0 ? from : to < 0 ? to : 0;
+  function fold(notes, range, options) {
+    if (!Array.isArray(notes) || notes.length === 0)
+      return [];
+    if (!Array.isArray(range) || range.length !== 2)
+      return [];
+    const [low, high] = range.map(_tonaljs_pitch_note.note);
+    const list = notes.map(_tonaljs_pitch_note.note);
+    const hasOctave = (n) => !n.empty && n.oct !== undefined;
+    if (!hasOctave(low) || !hasOctave(high) || low.height > high.height)
+      return [];
+    if (list.some((n) => n.empty))
+      return [];
+    const move = (n, octaves2) => octaves2 === 0 ? n.name : transposeOctaves(n.name, octaves2);
+    const foldNote = (n) => {
+      const [from2, to2] = octavesInto(low.height, high.height, n.height, n.height);
+      if (from2 <= to2)
+        return move(n, fewest(from2, to2));
+      const below = low.height - (n.height + 12 * (from2 - 1));
+      const above = n.height + 12 * from2 - high.height;
+      return move(n, above <= below ? from2 : from2 - 1);
+    };
+    const foldPitchClass = (n) => foldNote((0, _tonaljs_pitch_note.note)(n.pc + low.oct));
+    if (options?.each === true)
+      return list.map((n) => hasOctave(n) ? foldNote(n) : foldPitchClass(n));
+    const heights = list.filter(hasOctave).map((n) => n.height);
+    const [from, to] = heights.length ? octavesInto(low.height, high.height, Math.min(...heights), Math.max(...heights)) : [0, 0];
+    const octaves = from <= to ? fewest(from, to) : from;
+    return list.map((n) => hasOctave(n) ? move(n, octaves) : foldPitchClass(n));
+  }
+  var heightOf = (n) => n && typeof n.height === "number" ? n.height : NaN;
+  function nearest(noteName, reference, options = {}) {
+    const n = (0, _tonaljs_pitch_note.note)(noteName);
+    const ref = (0, _tonaljs_pitch_note.note)(reference);
+    const direction = options.direction ?? "nearest";
+    if (n.empty || ref.empty || ref.oct === undefined)
+      return "";
+    if (![
+      "nearest",
+      "up",
+      "down"
+    ].includes(direction))
+      return "";
+    let low = -Infinity;
+    let high = Infinity;
+    let octaves = [ref.oct - 2, ref.oct + 2];
+    if (options.range !== undefined) {
+      const range = options.range;
+      if (!Array.isArray(range) || range.length !== 2)
+        return "";
+      const [l, h] = range.map(_tonaljs_pitch_note.note);
+      if (l.empty || h.empty || l.oct === undefined || h.oct === undefined)
+        return "";
+      if (l.height > h.height)
+        return "";
+      low = l.height;
+      high = h.height;
+      octaves = [Math.min(ref.oct, l.oct) - 2, Math.max(ref.oct, h.oct) + 2];
+    }
+    const candidates = [];
+    for (let oct = octaves[0];oct <= octaves[1]; oct++) {
+      const c = (0, _tonaljs_pitch_note.note)(n.pc + oct);
+      if (c.height >= low && c.height <= high)
+        candidates.push(c);
+    }
+    const dist = (c) => c.height - ref.height;
+    const above = candidates.filter((c) => dist(c) > 0);
+    const below = candidates.filter((c) => dist(c) < 0);
+    const chosen = direction === "up" && above.length ? above[0] : direction === "down" && below.length ? below[below.length - 1] : candidates.reduce((best, c) => {
+      if (!best)
+        return c;
+      const d = Math.abs(dist(c));
+      const b = Math.abs(dist(best));
+      return d < b || d === b && dist(c) > 0 ? c : best;
+    }, undefined);
+    return chosen ? chosen.name : "";
+  }
+  var ascending = (a, b) => heightOf(a) - heightOf(b) || 0;
+  var descending = (a, b) => heightOf(b) - heightOf(a) || 0;
+  function sortedNames(notes, comparator) {
+    comparator = typeof comparator === "function" ? comparator : ascending;
+    return onlyNotes(notes).sort(comparator).map(toName);
+  }
+  function sortedUniqNames(notes) {
+    return Array.from(new Set(sortedNames(notes, ascending)));
+  }
+  var simplify = (noteName) => {
+    const note = get(noteName);
+    if (note.empty)
+      return "";
+    const hasOctave = note.oct !== undefined;
+    return (0, _tonaljs_midi.midiToNoteName)(hasOctave ? note.height : note.chroma, {
+      sharps: note.alt > 0,
+      pitchClass: !hasOctave
+    });
+  };
+  function enharmonic(noteName, destName) {
+    const src = get(noteName);
+    if (src.empty)
+      return "";
+    const dest = get(destName || (0, _tonaljs_midi.midiToNoteName)(src.midi || src.chroma, {
+      sharps: src.alt < 0,
+      pitchClass: true
+    }));
+    if (dest.empty || dest.chroma !== src.chroma)
+      return "";
+    if (src.oct === undefined)
+      return dest.pc;
+    const srcChroma = src.chroma - src.alt;
+    const destChroma = dest.chroma - dest.alt;
+    const octavesOver = (chroma2) => Math.floor(chroma2 / 12);
+    const destOct = src.oct - octavesOver(srcChroma) + octavesOver(destChroma);
+    return dest.pc + destOct;
+  }
+  var note_default = {
+    names,
+    get,
+    name,
+    pitchClass,
+    accidentals,
+    octave,
+    midi,
+    ascending,
+    descending,
+    distance,
+    sortedNames,
+    sortedUniqNames,
+    fromMidi,
+    fromMidiSharps,
+    freq,
+    fromFreq,
+    fromFreqSharps,
+    chroma,
+    transpose,
+    tr,
+    transposeBy,
+    trBy,
+    transposeFrom,
+    trFrom,
+    transposeFifths,
+    transposeOctaves,
+    trFifths,
+    simplify,
+    enharmonic,
+    fold,
+    nearest
+  };
+  exports.accidentals = accidentals;
+  exports.ascending = ascending;
+  exports.chroma = chroma;
+  exports.default = note_default;
+  exports.descending = descending;
+  exports.distance = distance;
+  exports.enharmonic = enharmonic;
+  exports.fold = fold;
+  exports.freq = freq;
+  exports.fromFreq = fromFreq;
+  exports.fromFreqSharps = fromFreqSharps;
+  exports.fromMidi = fromMidi;
+  exports.fromMidiSharps = fromMidiSharps;
+  exports.get = get;
+  exports.midi = midi;
+  exports.name = name;
+  exports.names = names;
+  exports.nearest = nearest;
+  exports.octave = octave;
+  exports.pitchClass = pitchClass;
+  exports.simplify = simplify;
+  exports.sortedNames = sortedNames;
+  exports.sortedUniqNames = sortedUniqNames;
+  exports.tr = tr;
+  exports.trBy = trBy;
+  exports.trFifths = trFifths;
+  exports.trFrom = trFrom;
+  exports.transpose = transpose;
+  exports.transposeBy = transposeBy;
+  exports.transposeFifths = transposeFifths;
+  exports.transposeFrom = transposeFrom;
+  exports.transposeOctaves = transposeOctaves;
+});
+
+// ../../plugins/vocaloid-cli/node_modules/@tonaljs/roman-numeral/dist/index.js
+var require_dist20 = __commonJS((exports) => {
+  Object.defineProperties(exports, {
+    __esModule: { value: true },
+    [Symbol.toStringTag]: { value: "Module" }
+  });
+  var _tonaljs_pitch = require_dist();
+  var _tonaljs_pitch_interval = require_dist2();
+  var _tonaljs_pitch_note = require_dist3();
+  var NO_ROMAN_NUMERAL = {
+    empty: true,
+    name: "",
+    chordType: ""
+  };
+  var cache = /* @__PURE__ */ new Map;
+  function get(src) {
+    return typeof src === "string" ? cached(src) : typeof src === "number" ? get(NAMES[src] || "") : (0, _tonaljs_pitch.isPitch)(src) ? fromPitch(src) : (0, _tonaljs_pitch.isNamedPitch)(src) ? get(src.name) : NO_ROMAN_NUMERAL;
+  }
+  function cached(src) {
+    let value = cache.get(src);
+    if (!value) {
+      value = parse(src);
+      if (!value.empty)
+        cache.set(src, value);
+    }
+    return value;
+  }
+  var romanNumeral = get;
+  function names(major = true) {
+    return (major ? NAMES : NAMES_MINOR).slice();
+  }
+  function fromPitch(pitch) {
+    return get((0, _tonaljs_pitch_note.altToAcc)(pitch.alt) + NAMES[pitch.step]);
+  }
+  var ACC = "#{1,}|b{1,}|x{1,}|";
+  var ROMAN = "IV|I{1,3}|VI{0,2}|iv|i{1,3}|vi{0,2}";
+  var REGEX = new RegExp(`^(${ACC})(${ROMAN})((?:[^IViv/][iv]?|/)*?)((?:/(?:${ACC})(?:${ROMAN}))*)$`);
+  function tokenize(str) {
+    const m = REGEX.exec(str);
+    return m ? [
+      m[0],
+      m[1],
+      m[2],
+      m[3],
+      m[4].slice(1)
+    ] : [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ];
+  }
+  var ROMANS = "I II III IV V VI VII";
+  var NAMES = ROMANS.split(" ");
+  var NAMES_MINOR = ROMANS.toLowerCase().split(" ");
+  var SIZES = [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+  ];
+  function parse(src) {
+    const [name, acc, roman, chordType, of] = tokenize(src);
+    if (!roman || of && chordType.includes("/"))
+      return NO_ROMAN_NUMERAL;
+    const upperRoman = roman.toUpperCase();
+    const dir = 1;
+    const degree = {
+      step: NAMES.indexOf(upperRoman),
+      alt: (0, _tonaljs_pitch_note.accToAlt)(acc)
+    };
+    const { step, alt } = of ? applied(degree, get(of)) : degree;
+    return {
+      empty: false,
+      name,
+      roman,
+      interval: (0, _tonaljs_pitch_interval.interval)({
+        step,
+        alt,
+        dir
+      }).name,
+      acc,
+      chordType,
+      of,
+      alt,
+      step,
+      major: roman === upperRoman,
+      oct: 0,
+      dir
+    };
+  }
+  function applied(degree, target) {
+    const step = (degree.step + target.step) % 7;
+    return {
+      step,
+      alt: ((SIZES[degree.step] + degree.alt + SIZES[target.step] + target.alt - SIZES[step]) % 12 + 18) % 12 - 6
+    };
+  }
+  var roman_numeral_default = {
+    names,
+    get,
+    romanNumeral
+  };
+  exports.default = roman_numeral_default;
+  exports.get = get;
+  exports.names = names;
+  exports.romanNumeral = romanNumeral;
+  exports.tokenize = tokenize;
+});
+
+// ../../plugins/vocaloid-cli/node_modules/@tonaljs/progression/dist/index.js
+var require_dist21 = __commonJS((exports) => {
+  Object.defineProperties(exports, {
+    __esModule: { value: true },
+    [Symbol.toStringTag]: { value: "Module" }
+  });
+  var _tonaljs_chord = require_dist13();
+  var _tonaljs_chord_type = require_dist9();
+  var _tonaljs_pitch_distance = require_dist4();
+  var _tonaljs_pitch_interval = require_dist2();
+  var _tonaljs_pitch_note = require_dist3();
+  var _tonaljs_roman_numeral = require_dist20();
+  var II = "IIm7|IIm7b5";
+  var V = "V7|V7sus4";
+  var I = "Imaj7|Im7";
+  var PATTERNS = [
+    {
+      name: "V–I",
+      aliases: ["perfect cadence", "authentic cadence"],
+      numerals: [V, I],
+      family: "cadence"
+    },
+    {
+      name: "ii–V",
+      aliases: ["two-five", "launcher"],
+      numerals: [II, V],
+      family: "launcher"
+    },
+    {
+      name: "ii–V–I",
+      aliases: [
+        "two-five-one",
+        "regular cadence",
+        "cadence"
+      ],
+      numerals: [
+        II,
+        V,
+        I
+      ],
+      family: "cadence"
+    },
+    {
+      name: "VI7–ii–V",
+      aliases: ["dropback launch"],
+      numerals: [
+        "VI7",
+        II,
+        V
+      ],
+      family: "launcher"
+    },
+    {
+      name: "II7–V7",
+      aliases: ["slow launcher"],
+      numerals: ["II7", "V7"],
+      family: "launcher"
+    },
+    {
+      name: "iii–VI7–ii–V",
+      aliases: ["SPOT"],
+      numerals: [
+        "IIIm7|IIIm7b5",
+        "VI7",
+        II,
+        V
+      ],
+      family: "turnaround"
+    },
+    {
+      name: "VI7–ii–V–I",
+      aliases: ["dropback"],
+      numerals: [
+        "VI7",
+        II,
+        V,
+        I
+      ],
+      family: "cadence"
+    },
+    {
+      name: "II7–ii–V",
+      aliases: ["dogleg launch"],
+      numerals: [
+        "II7",
+        II,
+        V
+      ],
+      family: "launcher"
+    },
+    {
+      name: "iii–VI7–ii–V–I",
+      aliases: ["long cadence"],
+      numerals: [
+        "IIIm7|IIIm7b5",
+        "VI7",
+        II,
+        V,
+        I
+      ],
+      family: "cadence"
+    },
+    {
+      name: "II7–ii–V–I",
+      aliases: ["dogleg"],
+      numerals: [
+        "II7",
+        II,
+        V,
+        I
+      ],
+      family: "cadence"
+    },
+    {
+      name: "ii–V–I7",
+      aliases: ["tension ending"],
+      numerals: [
+        II,
+        V,
+        "I7"
+      ],
+      family: "cadence"
+    },
+    {
+      name: "bII7–I",
+      aliases: ["tritone substitution"],
+      numerals: ["bII7", I],
+      family: "cadence"
+    },
+    {
+      name: "I–vi–ii–V",
+      aliases: ["turnaround"],
+      numerals: [
+        I,
+        "VIm7",
+        II,
+        V
+      ],
+      family: "turnaround"
+    },
+    {
+      name: "vi–ii–V–I",
+      aliases: ["extended cadence"],
+      numerals: [
+        "VIm7",
+        II,
+        V,
+        I
+      ],
+      family: "cadence"
+    },
+    {
+      name: "bVII7–I",
+      aliases: ["backdoor dominant"],
+      numerals: ["bVII7", I],
+      family: "cadence"
+    },
+    {
+      name: "vi–II7–ii–V–I",
+      aliases: ["dogleg cadence"],
+      numerals: [
+        "VIm7",
+        "II7",
+        II,
+        V,
+        I
+      ],
+      family: "cadence"
+    },
+    {
+      name: "I–VI7–ii–V",
+      aliases: ["POT", "plain old turnaround"],
+      numerals: [
+        I,
+        "VI7",
+        II,
+        V
+      ],
+      family: "turnaround"
+    },
+    {
+      name: "ii–V–ii–V–I",
+      aliases: ["two-goes cadence"],
+      numerals: [
+        II,
+        V,
+        II,
+        V,
+        I
+      ],
+      family: "cadence"
+    },
+    {
+      name: "iv–I",
+      aliases: ["minor plagal cadence"],
+      numerals: ["IVm7", "Imaj7"],
+      family: "cadence"
+    },
+    {
+      name: "I–I7–IV",
+      aliases: ["to the IV"],
+      numerals: [
+        "Imaj7",
+        "I7",
+        "IVmaj7"
+      ],
+      family: "turnaround"
+    },
+    {
+      name: "IV–I",
+      aliases: ["plagal cadence", "amen cadence"],
+      numerals: ["IVmaj7", "Imaj7"],
+      family: "cadence"
+    },
+    {
+      name: "I–#io–ii",
+      aliases: ["passing diminished"],
+      numerals: [
+        "Imaj7",
+        "#Io7",
+        II
+      ],
+      family: "turnaround"
+    },
+    {
+      name: "backdoor cadence",
+      aliases: ["iv–bVII7–I", "Yardbird cadence"],
+      numerals: [
+        "IVm7",
+        "bVII7",
+        I
+      ],
+      family: "cadence"
+    },
+    {
+      name: "ii–V–I–IV",
+      aliases: ["overrun"],
+      numerals: [
+        II,
+        V,
+        "Imaj7",
+        "IVmaj7"
+      ],
+      family: "cadence"
+    },
+    {
+      name: "bVI–V–I",
+      aliases: ["Night and Day cadence"],
+      numerals: [
+        "bVImaj7",
+        V,
+        I
+      ],
+      family: "cadence"
+    },
+    {
+      name: "ii–bII7–I",
+      aliases: ["tritone substitute cadence"],
+      numerals: [
+        II,
+        "bII7",
+        I
+      ],
+      family: "cadence"
+    },
+    {
+      name: "iii–biiio–ii–V–I",
+      aliases: ["rainy cadence"],
+      numerals: [
+        "IIIm7|IIIm7b5",
+        "bIIIo7",
+        II,
+        V,
+        I
+      ],
+      family: "cadence"
+    },
+    {
+      name: "#ivø–VII7–iii–VI7–ii–V–I",
+      aliases: ["starlight cadence"],
+      numerals: [
+        "#IVm7b5",
+        "VII7",
+        "IIIm7|IIIm7b5",
+        "VI7",
+        II,
+        V,
+        I
+      ],
+      family: "cadence"
+    },
+    {
+      name: "I–I7–IV–iv",
+      aliases: ["to IV and back"],
+      numerals: [
+        I,
+        "I7",
+        "IVmaj7",
+        "IVm7"
+      ],
+      family: "turnaround"
+    },
+    {
+      name: "I–#io–ii–#iio",
+      aliases: ["Rhythm turnaround"],
+      numerals: [
+        "Imaj7",
+        "#Io7",
+        II,
+        "#IIo7"
+      ],
+      family: "turnaround"
+    },
+    {
+      name: "I–bIII7–ii–V",
+      aliases: ["Foggy turnaround"],
+      numerals: [
+        I,
+        "bIII7",
+        II,
+        V
+      ],
+      family: "turnaround"
+    },
+    {
+      name: "I–bIII7–bVI–bII7",
+      aliases: ["Ladybird turnaround", "Tadd Dameron turnaround"],
+      numerals: [
+        I,
+        "bIII7",
+        "bVImaj7",
+        "bII7"
+      ],
+      family: "turnaround"
+    },
+    {
+      name: "i–bVI–iiø–V",
+      aliases: ["minor turnaround"],
+      numerals: [
+        "Im7",
+        "bVImaj7",
+        "IIm7b5",
+        "V7"
+      ],
+      family: "turnaround"
+    },
+    {
+      name: "I–IV–V",
+      aliases: ["three-chord"],
+      numerals: [
+        "I",
+        "IV",
+        "V|V7"
+      ],
+      family: "pop"
+    },
+    {
+      name: "I7–IV7–I7",
+      aliases: ["blues"],
+      numerals: [
+        "I7",
+        "IV7",
+        "I7"
+      ],
+      family: "blues"
+    },
+    {
+      name: "I–vi–IV–V",
+      aliases: ["fifties", "doo-wop"],
+      numerals: [
+        "I",
+        "VIm",
+        "IV",
+        "V|V7"
+      ],
+      family: "pop"
+    },
+    {
+      name: "I–V–vi–IV",
+      aliases: ["axis", "pop axis"],
+      numerals: [
+        "I",
+        "V",
+        "VIm",
+        "IV"
+      ],
+      family: "pop"
+    },
+    {
+      name: "i–bVII–bVI–V",
+      aliases: ["andalusian cadence"],
+      numerals: [
+        "Im",
+        "bVII",
+        "bVI",
+        "V|V7"
+      ],
+      family: "pop"
+    }
+  ];
+  function patterns() {
+    return PATTERNS.map((p) => ({
+      ...p,
+      aliases: [...p.aliases],
+      numerals: [...p.numerals]
+    }));
+  }
+  var dashes = (name) => name.replace(/[\s–—-]+/g, "-");
+  function lookupOf(list) {
+    const exact = /* @__PURE__ */ new Map;
+    const anyCase = /* @__PURE__ */ new Map;
+    for (const p of list) {
+      if (!p || typeof p.name !== "string" || !Array.isArray(p.numerals))
+        continue;
+      const aliases = Array.isArray(p.aliases) ? p.aliases : [];
+      for (const name of [p.name, ...aliases]) {
+        if (typeof name !== "string" || !name)
+          continue;
+        if (!exact.has(dashes(name)))
+          exact.set(dashes(name), p);
+        const lower = dashes(name).toLowerCase();
+        if (!anyCase.has(lower))
+          anyCase.set(lower, p);
+      }
+    }
+    return (name) => exact.get(dashes(name)) ?? anyCase.get(dashes(name).toLowerCase());
+  }
+  var CATALOGUE = lookupOf(PATTERNS);
+  var lookup = (options) => Array.isArray(options?.patterns) ? lookupOf(options.patterns) : CATALOGUE;
+  function patternOf(pattern, options) {
+    if (Array.isArray(pattern))
+      return {
+        name: "",
+        numerals: pattern
+      };
+    if (typeof pattern !== "string")
+      return;
+    const named = lookup(options)(pattern);
+    if (named)
+      return named;
+    const numerals = pattern.trim().split(/\s+/).filter(Boolean);
+    return numerals.length > 1 || (0, _tonaljs_roman_numeral.get)(numerals[0] ?? "").empty === false ? {
+      name: "",
+      numerals
+    } : undefined;
+  }
+  function slotsOf(numerals) {
+    const slots = [];
+    for (const numeral of numerals) {
+      const alternatives = [];
+      for (const text of String(numeral).split("|")) {
+        const rn = (0, _tonaljs_roman_numeral.get)(text.trim());
+        if (rn.empty)
+          return;
+        const type = (0, _tonaljs_chord_type.get)(rn.chordType);
+        if (type.empty && rn.chordType !== "")
+          return;
+        const ivl = (0, _tonaljs_pitch_interval.interval)(rn);
+        alternatives.push({
+          chroma: ivl.chroma,
+          interval: ivl.name,
+          family: type.family
+        });
+      }
+      if (!alternatives.length)
+        return;
+      slots.push(alternatives);
+    }
+    return slots.length ? slots : undefined;
+  }
+  function find(chords, pattern, options) {
+    if (!Array.isArray(chords))
+      return [];
+    const found = patternOf(pattern, options);
+    const slots = found ? slotsOf(found.numerals) : undefined;
+    if (!found || !slots)
+      return [];
+    const changes = [];
+    chords.forEach((symbol, index) => {
+      const chord = (0, _tonaljs_chord.get)(String(symbol));
+      const root = (0, _tonaljs_pitch_note.note)(chord.tonic ?? "");
+      if (chord.empty || root.empty) {
+        changes.push(null);
+        return;
+      }
+      const last = changes[changes.length - 1];
+      if (last && last.chroma === root.chroma && last.family === chord.family) {
+        last.end = index;
+        return;
+      }
+      changes.push({
+        index,
+        end: index,
+        chroma: root.chroma,
+        family: chord.family,
+        tonic: root.pc
+      });
+    });
+    const matches = [];
+    for (let i = 0;i + slots.length <= changes.length; i++) {
+      const first = changes[i];
+      if (!first)
+        continue;
+      for (const alt of slots[0]) {
+        if (alt.family !== first.family)
+          continue;
+        const tonicChroma = (first.chroma - alt.chroma + 12) % 12;
+        if (!slots.every((slot, k) => {
+          const change = changes[i + k];
+          return !!change && slot.some((a) => a.family === change.family && (tonicChroma + a.chroma) % 12 === change.chroma);
+        }))
+          continue;
+        const last = changes[i + slots.length - 1];
+        const next = changes[i + slots.length];
+        if (!options?.literal && last.chroma === tonicChroma && (last.family === "minor" || last.family === "half-diminished") && next && (next.family === "dominant" || next.family === "suspended") && next.chroma === (last.chroma + 5) % 12)
+          break;
+        const tonic = (0, _tonaljs_pitch_note.note)((0, _tonaljs_pitch_distance.transpose)(first.tonic, `-${alt.interval}`)).pc;
+        matches.push({
+          name: found.name,
+          start: first.index,
+          length: last.end - first.index + 1,
+          tonic
+        });
+        break;
+      }
+    }
+    return matches;
+  }
+  function fromPattern(pattern, tonic, options) {
+    const found = patternOf(pattern, options);
+    if (!found || !slotsOf(found.numerals) || (0, _tonaljs_pitch_note.note)(tonic).empty)
+      return [];
+    return found.numerals.map((numeral) => {
+      const rn = (0, _tonaljs_roman_numeral.get)(String(numeral).split("|")[0].trim());
+      const root = (0, _tonaljs_pitch_distance.transpose)(tonic, (0, _tonaljs_pitch_interval.interval)(rn));
+      return root ? root + rn.chordType : "";
+    });
+  }
+  function classOf(intervals) {
+    const has = (i) => intervals.includes(i);
+    if (has("3m") && has("5d"))
+      return has("7m") ? "ø" : "o";
+    if (has("3m"))
+      return has("7M") || has("6M") && !has("7m") ? "-Δ" : "-";
+    if (has("3M")) {
+      if (has("7m"))
+        return "7";
+      return has("5A") && !has("7M") ? "other" : "Δ";
+    }
+    if (has("4P") && has("7m"))
+      return "7sus";
+    return "other";
+  }
+  var MAJOR = {
+    "0Δ": 3,
+    "0-Δ": 1,
+    "07": 3,
+    "0-": 0.5,
+    "1o": 1,
+    "17": 1,
+    "2-": 2,
+    "2ø": 1,
+    "27": 1,
+    "27sus": 1,
+    "3o": 1,
+    "37": 0.5,
+    "4-": 2,
+    "47": 1,
+    "4ø": 0.5,
+    "5Δ": 2,
+    "5-": 1,
+    "57": 2.5,
+    "5-Δ": 1,
+    "6ø": 0.5,
+    "6o": 0.5,
+    "77": 3,
+    "77sus": 2.5,
+    "7Δ": 1,
+    "7-": 0.5,
+    "8Δ": 0.5,
+    "87": 1,
+    "9-": 2,
+    "97": 1.5,
+    "9ø": 0.5,
+    "10Δ": 0.5,
+    "107": 1,
+    "11ø": 1,
+    "11o": 1,
+    "117": 0.5
+  };
+  var MINOR = {
+    "0-": 3,
+    "0-Δ": 3,
+    "0Δ": 1,
+    "07": 0.5,
+    "1Δ": 0.5,
+    "17": 1,
+    "2ø": 2.5,
+    "2-": 1,
+    "27": 1,
+    "3Δ": 2,
+    "37": 1,
+    "5-": 2,
+    "57": 1,
+    "5Δ": 0.5,
+    "77": 3,
+    "77sus": 2,
+    "7-": 1,
+    "8Δ": 2,
+    "87": 1,
+    "9ø": 1,
+    "10Δ": 1,
+    "107": 1.5,
+    "11o": 1.5,
+    "117": 0.5
+  };
+  var CADENCE = 2;
+  var MAJOR_TONICS = [
+    "C",
+    "Db",
+    "D",
+    "Eb",
+    "E",
+    "F",
+    "Gb",
+    "G",
+    "Ab",
+    "A",
+    "Bb",
+    "B"
+  ];
+  var MINOR_TONICS = [
+    "C",
+    "C#",
+    "D",
+    "Eb",
+    "E",
+    "F",
+    "F#",
+    "G",
+    "G#",
+    "A",
+    "Bb",
+    "B"
+  ];
+  var keyName = (k, tonic) => k < 12 ? `${tonic ?? MAJOR_TONICS[k]} major` : `${tonic ?? MINOR_TONICS[k - 12]} minor`;
+  function score(change, key) {
+    if (!change || change.cls === "other")
+      return 0;
+    return (key < 12 ? MAJOR : MINOR)[`${(change.root - key % 12 + 12) % 12}${change.cls}`] ?? -1;
+  }
+  var isDominant = (c) => !!c && (c.cls === "7" || c.cls === "7sus");
+  var isMinor = (c) => !!c && (c.cls === "-" || c.cls === "ø");
+  var isTwo = (a, b) => isMinor(a) && isDominant(b) && b.root === (a.root + 5) % 12;
+  var MAX_WEIGHT = 4;
+  var MID_WEIGHT = 0.75;
+  function weights(changes) {
+    const known = changes.filter((c) => c !== null && Number.isFinite(c.duration)).map((c) => c.duration).sort((a, b) => a - b);
+    const median = known[known.length >> 1];
+    return changes.map((c) => {
+      if (!c)
+        return 0;
+      const long = median > 0 && Number.isFinite(c.duration) && !isDominant(c) ? Math.min(MAX_WEIGHT, c.duration / median) : 1;
+      return c.mid ? long * MID_WEIGHT : long;
+    });
+  }
+  var durationOf = (d) => {
+    const n = Array.isArray(d) ? Number(d[0]) / Number(d[1]) : Number(d);
+    return d !== undefined && d !== null && Number.isFinite(n) && n > 0 ? n : NaN;
+  };
+  function analyse(chords, options) {
+    if (!Array.isArray(chords))
+      return null;
+    const change = Number.isFinite(options?.change) ? Number(options.change) : 4;
+    const changes = [];
+    const changeOf = [];
+    let lastBar = undefined;
+    for (const item of chords) {
+      const timed = typeof item === "object" && item !== null;
+      const value = timed ? item.value : item;
+      const bar = timed ? item.bar : undefined;
+      const duration = timed ? durationOf(item.duration) : NaN;
+      const mid = bar !== undefined && bar === lastBar;
+      lastBar = bar;
+      const chord = (0, _tonaljs_chord.get)(String(value));
+      const root = (0, _tonaljs_pitch_note.note)(chord.tonic ?? "");
+      if (chord.empty || root.empty) {
+        changes.push(null);
+        changeOf.push(changes.length - 1);
+        continue;
+      }
+      const c = {
+        root: root.chroma,
+        cls: classOf(chord.intervals),
+        pc: root.pc,
+        duration,
+        mid
+      };
+      const last = changes[changes.length - 1];
+      if (!last || last.root !== c.root || last.cls !== c.cls)
+        changes.push(c);
+      else
+        last.duration += duration;
+      changeOf.push(changes.length - 1);
+    }
+    const n = changes.length;
+    if (!n)
+      return null;
+    const weight = weights(changes);
+    const bonus = changes.map(() => new Array(24).fill(0));
+    const landing = changes.map(() => false);
+    for (let i = 0;i + 1 < n; i++) {
+      const [a, b] = [changes[i], changes[i + 1]];
+      if (!a || !b || !isDominant(a) || b.root !== (a.root + 5) % 12)
+        continue;
+      if (b.cls !== "Δ" && b.cls !== "-" && b.cls !== "-Δ")
+        continue;
+      if (isTwo(b, changes[i + 2]))
+        continue;
+      const key = b.root + (b.cls === "Δ" ? 0 : 12);
+      bonus[i][key] += CADENCE;
+      bonus[i + 1][key] += CADENCE;
+      landing[i + 1] = true;
+      if (i > 0 && isTwo(changes[i - 1], a))
+        bonus[i - 1][key] += CADENCE;
+    }
+    const total = Array.from({ length: n }, () => new Array(24).fill(0));
+    const back = Array.from({ length: n }, () => new Array(24).fill(0));
+    const gain = (i, k2) => weight[i] * score(changes[i], k2) + bonus[i][k2];
+    for (let k2 = 0;k2 < 24; k2++)
+      total[0][k2] = gain(0, k2);
+    for (let i = 1;i < n; i++) {
+      let best = 0;
+      for (let k2 = 1;k2 < 24; k2++)
+        if (total[i - 1][k2] > total[i - 1][best])
+          best = k2;
+      for (let k2 = 0;k2 < 24; k2++) {
+        const stay = total[i - 1][k2];
+        const move = total[i - 1][best] - change;
+        total[i][k2] = Math.max(stay, move) + gain(i, k2);
+        back[i][k2] = stay > move ? k2 : best;
+      }
+    }
+    const path2 = new Array(n);
+    let k = 0;
+    for (let j = 1;j < 24; j++)
+      if (total[n - 1][j] > total[n - 1][k])
+        k = j;
+    for (let i = n - 1;i >= 0; i--) {
+      path2[i] = k;
+      k = back[i][k];
+    }
+    const names = new Array(n);
+    for (let start = 0;start < n; ) {
+      let end = start;
+      while (end + 1 < n && path2[end + 1] === path2[start])
+        end++;
+      const key = path2[start];
+      const tonic = changes.slice(start, end + 1).find((c) => c !== null && c.root === key % 12)?.pc;
+      for (let i = start;i <= end; i++)
+        names[i] = keyName(key, tonic);
+      start = end + 1;
+    }
+    return {
+      changes,
+      changeOf,
+      path: path2,
+      names,
+      landing
+    };
+  }
+  function keys2(chords, options) {
+    const a = analyse(chords, options);
+    if (!a)
+      return [];
+    const firstChord = a.changes.findIndex((c) => c !== null);
+    return a.changeOf.map((c) => firstChord < 0 || c < firstChord ? "" : a.names[c]);
+  }
+  var PIVOT = 2;
+  function keyAreas(chords, options) {
+    const a = analyse(chords, options);
+    if (!a)
+      return [];
+    const { changes, changeOf, path: path2, names, landing } = a;
+    const n = changes.length;
+    const first = changes.findIndex((c) => c !== null);
+    if (first < 0)
+      return [];
+    const runs = [];
+    for (let i = first;i < n; i++) {
+      const last = runs[runs.length - 1];
+      if (last && last.key === path2[i])
+        last.end = i + 1;
+      else
+        runs.push({
+          key: path2[i],
+          start: i,
+          end: i + 1
+        });
+    }
+    const fits = (i, key) => changes[i] !== null && !landing[i] && score(changes[i], key) >= PIVOT;
+    const areas = runs.map((r) => ({
+      ...r,
+      name: names[r.start]
+    }));
+    for (let j = 1;j < runs.length; j++) {
+      const [before, after] = [runs[j - 1], runs[j]];
+      let start = after.start;
+      while (start - 1 >= before.start && fits(start - 1, after.key) && fits(start - 1, before.key))
+        start--;
+      let end = before.end;
+      while (start === after.start && end < after.end && fits(end, before.key) && fits(end, after.key))
+        end++;
+      areas[j].start = start;
+      areas[j - 1].end = end;
+    }
+    const startOf = (c) => changeOf.indexOf(c);
+    const endOf = (c) => c >= n ? chords.length : changeOf.indexOf(c);
+    return areas.map((r) => ({
+      key: r.name,
+      start: startOf(r.start),
+      end: endOf(r.end)
+    }));
+  }
+  function fromRomanNumerals(tonic, chords) {
+    if (!Array.isArray(chords))
+      return [];
+    return chords.map((chord) => {
+      const rn = (0, _tonaljs_roman_numeral.get)(chord);
+      if (rn.empty)
+        return "";
+      const root = (0, _tonaljs_pitch_distance.transpose)(tonic, (0, _tonaljs_pitch_interval.interval)(rn));
+      const type = leadsheetType(rn);
+      return root && type !== undefined ? root + type : "";
+    });
+  }
+  function leadsheetType(rn) {
+    const written = rn.chordType;
+    if (isChordType(written))
+      return chordTypeOf(rn.major, written);
+    const slash = written.lastIndexOf("/");
+    if (slash === -1)
+      return;
+    const type = written.slice(0, slash);
+    const bass2 = (0, _tonaljs_pitch_note.note)(written.slice(slash + 1));
+    if (!isChordType(type) || bass2.empty || bass2.name !== bass2.pc)
+      return;
+    return chordTypeOf(rn.major, type) + "/" + bass2.pc;
+  }
+  function chordType(name) {
+    const listed = (0, _tonaljs_chord_type.get)(name);
+    if (!listed.empty)
+      return listed;
+    const chord = (0, _tonaljs_chord.getChord)(name);
+    return chord.type === "no chord" ? listed : chord;
+  }
+  var isChordType = (name) => name === "" || !chordType(name).empty;
+  function chordTypeOf(major, name) {
+    if (major)
+      return name;
+    const type = chordType(name);
+    if (type.quality === "Augmented")
+      return name;
+    const intervals = minorIntervals(type.intervals);
+    if (!intervals)
+      return name;
+    if (type.quality === "Major") {
+      const minor = (0, _tonaljs_chord_type.all)().find((t) => sameIntervals(t.intervals, intervals));
+      if (minor) {
+        const spelled = "m" + name;
+        return minor.aliases.includes(spelled) || (0, _tonaljs_chord_type.get)(name).empty && sameIntervals(chordType(spelled).intervals, intervals) ? spelled : minor.aliases[0];
+      }
+    }
+    return [name, ...type.aliases].map((spelling) => "m" + spelling).find((spelling) => sameIntervals(chordType(spelling).intervals, intervals)) ?? name;
+  }
+  function minorIntervals(intervals) {
+    if (intervals.includes("3m"))
+      return;
+    const minor = intervals.includes("3M") ? intervals.map((ivl) => ivl === "3M" ? "3m" : ivl) : [...intervals, "3m"];
+    return new Set(minor.map((ivl) => (0, _tonaljs_pitch_interval.interval)(ivl).chroma)).size === minor.length ? minor : undefined;
+  }
+  var sameIntervals = (a, b) => a.length === b.length && a.every((ivl) => b.includes(ivl));
+  function toRomanNumerals(tonic, chords) {
+    if (!Array.isArray(chords))
+      return [];
+    return chords.map((chord) => {
+      const [note, chordType2] = (0, _tonaljs_chord.tokenize)(chord);
+      const intervalName = (0, _tonaljs_pitch_distance.distance)(tonic, note);
+      return (0, _tonaljs_roman_numeral.get)((0, _tonaljs_pitch_interval.interval)(intervalName)).name + chordType2;
+    });
+  }
+  var progression_default = {
+    fromRomanNumerals,
+    toRomanNumerals
+  };
+  exports.default = progression_default;
+  exports.find = find;
+  exports.fromPattern = fromPattern;
+  exports.fromRomanNumerals = fromRomanNumerals;
+  exports.keyAreas = keyAreas;
+  exports.keys = keys2;
+  exports.patterns = patterns;
+  exports.toRomanNumerals = toRomanNumerals;
+});
+
+// ../../plugins/vocaloid-cli/node_modules/@tonaljs/key/dist/index.js
+var require_dist22 = __commonJS((exports) => {
+  Object.defineProperties(exports, {
+    __esModule: { value: true },
+    [Symbol.toStringTag]: { value: "Module" }
+  });
+  var _tonaljs_chord = require_dist13();
+  var _tonaljs_note = require_dist19();
+  var _tonaljs_pitch_note = require_dist3();
+  var _tonaljs_roman_numeral = require_dist20();
+  var _tonaljs_pitch_distance = require_dist4();
+  var _tonaljs_pitch_interval = require_dist2();
+  var _tonaljs_progression = require_dist21();
+  var _tonaljs_scale_type = require_dist12();
+  var _tonaljs_time = require_dist16();
+  var MODES = [
+    "dorian",
+    "phrygian",
+    "lydian",
+    "mixolydian",
+    "locrian"
+  ];
+  var SOURCE_ORDER = [
+    "diatonic",
+    "secondary dominant",
+    "related ii",
+    "borrowed",
+    "tritone substitute",
+    "backdoor",
+    "passing diminished",
+    "common-tone diminished",
+    "chromatic"
+  ];
+  var NEEDS_NEIGHBOUR = [
+    "related ii",
+    "backdoor",
+    "passing diminished",
+    "common-tone diminished"
+  ];
+  var chroma = (name) => (0, _tonaljs_pitch_note.note)(name).chroma;
+  var mod12 = (n) => (n % 12 + 12) % 12;
+  function parse(name) {
+    if (typeof name !== "string")
+      return;
+    const [root, type] = (0, _tonaljs_chord.tokenize)(name);
+    if (!root)
+      return;
+    const symbol = root + type;
+    const chord = (0, _tonaljs_chord.get)(symbol);
+    if (chord.empty || !chord.notes.length)
+      return;
+    return {
+      name,
+      root: chord.tonic ?? root,
+      type,
+      quality: chord.quality,
+      family: chord.family,
+      intervals: chord.intervals,
+      notes: chord.notes,
+      chromas: chord.notes.map(chroma),
+      symbol
+    };
+  }
+  function scaleNotes(tonic, type) {
+    return (0, _tonaljs_scale_type.get)(type).intervals.map((ivl) => (0, _tonaljs_note.transpose)(tonic, ivl));
+  }
+  function keyForms(key, majorKey2, minorKey2) {
+    if (typeof key !== "string")
+      return;
+    const [tonicName, type = "major", ...rest] = key.trim().split(/\s+/);
+    if (rest.length || type !== "major" && type !== "minor")
+      return;
+    const tonic = (0, _tonaljs_pitch_note.note)(tonicName).pc;
+    if (!tonic)
+      return;
+    const major = majorKey2(tonic);
+    const minor = minorKey2(tonic);
+    const fromKey = (name, scale) => ({
+      name: `${tonic} ${name}`,
+      notes: scale.scale,
+      functions: scale.chordsHarmonicFunction
+    });
+    const majorSource = fromKey("major", major);
+    const minorSources = [
+      fromKey("minor", minor.natural),
+      fromKey("harmonic minor", minor.harmonic),
+      fromKey("melodic minor", minor.melodic)
+    ];
+    const main = type === "major" ? major.scale : minor.natural.scale;
+    const outside = (notes) => notes.filter((n) => !main.includes(n)).length;
+    const flats = (notes) => notes.reduce((sum, n) => sum + (0, _tonaljs_pitch_note.note)(n).alt, 0);
+    const modes = MODES.map((mode) => ({
+      name: `${tonic} ${mode}`,
+      notes: scaleNotes(tonic, mode),
+      functions: [],
+      mode: true
+    })).sort((a, b) => outside(a.notes) - outside(b.notes) || flats(a.notes) - flats(b.notes));
+    if (type === "major")
+      return {
+        tonic,
+        minor: false,
+        own: [majorSource],
+        parallel: [...minorSources, ...modes],
+        triads: [
+          "",
+          "m",
+          "m",
+          "",
+          "",
+          "m",
+          "dim"
+        ],
+        grades: major.grades,
+        scale: major.scale
+      };
+    return {
+      tonic,
+      minor: true,
+      own: minorSources,
+      parallel: [majorSource, ...modes],
+      triads: [
+        "m",
+        "dim",
+        "",
+        "m",
+        "",
+        "",
+        ""
+      ],
+      grades: minor.natural.grades,
+      scale: minor.natural.scale
+    };
+  }
+  function degreeOf(tonic, root) {
+    return (0, _tonaljs_roman_numeral.get)((0, _tonaljs_pitch_interval.interval)((0, _tonaljs_pitch_distance.distance)(tonic, root))).name ?? "";
+  }
+  var isLower = (chord) => chord.quality === "Minor" || chord.quality === "Diminished";
+  var isAscii = (s) => /^[\x20-\x7e]*$/.test(s);
+  function typeAfter(chord) {
+    if (!isLower(chord))
+      return chord.type;
+    const target = (0, _tonaljs_chord.get)("C" + chord.type).chroma;
+    const works = (suffix) => {
+      const [back] = (0, _tonaljs_progression.fromRomanNumerals)("C", ["i" + suffix]);
+      return !!back && (0, _tonaljs_chord.get)(back).chroma === target;
+    };
+    const strip = (s) => s.replace(/^(m(?!aj)|-)/, "");
+    const aliases = (0, _tonaljs_chord.get)("C" + chord.type).aliases.filter(isAscii);
+    const written = strip(chord.type);
+    if (written !== chord.type && works(written))
+      return written;
+    const first = aliases.filter((a) => strip(a) !== a).map(strip).find(works);
+    if (first !== undefined)
+      return first;
+    return [...aliases].sort((a, b) => a.length - b.length).find(works) ?? chord.type;
+  }
+  function numeralOf(tonic, chord) {
+    const degree = degreeOf(tonic, chord.root);
+    if (!degree)
+      return "";
+    return (isLower(chord) ? degree.toLowerCase() : degree) + typeAfter(chord);
+  }
+  var inScale = (chord, notes) => chord.notes.every((n) => notes.includes(n));
+  var isDominant = (chord) => chord.family === "dominant";
+  var isMajorTriad = (chord) => chord.intervals.length === 3 && chord.intervals.includes("3M") && chord.intervals.includes("5P");
+  var isDim7 = (chord) => chord.intervals.length === 4 && [
+    "3m",
+    "5d",
+    "7d"
+  ].every((i) => chord.intervals.includes(i));
+  var isTwo = (chord) => chord.intervals.includes("3m") && chord.intervals.includes("7m");
+  function targets(key) {
+    return key.scale.map((root, i) => {
+      const triad = key.triads[i];
+      const grade = key.grades[i];
+      const minor = triad === "m";
+      return {
+        root,
+        minor,
+        numeral: minor ? grade.toLowerCase() : grade,
+        i
+      };
+    }).filter((t) => t.i > 0 && key.triads[t.i] !== "dim").map(({ root, numeral, minor }) => ({
+      root,
+      numeral,
+      minor
+    }));
+  }
+  function tonicTarget(key) {
+    return {
+      root: key.tonic,
+      numeral: key.minor ? "i" : "I",
+      minor: key.minor
+    };
+  }
+  function targetOn(key, root, chord) {
+    const index = key.scale.findIndex((n) => chroma(n) === chroma(root));
+    if (index === -1)
+      return "";
+    const grade = key.grades[index];
+    return (chord ? isLower(chord) : key.triads[index] === "m") ? grade.toLowerCase() : grade;
+  }
+  function resolution(targetRoot, next) {
+    if (!next)
+      return "";
+    return chroma(next.root) === chroma(targetRoot) ? "functioning" : "non-functioning";
+  }
+  var lydianDominant = (chord, key) => (0, _tonaljs_chord.chordScales)(chord.symbol).includes("lydian dominant") ? `${chord.root} lydian dominant` : (0, _tonaljs_chord.chordScale)(chord.symbol, { key });
+  function secondaryDominants(key, chord) {
+    if (!isDominant(chord) && !isMajorTriad(chord))
+      return [];
+    return targets(key).filter((t) => (0, _tonaljs_note.transpose)(t.root, "5P") === chord.root);
+  }
+  function analyze(key, chordName, options = {}) {
+    const chord = parse(chordName);
+    if (!chord)
+      return [];
+    const next = parse(options.next);
+    const previous = parse(options.previous);
+    const keyName = `${key.tonic} ${key.minor ? "minor" : "major"}`;
+    const degree = numeralOf(key.tonic, chord);
+    const readings = [];
+    const add = ({ source, ...reading }) => readings.push({
+      chord: chordName,
+      numeral: degree,
+      degree,
+      source,
+      function: "",
+      scale: "",
+      target: "",
+      resolution: "",
+      chordScale: (0, _tonaljs_chord.chordScale)(chord.symbol, { key: keyName }),
+      ...reading
+    });
+    const own = key.own.find((s) => inScale(chord, s.notes) && s.notes.includes(chord.root));
+    if (own) {
+      const index = own.notes.indexOf(chord.root);
+      let fn = own.functions[index] ?? "";
+      if (!key.minor && index === 5 && next && chroma(next.root) === chroma(key.scale[4]))
+        fn = "SD";
+      add({
+        source: "diatonic",
+        function: fn,
+        scale: own.name,
+        chordScale: (0, _tonaljs_chord.chordScale)(chord.symbol, { key: own.name })
+      });
+    }
+    if (!own) {
+      for (const t of secondaryDominants(key, chord))
+        add({
+          source: "secondary dominant",
+          numeral: `V${chord.type}/${t.numeral}`,
+          function: "D",
+          target: t.numeral,
+          resolution: resolution(t.root, next)
+        });
+      if (isDominant(chord))
+        for (const t of [tonicTarget(key), ...targets(key)]) {
+          if (mod12(chroma(t.root) + 1) !== chroma(chord.root))
+            continue;
+          add({
+            source: "tritone substitute",
+            numeral: `subV${chord.type}/${t.numeral}`,
+            function: "D",
+            target: t.numeral,
+            resolution: resolution(t.root, next),
+            chordScale: lydianDominant(chord, keyName)
+          });
+        }
+    }
+    if (next && isTwo(chord) && (0, _tonaljs_note.transpose)(next.root, "5P") === chord.root) {
+      const nextTargets = key.own.some((s) => inScale(next, s.notes) && s.notes.includes(next.root)) ? [] : secondaryDominants(key, next);
+      for (const t of nextTargets)
+        add({
+          source: "related ii",
+          numeral: `ii${typeAfter(chord)}/${t.numeral}`,
+          function: "SD",
+          target: t.numeral,
+          resolution: "functioning",
+          chordScale: (0, _tonaljs_chord.chordScale)(chord.symbol, { key: `${t.root} ${t.minor ? "minor" : "major"}` })
+        });
+    }
+    if (next && isDominant(chord) && mod12(chroma(key.tonic) - 2) === chroma(chord.root) && chroma(next.root) === chroma(key.tonic))
+      add({
+        source: "backdoor",
+        function: "D",
+        target: key.minor ? "i" : "I",
+        resolution: "functioning",
+        chordScale: lydianDominant(chord, keyName)
+      });
+    if (isDim7(chord)) {
+      const onDegree = (c) => key.own.some((s) => s.notes.some((n) => chroma(n) === chroma(c.root)));
+      if (next && onDegree(next) && chord.chromas.includes(mod12(chroma(next.root) - 1))) {
+        const target = targetOn(key, next.root, next);
+        add({
+          source: "passing diminished",
+          numeral: chroma(next.root) === chroma(key.tonic) ? `vii${typeAfter(chord)}` : `vii${typeAfter(chord)}/${target}`,
+          function: "D",
+          target,
+          resolution: "functioning",
+          chordScale: (0, _tonaljs_chord.chordScale)(chord.symbol)
+        });
+      }
+      if (previous && next && onDegree(next) && chroma(previous.root) === mod12(chroma(chord.root) + 1) && chroma(next.root) === mod12(chroma(chord.root) - 1))
+        add({
+          source: "passing diminished",
+          target: targetOn(key, next.root, next),
+          resolution: "functioning",
+          chordScale: (0, _tonaljs_chord.chordScale)(chord.symbol)
+        });
+      const embellished = [next, previous].find((c) => c && onDegree(c) && chroma(c.root) === chroma(chord.root));
+      if (embellished)
+        add({
+          source: "common-tone diminished",
+          target: targetOn(key, embellished.root, embellished),
+          resolution: next ? chroma(next.root) === chroma(chord.root) ? "functioning" : "non-functioning" : "",
+          chordScale: (0, _tonaljs_chord.chordScale)(chord.symbol)
+        });
+    }
+    if (!own) {
+      const source = key.parallel.find((s) => (!s.mode || !readings.length) && inScale(chord, s.notes) && s.notes.includes(chord.root));
+      if (source) {
+        const index = source.notes.indexOf(chord.root);
+        add({
+          source: "borrowed",
+          function: source.functions[index] ?? "",
+          scale: source.name,
+          chordScale: (0, _tonaljs_chord.chordScale)(chord.symbol, { key: source.name })
+        });
+      }
+    }
+    if (!readings.length)
+      add({ source: "chromatic" });
+    const afterTwo = previous && isTwo(previous) && (0, _tonaljs_note.transpose)(chord.root, "5P") === previous.root;
+    const confirmed = (r) => r.resolution === "functioning" || NEEDS_NEIGHBOUR.includes(r.source) || !!afterTwo && r.source === "secondary dominant";
+    return readings.map((r, i) => ({
+      r,
+      i
+    })).sort((a, b) => Number(confirmed(b.r)) - Number(confirmed(a.r)) || SOURCE_ORDER.indexOf(a.r.source) - SOURCE_ORDER.indexOf(b.r.source) || a.i - b.i).map(({ r }) => r);
+  }
+  var pcs = (name) => (0, _tonaljs_chord.get)(name).notes.map((n) => (0, _tonaljs_pitch_note.note)(n).chroma).sort((a, b) => a - b).join(",");
+  var INTO_MAJOR = [
+    [
+      "2M",
+      "m7b5",
+      "minor",
+      ["ii7"]
+    ],
+    [
+      "3m",
+      "maj7",
+      "minor",
+      ["IV", "V7"]
+    ],
+    [
+      "4P",
+      "m7",
+      "minor",
+      ["IV"]
+    ],
+    [
+      "4P",
+      "m6",
+      "minor",
+      ["IV"]
+    ],
+    [
+      "5P",
+      "m7",
+      "minor",
+      ["V7"]
+    ],
+    [
+      "6m",
+      "maj7",
+      "minor",
+      ["iv"]
+    ],
+    [
+      "7m",
+      "7",
+      "minor",
+      ["iv"]
+    ],
+    [
+      "2m",
+      "maj7",
+      "phrygian",
+      ["iv"]
+    ],
+    [
+      "7m",
+      "maj7",
+      "mixolydian",
+      ["IV"]
+    ],
+    [
+      "1P",
+      "maj7#11",
+      "lydian",
+      ["I"]
+    ]
+  ];
+  var INTO_MINOR = [
+    [
+      "1P",
+      "maj7",
+      "major",
+      ["i"]
+    ],
+    [
+      "2M",
+      "m7",
+      "major",
+      ["ii7b5"]
+    ],
+    [
+      "4P",
+      "maj7",
+      "major",
+      ["IV7"]
+    ]
+  ];
+  function borrowedChordsOf(key, fns) {
+    const forms = keyForms(key, fns.majorKey, fns.minorKey);
+    if (!forms)
+      return [];
+    const { tonic } = forms;
+    return (forms.minor ? INTO_MINOR : INTO_MAJOR).map(([ivl, type, from, replaces]) => {
+      const chord = (0, _tonaljs_pitch_note.note)((0, _tonaljs_note.transpose)(tonic, ivl)).pc + type;
+      return {
+        chord,
+        numeral: numeralOf(tonic, parse(chord)),
+        from: `${tonic} ${from}`,
+        replaces: replaces.slice()
+      };
+    });
+  }
+  function plays(tonic, chordName, numeral) {
+    const r = (0, _tonaljs_roman_numeral.get)(numeral);
+    const chord = (0, _tonaljs_chord.get)(chordName);
+    if (r.empty || chord.empty || !chord.tonic)
+      return false;
+    const expected = (0, _tonaljs_note.transpose)(tonic, r.interval);
+    if ((0, _tonaljs_pitch_note.note)(expected).chroma !== (0, _tonaljs_pitch_note.note)(chord.tonic).chroma)
+      return false;
+    const ivls = chord.intervals;
+    const third = r.major ? "3M" : "3m";
+    if (!ivls.includes(third))
+      return false;
+    if (r.major && r.chordType === "7")
+      return ivls.includes("7m");
+    return true;
+  }
+  function keySubstitutes(key, chordName, options, fns) {
+    const forms = keyForms(key, fns.majorKey, fns.minorKey);
+    const parsed = parse(chordName);
+    if (!forms || !parsed)
+      return [];
+    const { kinds } = options;
+    const wants = (kind) => !kinds || kinds.includes(kind);
+    let minor = options.minor;
+    if (minor === undefined) {
+      const target = (0, _tonaljs_pitch_note.note)((0, _tonaljs_note.transpose)(parsed.root, "4P")).pc;
+      const i = forms.scale.indexOf(target);
+      if (i !== -1 && forms.triads[i] === "m")
+        minor = true;
+    }
+    const chordKinds = kinds?.filter((k) => k !== "diatonic" && k !== "borrowed");
+    const result = (0, _tonaljs_chord.substitutes)(chordName, {
+      next: options.next,
+      kinds: chordKinds,
+      minor
+    }).map((s) => ({
+      chords: s.chords,
+      kind: s.kind
+    }));
+    const scale = forms.minor ? fns.minorKey(forms.tonic).natural : fns.majorKey(forms.tonic);
+    if (wants("diatonic")) {
+      const chords = parsed.intervals.length === 3 ? scale.triads : scale.chords;
+      const degree = scale.scale.indexOf((0, _tonaljs_pitch_note.note)(parsed.root).pc);
+      const inKey = parsed.notes.every((n) => scale.scale.includes((0, _tonaljs_pitch_note.note)(n).pc));
+      if (degree !== -1 && inKey) {
+        const fn = scale.chordsHarmonicFunction[degree];
+        scale.chordsHarmonicFunction.forEach((f, i) => {
+          if (i !== degree && f === fn)
+            result.push({
+              chords: [chords[i]],
+              kind: "diatonic"
+            });
+        });
+      }
+    }
+    if (wants("borrowed")) {
+      for (const b of borrowedChordsOf(key, fns))
+        if (!(pcs(b.chord) === pcs(parsed.symbol)) && b.replaces.some((n) => plays(forms.tonic, parsed.symbol, n)))
+          result.push({
+            chords: [b.chord],
+            kind: "borrowed"
+          });
+    }
+    return result;
+  }
+  var identity2 = (name) => {
+    const chord = (0, _tonaljs_chord.get)(name);
+    return `${(0, _tonaljs_pitch_note.note)(chord.tonic ?? "").chroma}|${chord.chroma}`;
+  };
+  function keyChords(key, sevenths, fns) {
+    const [tonic, type = "major", ...rest] = key.trim().split(/\s+/);
+    if (rest.length || type !== "major" && type !== "minor")
+      return;
+    if ((0, _tonaljs_pitch_note.note)(tonic).empty)
+      return;
+    const minor = type === "minor" ? fns.minorKey(tonic) : undefined;
+    const scales = minor ? [
+      minor.natural,
+      minor.harmonic,
+      minor.melodic
+    ] : [fns.majorKey(tonic)];
+    const chords = [];
+    const seen = /* @__PURE__ */ new Set;
+    for (const scale of scales)
+      for (const chord of sevenths ? scale.chords : scale.triads) {
+        const id = identity2(chord);
+        if (!seen.has(id)) {
+          seen.add(id);
+          chords.push(chord);
+        }
+      }
+    return chords;
+  }
+  function pivotChordsOf(from, to, options, fns) {
+    if (typeof from !== "string" || typeof to !== "string")
+      return [];
+    const sevenths = !!options.sevenths;
+    const a = keyChords(from, sevenths, fns);
+    const b = keyChords(to, sevenths, fns);
+    if (!a || !b)
+      return [];
+    const inB = new Map(b.map((c) => [identity2(c), c]));
+    const inA = new Set(a.map(identity2));
+    const diatonic = (key, chord) => fns.analyzeChord(key, chord).find((r) => r.source === "diatonic");
+    const functional = (key, chord) => fns.analyzeChord(key, chord).find((r) => r.source !== "chromatic" && (r.source !== "borrowed" || / (major|minor)$/.test(r.scale)));
+    const result = [];
+    for (const chord of a) {
+      const shared = inB.get(identity2(chord));
+      if (!shared)
+        continue;
+      const ra = diatonic(from, chord);
+      const rb = diatonic(to, shared);
+      if (!ra || !rb)
+        continue;
+      result.push({
+        chord: shared,
+        from: ra.numeral,
+        to: rb.numeral,
+        fromSource: "diatonic",
+        toSource: "diatonic"
+      });
+    }
+    if (!options.chromatic)
+      return result;
+    for (const chord of a) {
+      if (inB.has(identity2(chord)))
+        continue;
+      const ra = diatonic(from, chord);
+      const rb = functional(to, chord);
+      if (!ra || !rb)
+        continue;
+      result.push({
+        chord,
+        from: ra.numeral,
+        to: rb.numeral,
+        fromSource: "diatonic",
+        toSource: rb.source
+      });
+    }
+    for (const chord of b) {
+      if (inA.has(identity2(chord)))
+        continue;
+      const ra = functional(from, chord);
+      const rb = diatonic(to, chord);
+      if (!ra || !rb)
+        continue;
+      result.push({
+        chord,
+        from: ra.numeral,
+        to: rb.numeral,
+        fromSource: ra.source,
+        toSource: "diatonic"
+      });
+    }
+    return result;
+  }
+  var KEY_PROFILES = Object.freeze({
+    krumhansl: {
+      major: [
+        6.35,
+        2.23,
+        3.48,
+        2.33,
+        4.38,
+        4.09,
+        2.52,
+        5.19,
+        2.39,
+        3.66,
+        2.29,
+        2.88
+      ],
+      minor: [
+        6.33,
+        2.68,
+        3.52,
+        5.38,
+        2.6,
+        3.53,
+        2.54,
+        4.75,
+        3.98,
+        2.69,
+        3.34,
+        3.17
+      ]
+    },
+    aarden: {
+      major: [
+        17.7661,
+        0.145624,
+        14.9265,
+        0.160186,
+        19.8049,
+        11.3587,
+        0.291248,
+        22.062,
+        0.145624,
+        8.15494,
+        0.232998,
+        4.95122
+      ],
+      minor: [
+        18.2648,
+        0.737619,
+        14.0499,
+        16.8599,
+        0.702494,
+        14.4362,
+        0.702494,
+        18.6161,
+        4.56621,
+        1.93186,
+        7.37619,
+        1.75623
+      ]
+    },
+    temperley: {
+      major: [
+        0.748,
+        0.06,
+        0.488,
+        0.082,
+        0.67,
+        0.46,
+        0.096,
+        0.715,
+        0.104,
+        0.366,
+        0.057,
+        0.4
+      ],
+      minor: [
+        0.712,
+        0.084,
+        0.474,
+        0.618,
+        0.049,
+        0.46,
+        0.105,
+        0.747,
+        0.404,
+        0.067,
+        0.133,
+        0.33
+      ]
+    },
+    bellman: {
+      major: [
+        16.8,
+        0.86,
+        12.95,
+        1.41,
+        13.49,
+        11.93,
+        1.25,
+        20.28,
+        1.8,
+        8.04,
+        0.62,
+        10.57
+      ],
+      minor: [
+        18.16,
+        0.69,
+        12.99,
+        13.34,
+        1.07,
+        11.15,
+        1.38,
+        21.07,
+        7.49,
+        1.53,
+        0.92,
+        10.21
+      ]
+    },
+    simple: {
+      major: [
+        2,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      minor: [
+        2,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        2,
+        1,
+        0,
+        0.5,
+        0.5
+      ]
+    }
+  });
+  var MAJOR_TONICS = "C Db D Eb E F F# G Ab A Bb B".split(" ");
+  var MINOR_TONICS = "C C# D D# E F F# G G# A Bb B".split(" ");
+  var MAJOR_SIGNATURE = [
+    0,
+    5,
+    2,
+    3,
+    4,
+    1,
+    6,
+    1,
+    4,
+    3,
+    2,
+    5
+  ];
+  var MINOR_SIGNATURE = [
+    3,
+    4,
+    1,
+    6,
+    1,
+    4,
+    3,
+    2,
+    5,
+    0,
+    5,
+    2
+  ];
+  function detect(notes, options = {}) {
+    const profile = profileOf(options?.profile);
+    if (!profile || !Array.isArray(notes))
+      return [];
+    const weights = new Array(12).fill(0);
+    for (const n of notes) {
+      const pc = chromaOf(n !== null && typeof n === "object" ? n.value : n);
+      if (pc === null)
+        continue;
+      let weight = 1;
+      if (n !== null && typeof n === "object" && n.duration !== undefined) {
+        const d = typeof n.duration === "number" ? n.duration : (0, _tonaljs_time.toNumber)(n.duration);
+        if (d === null || !Number.isFinite(d) || d < 0)
+          continue;
+        weight = d;
+      }
+      weights[pc] += weight;
+    }
+    const keys2 = [];
+    for (const type of ["major", "minor"])
+      for (let tonic = 0;tonic < 12; tonic++) {
+        const score = correlation(weights, profile[type], tonic);
+        if (score === null)
+          return [];
+        const name = (type === "major" ? MAJOR_TONICS : MINOR_TONICS)[tonic];
+        keys2.push({
+          name: `${name} ${type}`,
+          tonic: name,
+          type,
+          score
+        });
+      }
+    const signature = (k) => (k.type === "major" ? MAJOR_SIGNATURE : MINOR_SIGNATURE)[chromaOf(k.tonic)];
+    return keys2.sort((a, b) => (Math.abs(b.score - a.score) > 0.000000000001 ? b.score - a.score : 0) || signature(a) - signature(b) || (a.type === b.type ? 0 : a.type === "major" ? -1 : 1));
+  }
+  function profileOf(profile) {
+    if (profile === undefined)
+      return KEY_PROFILES.temperley;
+    if (typeof profile === "string")
+      return KEY_PROFILES[profile] ?? null;
+    const ok2 = (w) => Array.isArray(w) && w.length === 12 && w.every((x) => typeof x === "number" && Number.isFinite(x));
+    return profile && ok2(profile.major) && ok2(profile.minor) ? profile : null;
+  }
+  function chromaOf(value) {
+    if (typeof value === "number")
+      return Number.isInteger(value) ? (value % 12 + 12) % 12 : null;
+    if (typeof value !== "string")
+      return null;
+    const n = (0, _tonaljs_pitch_note.note)(value);
+    return n.empty ? null : n.chroma;
+  }
+  function correlation(weights, profile, tonic) {
+    const mw = weights.reduce((a, b) => a + b, 0) / 12;
+    const mp = profile.reduce((a, b) => a + b, 0) / 12;
+    let top = 0;
+    let ww = 0;
+    let pp = 0;
+    for (let pc = 0;pc < 12; pc++) {
+      const w = weights[pc] - mw;
+      const p = profile[(pc - tonic + 12) % 12] - mp;
+      top += w * p;
+      ww += w * w;
+      pp += p * p;
+    }
+    if (ww === 0)
+      return null;
+    return pp === 0 ? 0 : top / Math.sqrt(ww * pp);
+  }
+  var Empty = Object.freeze([]);
+  var NoKey = {
+    type: "major",
+    tonic: "",
+    alteration: 0,
+    keySignature: ""
+  };
+  var NoKeyScale = {
+    tonic: "",
+    grades: Empty,
+    intervals: Empty,
+    scale: Empty,
+    triads: Empty,
+    chords: Empty,
+    chordsHarmonicFunction: Empty,
+    chordScales: Empty,
+    secondaryDominants: Empty,
+    secondaryDominantSupertonics: Empty,
+    substituteDominantsMinorRelative: Empty,
+    substituteDominants: Empty,
+    substituteDominantSupertonics: Empty,
+    secondaryDominantsMinorRelative: Empty
+  };
+  var NoMajorKey = {
+    ...NoKey,
+    ...NoKeyScale,
+    type: "major",
+    minorRelative: "",
+    scale: Empty,
+    substituteDominants: Empty,
+    secondaryDominantSupertonics: Empty,
+    substituteDominantsMinorRelative: Empty
+  };
+  var NoMinorKey = {
+    ...NoKey,
+    type: "minor",
+    relativeMajor: "",
+    natural: NoKeyScale,
+    harmonic: NoKeyScale,
+    melodic: NoKeyScale
+  };
+  var mapScaleToType = (scale, list, sep = "") => list.map((type, i) => `${scale[i]}${sep}${type}`);
+  function keyScale(grades, triads, chordTypes, harmonicFunctions, chordScales) {
+    return (tonic) => {
+      const intervals = grades.map((gr) => (0, _tonaljs_roman_numeral.get)(gr).interval || "");
+      const scale = intervals.map((interval) => (0, _tonaljs_note.transpose)(tonic, interval));
+      const chords = mapScaleToType(scale, chordTypes);
+      const secondaryDominants2 = scale.map((note) => (0, _tonaljs_note.transpose)(note, "5P")).map((note) => scale.includes(note) && !chords.includes(note + "7") ? note + "7" : "");
+      const secondaryDominantSupertonics = supertonics(secondaryDominants2, triads);
+      const substituteDominants = secondaryDominants2.map((chord) => chord ? (0, _tonaljs_chord.tritoneSubstitute)(chord) : "");
+      const substituteDominantSupertonics = substituteSupertonics(substituteDominants);
+      return {
+        tonic,
+        grades,
+        intervals,
+        scale,
+        triads: mapScaleToType(scale, triads),
+        chords,
+        chordsHarmonicFunction: harmonicFunctions.slice(),
+        chordScales: mapScaleToType(scale, chordScales, " "),
+        secondaryDominants: secondaryDominants2,
+        secondaryDominantSupertonics,
+        substituteDominants,
+        substituteDominantSupertonics,
+        secondaryDominantsMinorRelative: secondaryDominantSupertonics,
+        substituteDominantsMinorRelative: substituteDominantSupertonics
+      };
+    };
+  }
+  var supertonicRoot = (dominant) => (0, _tonaljs_note.transpose)(dominant.slice(0, -1), "5P");
+  var supertonics = (dominants, targetTriads) => dominants.map((chord, index) => {
+    if (!chord)
+      return "";
+    const target = targetTriads[index];
+    const isMinor = target === "m" || target === "dim";
+    return supertonicRoot(chord) + (isMinor ? "m7b5" : "m7");
+  });
+  var substituteSupertonics = (dominants) => dominants.map((chord) => chord ? supertonicRoot(chord) + "m7" : "");
+  var distInFifths = (from, to) => {
+    const f = (0, _tonaljs_pitch_note.note)(from);
+    const t = (0, _tonaljs_pitch_note.note)(to);
+    return f.empty || t.empty ? 0 : t.coord[0] - f.coord[0];
+  };
+  var MajorScale = keyScale("I II III IV V VI VII".split(" "), " m m   m dim".split(" "), "maj7 m7 m7 maj7 7 m7 m7b5".split(" "), "T SD T SD D T D".split(" "), "major,dorian,phrygian,lydian,mixolydian,minor,locrian".split(","));
+  var NaturalScale = keyScale("I II bIII IV V bVI bVII".split(" "), "m dim  m m  ".split(" "), "m7 m7b5 maj7 m7 m7 maj7 7".split(" "), "T SD T SD D SD SD".split(" "), "minor,locrian,major,dorian,phrygian,lydian,mixolydian".split(","));
+  var HarmonicScale = keyScale("I II bIII IV V bVI VII".split(" "), "m dim aug m   dim".split(" "), "mMaj7 m7b5 +maj7 m7 7 maj7 o7".split(" "), "T SD T SD D SD D".split(" "), "harmonic minor,locrian 6,major augmented,dorian #4,phrygian dominant,lydian #9,ultralocrian".split(","));
+  var MelodicScale = keyScale("I II bIII IV V VI VII".split(" "), "m m aug   dim dim".split(" "), "m6 m7 +maj7 7 7 m7b5 m7b5".split(" "), "T SD T SD D  ".split(" "), "melodic minor,dorian b2,lydian augmented,lydian dominant,mixolydian b6,locrian #2,altered".split(","));
+  function majorKey(tonic) {
+    const pc = (0, _tonaljs_pitch_note.note)(tonic).pc;
+    if (!pc)
+      return NoMajorKey;
+    const keyScale2 = MajorScale(pc);
+    const alteration = distInFifths("C", pc);
+    return {
+      ...keyScale2,
+      type: "major",
+      minorRelative: (0, _tonaljs_note.transpose)(pc, "-3m"),
+      alteration,
+      keySignature: (0, _tonaljs_pitch_note.altToAcc)(alteration)
+    };
+  }
+  function majorKeyChords(tonic) {
+    const key = majorKey(tonic);
+    const chords = [];
+    keyChordsOf(key, chords);
+    return chords;
+  }
+  function minorKeyChords(tonic) {
+    const key = minorKey(tonic);
+    const chords = [];
+    keyChordsOf(key.natural, chords);
+    keyChordsOf(key.harmonic, chords);
+    keyChordsOf(key.melodic, chords);
+    return chords;
+  }
+  function keyChordsOf(key, chords) {
+    const updateChord = (name, newRole) => {
+      if (!name)
+        return;
+      let keyChord = chords.find((chord) => chord.name === name);
+      if (!keyChord) {
+        keyChord = {
+          name,
+          roles: []
+        };
+        chords.push(keyChord);
+      }
+      if (newRole && !keyChord.roles.includes(newRole))
+        keyChord.roles.push(newRole);
+    };
+    key.chords.forEach((chordName, index) => updateChord(chordName, key.chordsHarmonicFunction[index]));
+    key.secondaryDominants.forEach((chordName, index) => updateChord(chordName, `V/${key.grades[index]}`));
+    key.secondaryDominantSupertonics.forEach((chordName, index) => updateChord(chordName, `ii/${key.grades[index]}`));
+    key.substituteDominants.forEach((chordName, index) => updateChord(chordName, `subV/${key.grades[index]}`));
+    key.substituteDominantSupertonics.forEach((chordName, index) => updateChord(chordName, `subii/${key.grades[index]}`));
+  }
+  function minorKey(tnc) {
+    const pc = (0, _tonaljs_pitch_note.note)(tnc).pc;
+    if (!pc)
+      return NoMinorKey;
+    const alteration = distInFifths("C", pc) - 3;
+    return {
+      type: "minor",
+      tonic: pc,
+      relativeMajor: (0, _tonaljs_note.transpose)(pc, "3m"),
+      alteration,
+      keySignature: (0, _tonaljs_pitch_note.altToAcc)(alteration),
+      natural: NaturalScale(pc),
+      harmonic: HarmonicScale(pc),
+      melodic: MelodicScale(pc)
+    };
+  }
+  function majorTonicFromKeySignature(sig) {
+    if (typeof sig === "number")
+      return (0, _tonaljs_note.transposeFifths)("C", sig);
+    else if (typeof sig === "string" && /^(b*|#*)$/.test(sig))
+      return (0, _tonaljs_note.transposeFifths)("C", (0, _tonaljs_pitch_note.accToAlt)(sig));
+    return null;
+  }
+  function analyzeChord(key, chord, options) {
+    const forms = keyForms(key, MajorScale, minorKey);
+    return forms ? analyze(forms, chord, options) : [];
+  }
+  function borrowedChords(key) {
+    return borrowedChordsOf(key, {
+      majorKey: MajorScale,
+      minorKey
+    });
+  }
+  function substitutes(key, chord, options = {}) {
+    return keySubstitutes(key, chord, options, {
+      majorKey: MajorScale,
+      minorKey
+    });
+  }
+  function pivotChords(from, to, options = {}) {
+    return pivotChordsOf(from, to, options, {
+      majorKey: MajorScale,
+      minorKey,
+      analyzeChord
+    });
+  }
+  var key_default = {
+    majorKey,
+    majorTonicFromKeySignature,
+    minorKey
+  };
+  exports.analyzeChord = analyzeChord;
+  exports.borrowedChords = borrowedChords;
+  exports.default = key_default;
+  exports.detect = detect;
+  exports.majorKey = majorKey;
+  exports.majorKeyChords = majorKeyChords;
+  exports.majorTonicFromKeySignature = majorTonicFromKeySignature;
+  exports.minorKey = minorKey;
+  exports.minorKeyChords = minorKeyChords;
+  exports.pivotChords = pivotChords;
+  exports.substitutes = substitutes;
+});
+
+// ../../plugins/vocaloid-cli/node_modules/@tonaljs/mode/dist/index.js
+var require_dist23 = __commonJS((exports) => {
+  Object.defineProperties(exports, {
+    __esModule: { value: true },
+    [Symbol.toStringTag]: { value: "Module" }
+  });
+  var _tonaljs_collection = require_dist7();
+  var _tonaljs_interval = require_dist11();
+  var _tonaljs_pcset = require_dist8();
+  var _tonaljs_pitch_distance = require_dist4();
+  var _tonaljs_scale_type = require_dist12();
+  var MODES = [
+    [
+      0,
+      2773,
+      0,
+      "ionian",
+      "",
+      "Maj7",
+      "major"
+    ],
+    [
+      1,
+      2902,
+      2,
+      "dorian",
+      "m",
+      "m7"
+    ],
+    [
+      2,
+      3418,
+      4,
+      "phrygian",
+      "m",
+      "m7"
+    ],
+    [
+      3,
+      2741,
+      -1,
+      "lydian",
+      "",
+      "Maj7"
+    ],
+    [
+      4,
+      2774,
+      1,
+      "mixolydian",
+      "",
+      "7"
+    ],
+    [
+      5,
+      2906,
+      3,
+      "aeolian",
+      "m",
+      "m7",
+      "minor"
+    ],
+    [
+      6,
+      3434,
+      5,
+      "locrian",
+      "dim",
+      "m7b5"
+    ]
+  ];
+  var NoMode = {
+    ..._tonaljs_pcset.EmptyPcset,
+    name: "",
+    alt: 0,
+    modeNum: NaN,
+    triad: "",
+    seventh: "",
+    aliases: []
+  };
+  var modes = MODES.map(toMode);
+  var index = Object.create(null);
+  modes.forEach((mode2) => {
+    index[mode2.name] = mode2;
+    mode2.aliases.forEach((alias) => {
+      index[alias] = mode2;
+    });
+  });
+  function get(name) {
+    return typeof name === "string" ? index[name.toLowerCase()] || NoMode : name && name.name ? get(name.name) : NoMode;
+  }
+  var mode = get;
+  function all2() {
+    return modes.slice();
+  }
+  var entries = all2;
+  function names() {
+    return modes.map((mode2) => mode2.name);
+  }
+  function toMode(mode2) {
+    const [modeNum, setNum, alt, name, triad, seventh, alias] = mode2;
+    const aliases = alias ? [alias] : [];
+    const chroma = Number(setNum).toString(2);
+    return {
+      empty: false,
+      intervals: (0, _tonaljs_scale_type.get)(name).intervals,
+      modeNum,
+      chroma,
+      normalized: chroma,
+      name,
+      setNum,
+      alt,
+      triad,
+      seventh,
+      aliases
+    };
+  }
+  function notes(modeName, tonic) {
+    return get(modeName).intervals.map((ivl) => (0, _tonaljs_pitch_distance.transpose)(tonic, ivl));
+  }
+  function chords(chords2) {
+    return (modeName, tonic) => {
+      const mode2 = get(modeName);
+      if (mode2.empty)
+        return [];
+      const triads2 = (0, _tonaljs_collection.rotate)(mode2.modeNum, chords2);
+      const tonics = mode2.intervals.map((i) => (0, _tonaljs_pitch_distance.transpose)(tonic, i));
+      return triads2.map((triad, i) => tonics[i] + triad);
+    };
+  }
+  var triads = chords(MODES.map((x) => x[4]));
+  var seventhChords = chords(MODES.map((x) => x[5]));
+  function distance(destination, source) {
+    const from = get(source);
+    const to = get(destination);
+    if (from.empty || to.empty)
+      return "";
+    return (0, _tonaljs_interval.simplify)((0, _tonaljs_interval.transposeFifths)("1P", to.alt - from.alt));
+  }
+  function relativeTonic(destination, source, tonic) {
+    return (0, _tonaljs_pitch_distance.transpose)(tonic, distance(destination, source));
+  }
+  var mode_default = {
+    get,
+    names,
+    all: all2,
+    distance,
+    relativeTonic,
+    notes,
+    triads,
+    seventhChords,
+    entries,
+    mode
+  };
+  exports.all = all2;
+  exports.default = mode_default;
+  exports.distance = distance;
+  exports.entries = entries;
+  exports.get = get;
+  exports.mode = mode;
+  exports.names = names;
+  exports.notes = notes;
+  exports.relativeTonic = relativeTonic;
+  exports.seventhChords = seventhChords;
+  exports.triads = triads;
+});
+
+// ../../plugins/vocaloid-cli/node_modules/@tonaljs/pattern/dist/index.js
+var require_dist24 = __commonJS((exports) => {
+  Object.defineProperty(exports, Symbol.toStringTag, { value: "Module" });
+  var isIndex = (n) => typeof n === "number" && Number.isInteger(n);
+  var isCount = (n) => isIndex(n) && n >= 0;
+  var isIndexList = (list) => Array.isArray(list) && list.every(isIndex);
+  var up = (n) => Array.from({ length: n }, (_, i) => i);
+  var reversed = (list) => [...list].reverse();
+  var bounce = (list) => list.length < 2 ? list : [...list.slice(0, -1), ...reversed(list).slice(0, -1)];
+  var bounceRepeat = (list) => [...list, ...reversed(list)];
+  var converge = (n) => up(n).map((i) => i % 2 === 0 ? i / 2 : n - 1 - (i - 1) / 2);
+  var before = (anchor, list) => list.flatMap((i) => [anchor, i]);
+  var after = (anchor, list) => list.flatMap((i) => [i, anchor]);
+  var upper = (n) => up(n - 1).map((i) => i + 1);
+  var ARPEGGIOS = {
+    up: (n) => up(n),
+    down: (n) => reversed(up(n)),
+    "up-down": (n) => bounce(up(n)),
+    "down-up": (n) => bounce(reversed(up(n))),
+    "up-down-repeat": (n) => bounceRepeat(up(n)),
+    "down-up-repeat": (n) => bounceRepeat(reversed(up(n))),
+    converge: (n) => converge(n),
+    diverge: (n) => reversed(converge(n)),
+    "converge-diverge": (n) => bounce(converge(n)),
+    "thumb-up": (n) => before(0, upper(n)),
+    "thumb-up-down": (n) => before(0, bounce(upper(n))),
+    "pinky-up": (n) => after(n - 1, up(n - 1)),
+    "pinky-up-down": (n) => after(n - 1, bounce(up(n - 1)))
+  };
+  function arpeggios() {
+    return Object.keys(ARPEGGIOS);
+  }
+  function arpeggio(name, n) {
+    if (!Object.prototype.hasOwnProperty.call(ARPEGGIOS, name))
+      return [];
+    if (!isCount(n))
+      return [];
+    if (n < 2)
+      return up(n);
+    return ARPEGGIOS[name](n);
+  }
+  function sequence(cell, step, count) {
+    if (!isIndexList(cell) || cell.length === 0)
+      return [];
+    if (!isIndex(step) || !isCount(count))
+      return [];
+    return Array.from({ length: count }, (_, i) => cell.map((index) => index + i * step));
+  }
+  function alternate(groups) {
+    if (!Array.isArray(groups) || !groups.every(isIndexList))
+      return [];
+    return groups.map((group, i) => i % 2 === 0 ? [...group] : reversed(group));
+  }
+  function repeat(indexes, times) {
+    if (!isIndexList(indexes) || !isCount(times))
+      return [];
+    return indexes.flatMap((index) => Array(times).fill(index));
+  }
+  exports.alternate = alternate;
+  exports.arpeggio = arpeggio;
+  exports.arpeggios = arpeggios;
+  exports.repeat = repeat;
+  exports.sequence = sequence;
+});
+
+// ../../plugins/vocaloid-cli/node_modules/@tonaljs/range/dist/index.js
+var require_dist25 = __commonJS((exports) => {
+  Object.defineProperties(exports, {
+    __esModule: { value: true },
+    [Symbol.toStringTag]: { value: "Module" }
+  });
+  var _tonaljs_collection = require_dist7();
+  var _tonaljs_midi = require_dist18();
+  function numeric(notes) {
+    if (!Array.isArray(notes))
+      return [];
+    const midi = (0, _tonaljs_collection.compact)(notes.map((note) => typeof note === "number" ? isFinite(note) ? note : null : (0, _tonaljs_midi.toMidi)(note)));
+    if (!notes.length || midi.length !== notes.length)
+      return [];
+    return midi.reduce((result, note) => {
+      const last = result[result.length - 1];
+      return result.concat((0, _tonaljs_collection.range)(last, note).slice(1));
+    }, [midi[0]]);
+  }
+  function chromatic(notes, options) {
+    return numeric(notes).map((midi) => (0, _tonaljs_midi.midiToNoteName)(midi, options));
+  }
+  var range_default = {
+    numeric,
+    chromatic
+  };
+  exports.chromatic = chromatic;
+  exports.default = range_default;
+  exports.numeric = numeric;
+});
+
+// ../../plugins/vocaloid-cli/node_modules/@tonaljs/rhythm-pattern/dist/index.js
+var require_dist26 = __commonJS((exports) => {
+  Object.defineProperty(exports, Symbol.toStringTag, { value: "Module" });
   function binary(...numbers) {
+    if (!numbers.every((n) => Number.isInteger(n) && n >= 0))
+      return [];
     return numbers.reduce((pattern, number) => {
       number.toString(2).split("").forEach((digit) => {
         pattern.push(parseInt(digit));
@@ -7688,36 +14582,84 @@ var require_dist5 = __commonJS((exports, module) => {
     }, []);
   }
   function hex(hexNumber) {
+    if (typeof hexNumber !== "string")
+      return [];
     const pattern = [];
     for (let i = 0;i < hexNumber.length; i++) {
       const digit = parseInt("0x" + hexNumber[i]);
-      const binary2 = isNaN(digit) ? "0000" : digit.toString(2).padStart(4, "0");
-      binary2.split("").forEach((digit2) => {
+      (isNaN(digit) ? "0000" : digit.toString(2).padStart(4, "0")).split("").forEach((digit2) => {
         pattern.push(digit2 === "1" ? 1 : 0);
       });
     }
     return pattern;
   }
   function onsets(...numbers) {
+    console.warn("RhythmPattern.onsets is deprecated. Use RhythmPattern.fromDurations with each number + 1.");
     return numbers.reduce((pattern, number) => {
       pattern.push(1);
-      for (let i = 0;i < number; i++) {
+      for (let i = 0;i < number; i++)
         pattern.push(0);
-      }
       return pattern;
     }, []);
   }
+  var isCount = (n) => typeof n === "number" && Number.isInteger(n) && n >= 0;
+  var isPattern = (pattern) => Array.isArray(pattern) && pattern.every((x) => x === 0 || x === 1);
+  function fromDurations(durations) {
+    if (!Array.isArray(durations) || !durations.every(isCount))
+      return [];
+    const pattern = [];
+    for (const duration of durations)
+      for (let i = 0;i < duration; i++)
+        pattern.push(i === 0 ? 1 : 0);
+    return pattern;
+  }
+  function fromOnsets(positions, length) {
+    if (!Array.isArray(positions) || !positions.every(isCount))
+      return [];
+    if (length !== undefined && !isCount(length))
+      return [];
+    const size = length ?? (positions.length ? Math.max(...positions) + 1 : 0);
+    const pattern = Array(size).fill(0);
+    for (const position of positions)
+      if (position < size)
+        pattern[position] = 1;
+    return pattern;
+  }
+  function toOnsets(pattern) {
+    if (!isPattern(pattern))
+      return [];
+    const positions = [];
+    pattern.forEach((step, i) => {
+      if (step === 1)
+        positions.push(i);
+    });
+    return positions;
+  }
+  function toDurations(pattern) {
+    const positions = toOnsets(pattern);
+    if (positions.length === 0)
+      return [];
+    const n = pattern.length;
+    return positions.map((p, i) => (i < positions.length - 1 ? positions[i + 1] : positions[0] + n) - p);
+  }
   function random(length, probability2 = 0.5, rnd = Math.random) {
     const pattern = [];
-    for (let i = 0;i < length; i++) {
+    for (let i = 0;i < length; i++)
       pattern.push(rnd() >= probability2 ? 1 : 0);
-    }
     return pattern;
   }
   function probability(probabilities, rnd = Math.random) {
+    if (!Array.isArray(probabilities))
+      return [];
+    if (typeof rnd !== "function")
+      rnd = Math.random;
     return probabilities.map((probability2) => rnd() <= probability2 ? 1 : 0);
   }
-  function rotate4(pattern, rotations) {
+  function rotate(pattern, rotations) {
+    if (!Array.isArray(pattern))
+      return [];
+    if (!Number.isInteger(rotations))
+      rotations = 0;
     const len = pattern.length;
     const rotated = [];
     for (let i = 0;i < len; i++) {
@@ -7726,19 +14668,2032 @@ var require_dist5 = __commonJS((exports, module) => {
     }
     return rotated;
   }
-  function euclid(steps2, beats) {
+  function euclid(steps, beats) {
     const pattern = [];
     let d = -1;
-    for (let i = 0;i < steps2; i++) {
-      const v = Math.floor(i * (beats / steps2));
-      pattern[i] = v !== d ? 1 : 0;
+    for (let i = 0;i < steps; i++) {
+      const v = Math.floor(i * beats / steps);
+      pattern[i] = beats > 0 && v !== d ? 1 : 0;
       d = v;
     }
     return pattern;
   }
+  var geodesic = (a, b, n) => {
+    const d = Math.abs(a - b) % n;
+    return Math.min(d, n - d);
+  };
+  var gcd = (a, b) => b === 0 ? a : gcd(b, a % b);
+  function complement(pattern) {
+    if (!isPattern(pattern))
+      return [];
+    return pattern.map((step) => step === 1 ? 0 : 1);
+  }
+  function necklace(pattern) {
+    if (!isPattern(pattern))
+      return [];
+    let best = [...pattern];
+    let bestKey = best.join("");
+    for (let r = 1;r < pattern.length; r++) {
+      const rotation = rotate(pattern, -r);
+      const key = rotation.join("");
+      if (key > bestKey) {
+        best = rotation;
+        bestKey = key;
+      }
+    }
+    return best;
+  }
+  function intervalVector(pattern) {
+    if (!isPattern(pattern))
+      return [];
+    const n = pattern.length;
+    const positions = toOnsets(pattern);
+    const vector = Array(Math.floor(n / 2)).fill(0);
+    for (let i = 0;i < positions.length; i++)
+      for (let j = i + 1;j < positions.length; j++)
+        vector[geodesic(positions[i], positions[j], n) - 1]++;
+    return vector;
+  }
+  function isMaximallyEven(pattern) {
+    if (!isPattern(pattern) || pattern.length === 0)
+      return false;
+    const n = pattern.length;
+    const positions = toOnsets(pattern);
+    const k = positions.length;
+    for (let span = 1;span < k; span++) {
+      const sizes = positions.map((p, i) => (positions[(i + span) % k] - p + n) % n);
+      if (Math.max(...sizes) - Math.min(...sizes) > 1)
+        return false;
+    }
+    return true;
+  }
+  var chordSum = (positions, n) => {
+    let sum = 0;
+    for (let i = 0;i < positions.length; i++)
+      for (let j = i + 1;j < positions.length; j++)
+        sum += Math.sin(Math.PI * (positions[j] - positions[i]) / n);
+    return sum;
+  };
+  function evenness(pattern) {
+    if (!isPattern(pattern) || pattern.length === 0)
+      return null;
+    const n = pattern.length;
+    const positions = toOnsets(pattern);
+    if (isMaximallyEven(pattern))
+      return 1;
+    return chordSum(positions, n) / chordSum(toOnsets(euclid(n, positions.length)), n);
+  }
+  function isDeep(pattern) {
+    const counts = intervalVector(pattern).filter((count) => count > 0);
+    return counts.length > 0 && new Set(counts).size === counts.length;
+  }
+  function hasOddity(pattern) {
+    if (!isPattern(pattern) || pattern.length === 0)
+      return false;
+    const n = pattern.length;
+    if (n % 2 === 1)
+      return true;
+    return toOnsets(pattern).every((p) => pattern[(p + n / 2) % n] === 0);
+  }
+  function oddity(pattern) {
+    if (!isPattern(pattern) || pattern.length === 0)
+      return null;
+    const n = pattern.length;
+    if (n % 2 === 1)
+      return null;
+    const positions = toOnsets(pattern);
+    const opposite = positions.map((p) => (p + n / 2) % n);
+    return positions.reduce((sum, p) => sum + Math.min(...opposite.map((o) => geodesic(p, o, n))), 0);
+  }
+  function offbeatness(pattern) {
+    if (!isPattern(pattern) || pattern.length === 0)
+      return null;
+    const n = pattern.length;
+    return toOnsets(pattern).filter((p) => p > 0 && gcd(p, n) === 1).length;
+  }
+  function distance(a, b, metric = "hamming") {
+    if (!isPattern(a) || !isPattern(b) || a.length !== b.length)
+      return null;
+    if (metric === "hamming")
+      return a.reduce((sum, step, i) => sum + (step === b[i] ? 0 : 1), 0);
+    if (metric === "swap") {
+      const from = toOnsets(a);
+      const to = toOnsets(b);
+      if (from.length !== to.length)
+        return null;
+      return from.reduce((sum, p, i) => sum + Math.abs(p - to[i]), 0);
+    }
+    return null;
+  }
+  exports.binary = binary;
+  exports.complement = complement;
+  exports.distance = distance;
+  exports.euclid = euclid;
+  exports.evenness = evenness;
+  exports.fromDurations = fromDurations;
+  exports.fromOnsets = fromOnsets;
+  exports.hasOddity = hasOddity;
+  exports.hex = hex;
+  exports.intervalVector = intervalVector;
+  exports.isDeep = isDeep;
+  exports.isMaximallyEven = isMaximallyEven;
+  exports.necklace = necklace;
+  exports.oddity = oddity;
+  exports.offbeatness = offbeatness;
+  exports.onsets = onsets;
+  exports.probability = probability;
+  exports.random = random;
+  exports.rotate = rotate;
+  exports.toDurations = toDurations;
+  exports.toOnsets = toOnsets;
 });
 
-// node_modules/@tonejs/midi/build/Midi.js
+// ../../plugins/vocaloid-cli/node_modules/@tonaljs/scale/dist/index.js
+var require_dist27 = __commonJS((exports) => {
+  Object.defineProperties(exports, {
+    __esModule: { value: true },
+    [Symbol.toStringTag]: { value: "Module" }
+  });
+  var _tonaljs_chord = require_dist13();
+  var _tonaljs_chord_detect = require_dist10();
+  var _tonaljs_chord_type = require_dist9();
+  var _tonaljs_collection = require_dist7();
+  var _tonaljs_note = require_dist19();
+  var _tonaljs_pcset = require_dist8();
+  var _tonaljs_pitch_distance = require_dist4();
+  var _tonaljs_pitch_note = require_dist3();
+  var _tonaljs_scale_type = require_dist12();
+  var TIERS = [
+    ["major", "minor"],
+    ["harmonic minor", "melodic minor"],
+    [
+      "dorian",
+      "phrygian",
+      "lydian",
+      "mixolydian",
+      "locrian",
+      "major pentatonic",
+      "minor pentatonic"
+    ],
+    ["major blues", "minor blues"]
+  ];
+  var DEFAULT_TYPES = TIERS.flat();
+  var tierOf = (type) => {
+    const i = TIERS.findIndex((tier) => tier.includes(type));
+    return i === -1 ? TIERS.length : i;
+  };
+  var SHARPS = "C C# D D# E F F# G G# A A# B".split(" ");
+  var FLATS = "C Db D Eb E F Gb G Ab A Bb B".split(" ");
+  var accidentals = (names2) => names2.reduce((sum, n) => sum + Math.abs((0, _tonaljs_pitch_note.note)(n).alt), 0);
+  function rank(notes, options = {}) {
+    const input = (Array.isArray(notes) ? notes : []).map((n) => (0, _tonaljs_pitch_note.note)(n)).filter((n) => !n.empty).map((n) => ({
+      name: n.pc,
+      chroma: n.chroma
+    }));
+    const chords2 = (options.chords ?? []).map((name) => ({
+      name,
+      chord: (0, _tonaljs_chord.get)(name)
+    })).filter(({ chord }) => !chord.empty && chord.tonic).map(({ name, chord }) => ({
+      name,
+      root: (0, _tonaljs_pitch_note.note)(chord.tonic).chroma,
+      chromas: chord.notes.map((n) => (0, _tonaljs_pitch_note.note)(n).chroma)
+    }));
+    if (!input.length && !chords2.length)
+      return [];
+    const pool = [...input, ...(options.chords ?? []).flatMap((name) => (0, _tonaljs_chord.get)(name).notes.map((n) => ({
+      name: (0, _tonaljs_pitch_note.note)(n).pc,
+      chroma: (0, _tonaljs_pitch_note.note)(n).chroma
+    })))];
+    const pcs = new Set(pool.map((n) => n.chroma));
+    const written = /* @__PURE__ */ new Map;
+    for (const n of input)
+      if (!written.has(n.chroma))
+        written.set(n.chroma, n.name);
+    for (const c of options.chords ?? []) {
+      const tonic = (0, _tonaljs_chord.get)(c).tonic;
+      if (tonic) {
+        const pc = (0, _tonaljs_pitch_note.note)(tonic);
+        if (!written.has(pc.chroma))
+          written.set(pc.chroma, pc.pc);
+      }
+    }
+    const inputNames = new Set(pool.map((n) => n.name));
+    const types = (options.types ?? DEFAULT_TYPES).map((name) => (0, _tonaljs_scale_type.get)(name)).filter((t) => !t.empty);
+    const candidates = [];
+    types.forEach((type, typeIndex) => {
+      for (let chroma = 0;chroma < 12; chroma++) {
+        const tonic = spell(chroma, type.intervals);
+        const scale2 = type.intervals.map((ivl) => (0, _tonaljs_pitch_note.note)((0, _tonaljs_pitch_distance.transpose)(tonic, ivl)).pc);
+        const scalePcs = new Set(scale2.map((n) => (0, _tonaljs_pitch_note.note)(n).chroma));
+        const matched = [...pcs].filter((pc) => scalePcs.has(pc)).length;
+        const fits = chords2.filter((c) => c.chromas.every((pc) => scalePcs.has(pc)));
+        if (!matched && !fits.length)
+          continue;
+        const fifth = (chroma + 7) % 12;
+        const first = (list, pc) => list.length ? +(at(list[0]) === pc) + +(at(list[list.length - 1]) === pc) : 0;
+        const missing = scale2.filter((n) => !pcs.has((0, _tonaljs_pitch_note.note)(n).chroma));
+        candidates.push({
+          name: `${tonic} ${type.name}`,
+          tonic,
+          type: type.name,
+          matched,
+          missing,
+          outside: unique(pool.filter((n) => !scalePcs.has(n.chroma)).map((n) => n.name)),
+          chordsOutside: chords2.filter((c) => !fits.includes(c)).map((c) => c.name),
+          key: [
+            -matched,
+            -fits.length,
+            missing.length ? 1 : 0,
+            tierOf(type.name),
+            -first(chords2, chroma),
+            -chords2.filter((c) => c.root === chroma).length,
+            -first(input, chroma),
+            -input.filter((n) => n.chroma === chroma).length,
+            -chords2.filter((c) => c.root === fifth).length,
+            -input.filter((n) => n.chroma === fifth).length,
+            typeIndex
+          ]
+        });
+      }
+    });
+    function spell(chroma, intervals) {
+      const given = written.get(chroma);
+      if (given)
+        return given;
+      const options2 = [SHARPS[chroma], FLATS[chroma]].map((tonic) => {
+        const scale2 = intervals.map((ivl) => (0, _tonaljs_pitch_note.note)((0, _tonaljs_pitch_distance.transpose)(tonic, ivl)).pc);
+        return {
+          tonic,
+          same: scale2.filter((n) => inputNames.has(n)).length,
+          acc: accidentals(scale2)
+        };
+      });
+      options2.sort((a, b) => b.same - a.same || a.acc - b.acc);
+      return options2[0].tonic;
+    }
+    candidates.sort((a, b) => {
+      for (let i = 0;i < a.key.length; i++)
+        if (a.key[i] !== b.key[i])
+          return a.key[i] - b.key[i];
+      return a.tonic < b.tonic ? -1 : a.tonic > b.tonic ? 1 : 0;
+    });
+    const limit = options.limit ?? candidates.length;
+    return candidates.slice(0, Math.max(0, limit)).map(({ key: _key, ...rest }) => rest);
+  }
+  var at = (item) => item.root ?? item.chroma;
+  var unique = (list) => [...new Set(list)];
+  var NoScale = {
+    empty: true,
+    name: "",
+    type: "",
+    tonic: null,
+    setNum: NaN,
+    chroma: "",
+    normalized: "",
+    aliases: [],
+    notes: [],
+    intervals: [],
+    family: "",
+    degree: 0
+  };
+  function tokenize(name) {
+    if (typeof name !== "string")
+      return ["", ""];
+    const i = name.indexOf(" ");
+    const tonic = (0, _tonaljs_pitch_note.note)(name.substring(0, i));
+    if (tonic.empty) {
+      const n = (0, _tonaljs_pitch_note.note)(name);
+      return n.empty ? ["", name.toLowerCase()] : [n.name, ""];
+    }
+    const type = name.substring(i + 1).toLowerCase();
+    return [tonic.name, type.length ? type : ""];
+  }
+  var names = _tonaljs_scale_type.names;
+  function get(src) {
+    const tokens = Array.isArray(src) ? src : tokenize(src);
+    const tonic = (0, _tonaljs_pitch_note.note)(tokens[0]).name;
+    const st = (0, _tonaljs_scale_type.get)(tokens[1]);
+    if (st.empty)
+      return NoScale;
+    const type = st.name;
+    const notes = tonic ? st.intervals.map((i) => (0, _tonaljs_pitch_distance.transpose)(tonic, i)) : [];
+    const name = tonic ? tonic + " " + type : type;
+    return {
+      ...st,
+      name,
+      type,
+      tonic,
+      notes
+    };
+  }
+  var scale = get;
+  function detect(notes, options = {}) {
+    if (!Array.isArray(notes))
+      return [];
+    const notesChroma = (0, _tonaljs_pcset.chroma)(notes);
+    const tonic = (0, _tonaljs_pitch_note.note)(options.tonic ?? notes[0] ?? "");
+    const tonicChroma = tonic.chroma;
+    if (tonicChroma === undefined)
+      return [];
+    const pitchClasses = notesChroma.split("");
+    pitchClasses[tonicChroma] = "1";
+    const scaleChroma = (0, _tonaljs_collection.rotate)(tonicChroma, pitchClasses).join("");
+    const match = (0, _tonaljs_scale_type.all)().find((scaleType) => scaleType.chroma === scaleChroma);
+    const results = [];
+    if (match)
+      results.push(tonic.name + " " + match.name);
+    if (options.match === "exact")
+      return results;
+    extended(scaleChroma).forEach((scaleName) => {
+      results.push(tonic.name + " " + scaleName);
+    });
+    return results;
+  }
+  function scaleChords(name) {
+    const s = get(name);
+    const inScale = (0, _tonaljs_pcset.isSubsetOf)(s.chroma);
+    return (0, _tonaljs_chord_type.all)().filter((chord) => inScale(chord.chroma)).map((chord) => chord.aliases[0]);
+  }
+  function outside(scale2, chord) {
+    const scaleNotes2 = Array.isArray(scale2) ? scale2 : get(scale2).notes;
+    const chordNotes = Array.isArray(chord) ? chord : (0, _tonaljs_chord.get)(chord).notes;
+    const inScale = (0, _tonaljs_pcset.chroma)(scaleNotes2);
+    if (!inScale.includes("1"))
+      return [];
+    const seen = /* @__PURE__ */ new Set;
+    return chordNotes.map((name) => (0, _tonaljs_pitch_note.note)(name)).filter(({ empty, chroma }) => {
+      if (empty || seen.has(chroma))
+        return false;
+      seen.add(chroma);
+      return inScale[chroma] === "0";
+    }).map(({ pc }) => pc);
+  }
+  function extended(name) {
+    const chroma = (0, _tonaljs_pcset.isChroma)(name) ? name : get(name).chroma;
+    const isSuperset = (0, _tonaljs_pcset.isSupersetOf)(chroma);
+    return (0, _tonaljs_scale_type.all)().filter((scale2) => isSuperset(scale2.chroma)).map((scale2) => scale2.name);
+  }
+  function reduced(name) {
+    const isSubset = (0, _tonaljs_pcset.isSubsetOf)(get(name).chroma);
+    return (0, _tonaljs_scale_type.all)().filter((scale2) => isSubset(scale2.chroma)).map((scale2) => scale2.name);
+  }
+  function scaleNotes(notes) {
+    if (!Array.isArray(notes))
+      return [];
+    const pcset = notes.map((n) => (0, _tonaljs_pitch_note.note)(n).pc).filter((x) => x);
+    const tonic = pcset[0];
+    const scale2 = (0, _tonaljs_note.sortedUniqNames)(pcset);
+    return (0, _tonaljs_collection.rotate)(scale2.indexOf(tonic), scale2);
+  }
+  function modeNames(name) {
+    const s = get(name);
+    if (s.empty)
+      return [];
+    const tonics = s.tonic ? s.notes : s.intervals;
+    return (0, _tonaljs_pcset.modes)(s.chroma).map((chroma, i) => {
+      const modeName = get(chroma).name;
+      return modeName ? [tonics[i], modeName] : ["", ""];
+    }).filter((x) => x[0]);
+  }
+  function getNoteNameOf(scale2) {
+    const names2 = Array.isArray(scale2) ? scaleNotes(scale2) : get(scale2).notes;
+    const chromas = names2.map((name) => (0, _tonaljs_pitch_note.note)(name).chroma);
+    return (noteOrMidi) => {
+      const currNote = typeof noteOrMidi === "number" ? (0, _tonaljs_pitch_note.note)((0, _tonaljs_note.fromMidi)(noteOrMidi)) : (0, _tonaljs_pitch_note.note)(noteOrMidi);
+      const height = currNote.height;
+      if (height === undefined)
+        return;
+      const chroma = height % 12;
+      const position = chromas.indexOf(chroma);
+      if (position === -1)
+        return;
+      return (0, _tonaljs_note.enharmonic)(currNote.name, names2[position]);
+    };
+  }
+  function rangeOf(scale2) {
+    const getName = getNoteNameOf(scale2);
+    return (fromNote, toNote) => {
+      const from = (0, _tonaljs_pitch_note.note)(fromNote).height;
+      const to = (0, _tonaljs_pitch_note.note)(toNote).height;
+      if (from === undefined || to === undefined)
+        return [];
+      return (0, _tonaljs_collection.range)(from, to).map(getName).filter((x) => x);
+    };
+  }
+  var STEP_REGEX = /^(-?\d+)(#+|b+|)$/;
+  function parseStep(step) {
+    if (typeof step === "number")
+      return Number.isInteger(step) ? [step, 0] : undefined;
+    const m = typeof step === "string" ? STEP_REGEX.exec(step) : null;
+    if (!m)
+      return;
+    const alt = m[2][0] === "b" ? -m[2].length : m[2].length;
+    return [Number(m[1]), alt];
+  }
+  function alter(noteName, alt) {
+    return alt === 0 ? noteName : (0, _tonaljs_pitch_distance.transpose)(noteName, [7 * alt, -4 * alt]);
+  }
+  function degrees(scaleName) {
+    const { intervals, tonic } = get(scaleName);
+    const transpose = (0, _tonaljs_pitch_distance.tonicIntervalsTransposer)(intervals, tonic);
+    return (degree) => {
+      const step = parseStep(degree);
+      if (!step || step[0] === 0)
+        return "";
+      const [num, alt] = step;
+      return alter(transpose(num > 0 ? num - 1 : num), alt);
+    };
+  }
+  function steps(scaleName) {
+    const { intervals, tonic } = get(scaleName);
+    const transpose = (0, _tonaljs_pitch_distance.tonicIntervalsTransposer)(intervals, tonic);
+    return (step) => {
+      const parsed = parseStep(step);
+      return parsed ? alter(transpose(parsed[0]), parsed[1]) : "";
+    };
+  }
+  function scaleStepper(scaleName) {
+    const { intervals, tonic } = get(scaleName);
+    const pc = (0, _tonaljs_pitch_note.note)(tonic ?? "").pc;
+    if (!pc || !intervals.length)
+      return;
+    const ref = pc + "4";
+    const refHeight = (0, _tonaljs_pitch_note.note)(ref).height;
+    const len = intervals.length;
+    const stepName = (0, _tonaljs_pitch_distance.tonicIntervalsTransposer)(intervals, ref);
+    const closest = (height) => {
+      const base = Math.floor((height - refHeight) / 12) * len;
+      let best = base;
+      let dist = Infinity;
+      for (let step = base - 1;step <= base + len; step++) {
+        const d = (0, _tonaljs_pitch_note.note)(stepName(step)).height - height;
+        if (Math.abs(d) < Math.abs(dist) || d === -dist && d > 0) {
+          best = step;
+          dist = d;
+        }
+      }
+      return [best, dist];
+    };
+    return {
+      stepName,
+      closest
+    };
+  }
+  function heightOf(n) {
+    return n.oct === undefined ? (0, _tonaljs_pitch_note.note)(n.pc + "4").height : n.height;
+  }
+  function transposeBySteps(scaleName, noteName, steps2) {
+    const n = (0, _tonaljs_pitch_note.note)(noteName);
+    const stepper = scaleStepper(scaleName);
+    if (n.empty || !stepper || !Number.isInteger(steps2))
+      return "";
+    const [step, dist] = stepper.closest(heightOf(n));
+    if (dist !== 0)
+      return "";
+    const name = stepper.stepName(step + steps2);
+    return n.oct === undefined ? (0, _tonaljs_pitch_note.note)(name).pc : name;
+  }
+  function nearest(scaleName, noteName) {
+    const n = (0, _tonaljs_pitch_note.note)(noteName);
+    const stepper = scaleStepper(scaleName);
+    if (n.empty || !stepper)
+      return "";
+    const [step] = stepper.closest(heightOf(n));
+    const name = stepper.stepName(step);
+    return n.oct === undefined ? (0, _tonaljs_pitch_note.note)(name).pc : name;
+  }
+  function chords(scaleName, options = {}) {
+    const { size = 3, step = 2 } = options;
+    const { intervals, tonic, empty } = get(scaleName);
+    if (empty || !tonic)
+      return [];
+    if (options.all)
+      return allChords(scaleName, options);
+    if (!isCount(size) || !isCount(step))
+      return [];
+    const stepName = steps(scaleName);
+    return intervals.map((_, index) => {
+      const notes = (0, _tonaljs_collection.range)(0, size - 1).map((i) => stepName(index + i * step));
+      return {
+        degree: index + 1,
+        notes,
+        symbol: chordSymbol(notes)
+      };
+    });
+  }
+  var isCount = (n) => Number.isInteger(n) && n > 0;
+  function allChords(scaleName, options) {
+    const scale2 = get(scaleName);
+    const types = options.types ? options.types.map((t) => (0, _tonaljs_chord_type.get)(t)).filter((t) => !t.empty) : (0, _tonaljs_chord_type.all)();
+    const common = options.order !== "dictionary";
+    const pcs = scale2.notes.map((n) => (0, _tonaljs_pitch_note.note)(n));
+    const chromas = new Set(pcs.map((p) => p.chroma));
+    const result = [];
+    pcs.forEach((root, index) => {
+      const found = [];
+      types.forEach((type, at2) => {
+        const notes = type.intervals.map((ivl) => (0, _tonaljs_pitch_distance.transpose)(root.name, ivl));
+        if (!notes.every((n) => chromas.has((0, _tonaljs_pitch_note.note)(n).chroma)))
+          return;
+        const alias = type.aliases[0] ?? "";
+        const symbol = type.name === "major" ? root.pc : root.pc + alias;
+        const has = (num) => type.intervals.some((ivl) => ivl.startsWith(num));
+        found.push({
+          chord: {
+            degree: index + 1,
+            notes,
+            symbol
+          },
+          complexity: type.complexity,
+          shape: has("3") ? has("5") ? 0 : 1 : 2,
+          at: at2
+        });
+      });
+      if (common)
+        found.sort((a, b) => a.complexity - b.complexity || a.shape - b.shape || a.at - b.at);
+      result.push(...found.map((f) => f.chord));
+    });
+    return result;
+  }
+  function chordSymbol(notes) {
+    const root = (0, _tonaljs_pitch_note.note)(notes[0]).pc;
+    const symbol = (0, _tonaljs_chord_detect.detect)(notes, {
+      missingFifth: false,
+      compose: false
+    }).find((name) => !name.includes("/"));
+    if (!symbol)
+      return "";
+    const type = symbol.slice(root.length);
+    return (0, _tonaljs_chord_type.get)(type).name === "major" ? root : symbol;
+  }
+  var NoApproachNotes = {
+    below: "",
+    above: "",
+    scaleBelow: "",
+    scaleAbove: "",
+    dominantBelow: "",
+    dominantAbove: "",
+    enclosure: [],
+    chromaticEnclosure: [],
+    doubleBelow: [],
+    doubleAbove: []
+  };
+  function approachNote(target, interval, simpler = false) {
+    const name = (0, _tonaljs_pitch_distance.transpose)(target, interval);
+    if (simpler)
+      return (0, _tonaljs_note.simplify)(name);
+    return /bb|##/.test(name) ? (0, _tonaljs_note.enharmonic)(name) : name;
+  }
+  function approaches(scaleName, target) {
+    const n = (0, _tonaljs_pitch_note.note)(target);
+    if (n.empty || n.oct === undefined)
+      return { ...NoApproachNotes };
+    const name = n.name;
+    const below = approachNote(name, "-2m");
+    const above = approachNote(name, "2m", true);
+    const stepper = scaleStepper(scaleName);
+    let scaleBelow = "";
+    let scaleAbove = "";
+    if (stepper) {
+      const [step, dist] = stepper.closest(n.height);
+      scaleBelow = stepper.stepName(dist < 0 ? step : step - 1);
+      scaleAbove = stepper.stepName(dist > 0 ? step : step + 1);
+    }
+    return {
+      below,
+      above,
+      scaleBelow,
+      scaleAbove,
+      dominantBelow: approachNote(name, "-4P"),
+      dominantAbove: approachNote(name, "5P"),
+      enclosure: scaleAbove ? [scaleAbove, below] : [],
+      chromaticEnclosure: [above, below],
+      doubleBelow: [approachNote(name, "-2M"), below],
+      doubleAbove: [approachNote(name, "2M", true), above]
+    };
+  }
+  var scale_default = {
+    approaches,
+    chords,
+    degrees,
+    detect,
+    extended,
+    get,
+    modeNames,
+    names,
+    nearest,
+    outside,
+    rangeOf,
+    rank,
+    reduced,
+    scaleChords,
+    scaleNotes,
+    steps,
+    tokenize,
+    transposeBySteps,
+    scale
+  };
+  exports.approaches = approaches;
+  exports.chords = chords;
+  exports.default = scale_default;
+  exports.degrees = degrees;
+  exports.detect = detect;
+  exports.extended = extended;
+  exports.get = get;
+  exports.modeNames = modeNames;
+  exports.names = names;
+  exports.nearest = nearest;
+  exports.outside = outside;
+  exports.rangeOf = rangeOf;
+  exports.rank = rank;
+  exports.reduced = reduced;
+  exports.scale = scale;
+  exports.scaleChords = scaleChords;
+  exports.scaleNotes = scaleNotes;
+  exports.steps = steps;
+  exports.tokenize = tokenize;
+  exports.transposeBySteps = transposeBySteps;
+});
+
+// ../../plugins/vocaloid-cli/node_modules/@tonaljs/voice-leading/dist/index.js
+var require_dist28 = __commonJS((exports) => {
+  Object.defineProperties(exports, {
+    __esModule: { value: true },
+    [Symbol.toStringTag]: { value: "Module" }
+  });
+  var _tonaljs_note = require_dist19();
+  function size(moves, metric = "L1") {
+    if (metric === "Linf")
+      return moves.reduce((m, d) => Math.max(m, d), 0);
+    if (metric === "L2")
+      return Math.sqrt(moves.reduce((s, d) => s + d * d, 0));
+    return moves.reduce((s, d) => s + d, 0);
+  }
+  function doublings(items, extra) {
+    const result = [];
+    const add = (start, left, chosen) => {
+      if (left === 0) {
+        result.push([...items, ...chosen]);
+        return;
+      }
+      for (let i = start;i < items.length; i++)
+        add(i, left - 1, [...chosen, items[i]]);
+    };
+    add(0, extra, []);
+    return result;
+  }
+  function pitches(voicing) {
+    if (!Array.isArray(voicing) || voicing.length === 0)
+      return;
+    const list = [];
+    for (const note of voicing) {
+      const midi = (0, _tonaljs_note.midi)(note);
+      if (midi === null || midi === undefined)
+        return;
+      list.push({
+        note: (0, _tonaljs_note.get)(note).name,
+        midi
+      });
+    }
+    return list.sort((a, b) => a.midi - b.midi);
+  }
+  var NO_MAPPING = {
+    distance: null,
+    moves: []
+  };
+  function mapping(from, to, metric) {
+    const extra = Math.abs(from.length - to.length);
+    const fromSets = from.length < to.length ? doublings(from, extra) : [from];
+    const toSets = to.length < from.length ? doublings(to, extra) : [to];
+    let best = NO_MAPPING;
+    for (const a of fromSets)
+      for (const b of toSets) {
+        const fa = [...a].sort((x, y) => x.midi - y.midi);
+        const fb = [...b].sort((x, y) => x.midi - y.midi);
+        const distance2 = size(fa.map((p, i) => Math.abs(fb[i].midi - p.midi)), metric);
+        if (best.distance === null || distance2 < best.distance)
+          best = {
+            distance: distance2,
+            moves: fa.map((p, i) => [p.note, fb[i].note])
+          };
+      }
+    return best;
+  }
+  function get(from, to, options = {}) {
+    const a = pitches(from);
+    const b = pitches(to);
+    return a && b ? mapping(a, b, options.metric) : NO_MAPPING;
+  }
+  function distance(from, to, options = {}) {
+    return get(from, to, options).distance;
+  }
+  function pcMove(a, b) {
+    const up = ((b - a) % 12 + 12) % 12;
+    return Math.min(up, 12 - up);
+  }
+  function chromas(notes) {
+    if (!Array.isArray(notes) || notes.length === 0)
+      return;
+    const set = /* @__PURE__ */ new Set;
+    for (const note of notes) {
+      const chroma = (0, _tonaljs_note.chroma)(note);
+      if (!Number.isFinite(chroma))
+        return;
+      set.add(chroma);
+    }
+    return [...set].sort((a, b) => a - b);
+  }
+  function pcDistance(from, to, options = {}) {
+    const a = chromas(from);
+    const b = chromas(to);
+    if (!a || !b)
+      return null;
+    const extra = Math.abs(a.length - b.length);
+    const aSets = a.length < b.length ? doublings(a, extra) : [a];
+    const bSets = b.length < a.length ? doublings(b, extra) : [b];
+    let best = null;
+    for (const x of aSets) {
+      const sa = [...x].sort((p, q) => p - q);
+      for (const y of bSets) {
+        const sb = [...y].sort((p, q) => p - q);
+        for (let r = 0;r < sb.length; r++) {
+          const d = size(sa.map((pc, i) => pcMove(pc, sb[(i + r) % sb.length])), options.metric);
+          if (best === null || d < best)
+            best = d;
+        }
+      }
+    }
+    return best;
+  }
+  function path2(candidates, options = {}) {
+    const { metric, maxLeap, costs = [] } = options;
+    const previous = options.previous && pitches(options.previous);
+    const layers = (Array.isArray(candidates) ? candidates : []).map((list, chord) => (Array.isArray(list) ? list : []).flatMap((voicing, i) => {
+      const p = pitches(voicing);
+      const own = costs[chord]?.[i] ?? 0;
+      return p ? [{
+        voicing,
+        pitches: p,
+        own: Number(own) || 0
+      }] : [];
+    }));
+    const edge = (a, b) => {
+      const m = mapping(a, b, metric);
+      const leap = m.moves.reduce((max, [x, y]) => Math.max(max, Math.abs((0, _tonaljs_note.midi)(y) - (0, _tonaljs_note.midi)(x))), 0);
+      return {
+        cost: m.distance ?? 0,
+        leap
+      };
+    };
+    const steps = [];
+    let last = -1;
+    layers.forEach((nodes, c) => {
+      if (nodes.length === 0) {
+        steps.push([]);
+        return;
+      }
+      const from = last === -1 ? previous ? [previous] : [] : layers[last].map((n) => n.pitches);
+      const base = last === -1 ? previous ? [0] : [] : steps[last].map((s) => s.cost);
+      const edges = nodes.map((n) => from.map((f) => edge(f, n.pitches)));
+      const limit = maxLeap !== undefined && edges.some((row) => row.some((e, j) => e.leap <= maxLeap && base[j] < Infinity)) ? maxLeap : Infinity;
+      steps.push(nodes.map((node, i) => {
+        if (from.length === 0)
+          return {
+            cost: node.own,
+            back: -1,
+            added: node.own
+          };
+        let best;
+        edges[i].forEach((e, j) => {
+          if (e.leap > limit)
+            return;
+          const added2 = e.cost + node.own;
+          const cost2 = base[j] + added2;
+          if (!best || cost2 < best.cost)
+            best = {
+              cost: cost2,
+              back: j,
+              added: added2
+            };
+        });
+        return best ?? {
+          cost: Infinity,
+          back: -1,
+          added: Infinity
+        };
+      }));
+      last = c;
+    });
+    const voicings = layers.map(() => []);
+    const added = layers.map(() => 0);
+    if (last === -1)
+      return {
+        voicings,
+        cost: 0,
+        steps: added
+      };
+    let index = steps[last].reduce((best, s, i) => s.cost < steps[last][best].cost ? i : best, 0);
+    const cost = steps[last][index].cost;
+    for (let c = last;c >= 0 && index >= 0; c--) {
+      if (layers[c].length === 0)
+        continue;
+      voicings[c] = [...layers[c][index].voicing];
+      added[c] = steps[c][index].added;
+      index = steps[c][index].back;
+    }
+    return {
+      voicings,
+      cost,
+      steps: added
+    };
+  }
+  var topNoteDiff = (voicings, lastVoicing) => {
+    if (!Array.isArray(voicings) || !voicings.length)
+      return [];
+    if (!Array.isArray(lastVoicing) || !lastVoicing.length)
+      return voicings[0];
+    const topNoteMidi = (voicing) => (0, _tonaljs_note.midi)(voicing[voicing.length - 1]) || 0;
+    const diff = (voicing) => Math.abs(topNoteMidi(lastVoicing) - topNoteMidi(voicing));
+    return voicings.reduce((best, voicing) => diff(voicing) < diff(best) ? voicing : best);
+  };
+  var voice_leading_default = { topNoteDiff };
+  exports.default = voice_leading_default;
+  exports.distance = distance;
+  exports.get = get;
+  exports.path = path2;
+  exports.pcDistance = pcDistance;
+  exports.topNoteDiff = topNoteDiff;
+});
+
+// ../../plugins/vocaloid-cli/node_modules/@tonaljs/voicing-dictionary/dist/index.js
+var require_dist29 = __commonJS((exports) => {
+  Object.defineProperties(exports, {
+    __esModule: { value: true },
+    [Symbol.toStringTag]: { value: "Module" }
+  });
+  var __create2 = Object.create;
+  var __defProp2 = Object.defineProperty;
+  var __getOwnPropDesc = Object.getOwnPropertyDescriptor;
+  var __getOwnPropNames2 = Object.getOwnPropertyNames;
+  var __getProtoOf2 = Object.getPrototypeOf;
+  var __hasOwnProp2 = Object.prototype.hasOwnProperty;
+  var __copyProps = (to, from, except, desc) => {
+    if (from && typeof from === "object" || typeof from === "function")
+      for (var keys2 = __getOwnPropNames2(from), i = 0, n = keys2.length, key;i < n; i++) {
+        key = keys2[i];
+        if (!__hasOwnProp2.call(to, key) && key !== except)
+          __defProp2(to, key, {
+            get: ((k) => from[k]).bind(null, key),
+            enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable
+          });
+      }
+    return to;
+  };
+  var __toESM2 = (mod, isNodeMode, target) => (target = mod != null ? __create2(__getProtoOf2(mod)) : {}, __copyProps(isNodeMode || !mod || !mod.__esModule || !__hasOwnProp2.call(mod, "default") ? __defProp2(target, "default", {
+    value: mod,
+    enumerable: true
+  }) : target, mod));
+  var _tonaljs_chord = require_dist13();
+  _tonaljs_chord = __toESM2(_tonaljs_chord);
+  var triads = {
+    M: [
+      "1P 3M 5P",
+      "3M 5P 8P",
+      "5P 8P 10M"
+    ],
+    m: [
+      "1P 3m 5P",
+      "3m 5P 8P",
+      "5P 8P 10m"
+    ],
+    o: [
+      "1P 3m 5d",
+      "3m 5d 8P",
+      "5d 8P 10m"
+    ],
+    aug: [
+      "1P 3M 5A",
+      "3M 5A 8P",
+      "5A 8P 10M"
+    ]
+  };
+  var lefthand = {
+    m7: ["3m 5P 7m 9M", "7m 9M 10m 12P"],
+    "7": ["3M 6M 7m 9M", "7m 9M 10M 13M"],
+    "^7": ["3M 5P 7M 9M", "7M 9M 10M 12P"],
+    "69": ["3M 5P 6M 9M"],
+    m7b5: ["3m 5d 7m 8P", "7m 8P 10m 12d"],
+    "7b9": ["3M 6m 7m 9m", "7m 9m 10M 13m"],
+    "7b13": ["3M 6m 7m 9m", "7m 9m 10M 13m"],
+    o7: ["1P 3m 5d 7d", "5d 7d 8P 10m"],
+    "7#11": ["7m 9M 11A 13M"],
+    "7#9": ["3M 7m 9A"],
+    mM7: ["3m 5P 7M 9M", "7M 9M 10m 12P"],
+    m6: ["3m 5P 6M 9M", "6M 9M 10m 12P"]
+  };
+  var all2 = {
+    ...triads,
+    ...lefthand
+  };
+  var defaultDictionary = lefthand;
+  function lookup(symbol, dictionary = defaultDictionary) {
+    if (dictionary[symbol])
+      return dictionary[symbol];
+    const { aliases } = _tonaljs_chord.default.get("C" + symbol);
+    const match = Object.keys(dictionary).find((_symbol) => aliases.includes(_symbol)) || "";
+    if (match !== undefined)
+      return dictionary[match];
+  }
+  var voicing_dictionary_default = {
+    lookup,
+    lefthand,
+    triads,
+    all: all2,
+    defaultDictionary
+  };
+  exports.all = all2;
+  exports.default = voicing_dictionary_default;
+  exports.defaultDictionary = defaultDictionary;
+  exports.lefthand = lefthand;
+  exports.lookup = lookup;
+  exports.triads = triads;
+});
+
+// ../../plugins/vocaloid-cli/node_modules/@tonaljs/voicing/dist/index.js
+var require_dist30 = __commonJS((exports) => {
+  Object.defineProperties(exports, {
+    __esModule: { value: true },
+    [Symbol.toStringTag]: { value: "Module" }
+  });
+  var __create2 = Object.create;
+  var __defProp2 = Object.defineProperty;
+  var __getOwnPropDesc = Object.getOwnPropertyDescriptor;
+  var __getOwnPropNames2 = Object.getOwnPropertyNames;
+  var __getProtoOf2 = Object.getPrototypeOf;
+  var __hasOwnProp2 = Object.prototype.hasOwnProperty;
+  var __copyProps = (to, from, except, desc) => {
+    if (from && typeof from === "object" || typeof from === "function")
+      for (var keys2 = __getOwnPropNames2(from), i = 0, n = keys2.length, key;i < n; i++) {
+        key = keys2[i];
+        if (!__hasOwnProp2.call(to, key) && key !== except)
+          __defProp2(to, key, {
+            get: ((k) => from[k]).bind(null, key),
+            enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable
+          });
+      }
+    return to;
+  };
+  var __toESM2 = (mod, isNodeMode, target) => (target = mod != null ? __create2(__getProtoOf2(mod)) : {}, __copyProps(isNodeMode || !mod || !mod.__esModule || !__hasOwnProp2.call(mod, "default") ? __defProp2(target, "default", {
+    value: mod,
+    enumerable: true
+  }) : target, mod));
+  var _tonaljs_chord = require_dist13();
+  _tonaljs_chord = __toESM2(_tonaljs_chord);
+  var _tonaljs_interval = require_dist11();
+  _tonaljs_interval = __toESM2(_tonaljs_interval);
+  var _tonaljs_note = require_dist19();
+  _tonaljs_note = __toESM2(_tonaljs_note);
+  var _tonaljs_range = require_dist25();
+  _tonaljs_range = __toESM2(_tonaljs_range);
+  var _tonaljs_voice_leading = require_dist28();
+  _tonaljs_voice_leading = __toESM2(_tonaljs_voice_leading);
+  var _tonaljs_voicing_dictionary = require_dist29();
+  _tonaljs_voicing_dictionary = __toESM2(_tonaljs_voicing_dictionary);
+  var mod12 = (n) => (n % 12 + 12) % 12;
+  function stepsOf(midis) {
+    const chromas = [...new Set(midis.map(mod12))];
+    const steps2 = [];
+    for (let i = 1;i < midis.length; i++) {
+      let count = 0;
+      for (let m = midis[i - 1] + 1;m <= midis[i]; m++)
+        if (chromas.includes(mod12(m)))
+          count++;
+      steps2.push(count);
+    }
+    return steps2;
+  }
+  var isClose = (midis) => midis.length > 1 && stepsOf(midis).every((s) => s === 1);
+  function undrop(midis, lowest, positions) {
+    if (midis.length < Math.max(...positions) || midis.length < 3)
+      return false;
+    const sorted = [...midis.map((m, i) => i < lowest ? m + 12 : m)].sort((a, b) => a - b);
+    if (new Set(sorted).size !== sorted.length || !isClose(sorted))
+      return false;
+    const fromTop = midis.slice(0, lowest).map((m) => sorted.length - sorted.indexOf(m + 12)).sort((a, b) => a - b);
+    return positions.every((p, i) => fromTop[i] === p);
+  }
+  var SPREAD_BOTTOM = [
+    7,
+    10,
+    11,
+    15,
+    16
+  ];
+  function hasSpacing(midis, spacing, rootChroma) {
+    const steps2 = stepsOf(midis);
+    if (Array.isArray(spacing))
+      return spacing.length === steps2.length && spacing.every((s, i) => s === steps2[i]);
+    switch (spacing) {
+      case "close":
+        return isClose(midis);
+      case "open":
+        return midis.length > 1 && steps2.every((s) => s === 2);
+      case "drop2":
+        return undrop(midis, 1, [2]);
+      case "drop3":
+        return midis.length >= 4 && undrop(midis, 1, [3]);
+      case "drop24":
+        return midis.length >= 4 && undrop(midis, 2, [2, 4]);
+      case "spread": {
+        if (midis.length < 3 || rootChroma === undefined)
+          return false;
+        if (mod12(midis[0]) !== rootChroma)
+          return false;
+        const gaps = midis.slice(1).map((m, i) => m - midis[i]);
+        return (SPREAD_BOTTOM.includes(gaps[0]) || [3, 4].includes(gaps[0]) && gaps[1] >= 5) && midis[midis.length - 1] - midis[0] > 12 && gaps.slice(1).every((g) => g >= 1 && g <= 9);
+      }
+      case "block": {
+        const n = midis.length;
+        return n >= 4 && midis[n - 1] - midis[0] === 12 && isClose(midis.slice(1));
+      }
+    }
+    return false;
+  }
+  function spacingName(midis, rootChroma) {
+    return [
+      "block",
+      "close",
+      "open",
+      "drop2",
+      "drop3",
+      "drop24",
+      "spread"
+    ].find((name) => hasSpacing(midis, name, rootChroma)) ?? "";
+  }
+  var LOW_INTERVAL_LIMITS = {
+    1: 52,
+    2: 51,
+    3: 48,
+    4: 46,
+    5: 46,
+    6: 46,
+    7: 34,
+    8: 43,
+    9: 41,
+    10: 41,
+    11: 41,
+    13: 40,
+    14: 39,
+    15: 36,
+    16: 34
+  };
+  function passesLowIntervalLimits(midis, rootChroma) {
+    if (midis.length < 2)
+      return true;
+    const lowest = midis[0];
+    const isRoot = (lowest % 12 + 12) % 12 === rootChroma;
+    const root = isRoot ? lowest : lowest - (((lowest - rootChroma) % 12 + 12) % 12 || 12);
+    const upper = isRoot ? midis[1] : lowest;
+    const limit = LOW_INTERVAL_LIMITS[upper - root];
+    return limit === undefined || root >= limit;
+  }
+  var midiOf = (note) => (0, _tonaljs_note.get)(note).midi ?? NaN;
+  function notesIn(pc, low, high) {
+    const result = [];
+    for (let oct = -1;oct <= 9; oct++) {
+      const note = (0, _tonaljs_note.get)(pc + oct);
+      if (!note.empty && note.midi !== null && note.midi >= low && note.midi <= high)
+        result.push(note.name);
+    }
+    return result;
+  }
+  function arrangements(notes, degrees, options) {
+    const ranges = options.ranges;
+    const low = midiOf(ranges ? ranges[0][0] : options.range[0]);
+    const high = midiOf(ranges ? ranges[ranges.length - 1][1] : options.range[1]);
+    if (!Number.isFinite(low) || !Number.isFinite(high))
+      return [];
+    const choices = notes.map((pc, i) => notesIn(pc, low, high).map((name) => ({
+      name,
+      midi: midiOf(name),
+      chroma: (0, _tonaljs_note.chroma)(name),
+      degree: degrees[i]
+    })));
+    const seen = /* @__PURE__ */ new Set;
+    const result = [];
+    const walk = (i, chosen) => {
+      if (i === choices.length) {
+        const sorted = [...chosen].sort((a, b) => a.midi - b.midi);
+        const key = sorted.map((p) => p.midi + p.degree).join(" ");
+        if (!seen.has(key) && fits(sorted, options)) {
+          seen.add(key);
+          result.push(sorted);
+        }
+        return;
+      }
+      for (const p of choices[i]) {
+        if (chosen.some((c) => c.midi === p.midi))
+          continue;
+        walk(i + 1, [...chosen, p]);
+      }
+    };
+    walk(0, []);
+    return result;
+  }
+  function fits(voicing, options) {
+    const midis = voicing.map((p) => p.midi);
+    if (options.spacing && !hasSpacing(midis, options.spacing, options.rootChroma))
+      return false;
+    if (options.ranges) {
+      if (options.ranges.length !== voicing.length)
+        return false;
+      if (!options.ranges.every(([lo, hi], i) => {
+        return midis[i] >= midiOf(lo) && midis[i] <= midiOf(hi);
+      }))
+        return false;
+    }
+    const top = voicing[voicing.length - 1];
+    if (typeof options.top === "string") {
+      const t = (0, _tonaljs_note.get)(options.top);
+      if (top.midi !== t.midi || top.chroma !== t.chroma)
+        return false;
+    } else if (Array.isArray(options.top)) {
+      if (top.midi < midiOf(options.top[0]) || top.midi > midiOf(options.top[1]))
+        return false;
+    }
+    if (options.bass === "none" && options.bassNote && (0, _tonaljs_note.chroma)(options.bassNote) !== options.rootChroma && voicing[0].chroma !== (0, _tonaljs_note.chroma)(options.bassNote))
+      return false;
+    if (options.gaps !== false) {
+      for (let i = 1;i < midis.length; i++)
+        if (midis[i] - midis[i - 1] > (i === 1 ? 16 : 12))
+          return false;
+    }
+    if (options.lowIntervals && options.bass !== "root" && !passesLowIntervalLimits(midis, options.rootChroma))
+      return false;
+    return true;
+  }
+  function withBass(upper, options) {
+    if (options.bass !== "root" || !options.bassNote)
+      return upper.map((pitches2) => ({
+        notes: pitches2.map((p) => p.name),
+        pitches: pitches2
+      }));
+    const low = midiOf(options.bassRange[0]);
+    const high = midiOf(options.bassRange[1]);
+    const basses = notesIn(options.bassNote, low, high).map((name) => ({
+      name,
+      midi: midiOf(name),
+      chroma: (0, _tonaljs_note.chroma)(name),
+      degree: "bass"
+    }));
+    const bassChroma = (0, _tonaljs_note.chroma)(options.bassNote);
+    return upper.flatMap((pitches2) => basses.filter((b) => b.midi < pitches2[0].midi).filter((b) => !options.lowIntervals || passesLowIntervalLimits([b.midi, ...pitches2.map((p) => p.midi)], bassChroma)).map((b) => ({
+      notes: [b.name, ...pitches2.map((p) => p.name)],
+      pitches: pitches2,
+      bass: b
+    })));
+  }
+  var EXTENSION_NUMS = [
+    2,
+    4,
+    6,
+    9,
+    11,
+    13
+  ];
+  var degreeNum$2 = (degree) => +(degree.match(/\d+$/)?.[0] ?? NaN);
+  var WEIGHTS = {
+    register: 0.25,
+    inversion: 12,
+    spacing: 1,
+    minorNinth: 3,
+    guideBottom: 6,
+    extensionBelow: 2
+  };
+  function costTerms(candidate, options) {
+    const { pitches: pitches2 } = candidate;
+    const midis = pitches2.map((p) => p.midi);
+    const all2 = candidate.bass ? [candidate.bass.midi, ...midis] : midis;
+    const terms = {
+      context: 0,
+      register: 0,
+      inversion: 0,
+      spacing: 0,
+      minorNinth: 0,
+      guideBottom: 0,
+      extensionBelow: 0
+    };
+    if (options.previous && options.previous.length)
+      terms.context = (0, _tonaljs_voice_leading.distance)(options.previous, candidate.notes, { metric: options.metric }) ?? 0;
+    else if (options.anchor) {
+      const anchor = midiOf(options.anchor);
+      const mode = options.mode ?? "below";
+      const ref = mode === "below" || mode === "duck" ? midis[midis.length - 1] : midis[0];
+      terms.context = Math.abs(ref - anchor);
+    } else {
+      const low = midiOf(options.ranges ? options.ranges[0][0] : options.range[0]);
+      const high = midiOf(options.ranges ? options.ranges[options.ranges.length - 1][1] : options.range[1]);
+      const centroid = midis.reduce((s, m) => s + m, 0) / midis.length;
+      terms.register = Math.abs(centroid - (low + high) / 2);
+    }
+    if (!options.anchor && options.bass === "none" && options.bassNote !== undefined && pitches2[0].chroma !== (0, _tonaljs_note.chroma)(options.bassNote))
+      terms.inversion = 1;
+    for (const step of stepsOf(midis))
+      terms.spacing += Math.max(0, step - 1);
+    for (let i = 0;i < all2.length; i++)
+      for (let j = i + 1;j < all2.length; j++) {
+        if (all2[j] - all2[i] !== 13)
+          continue;
+        if (!((options.family === "dominant" || options.family === "altered") && (all2[i] % 12 + 12) % 12 === options.rootChroma))
+          terms.minorNinth++;
+      }
+    if (options.bass !== "none" && !options.guides.includes(pitches2[0].degree))
+      terms.guideBottom = 1;
+    for (let i = 0;i < pitches2.length - 1; i++) {
+      const isExtension = EXTENSION_NUMS.includes(degreeNum$2(pitches2[i].degree));
+      const nextIsTone = !EXTENSION_NUMS.includes(degreeNum$2(pitches2[i + 1].degree));
+      if (isExtension && nextIsTone && midis[i + 1] - midis[i] > 2)
+        terms.extensionBelow++;
+    }
+    return terms;
+  }
+  function cost(candidate, options, weights = WEIGHTS) {
+    const terms = costTerms(candidate, options);
+    return terms.context + Object.keys(weights).reduce((sum, key) => sum + weights[key] * terms[key], 0);
+  }
+  function passesAnchor(candidate, options) {
+    if (!options.anchor || options.previous && options.previous.length)
+      return true;
+    const anchor = (0, _tonaljs_note.get)(options.anchor);
+    if (anchor.midi === null)
+      return true;
+    const midis = candidate.pitches.map((p) => p.midi);
+    const top = midis[midis.length - 1];
+    const bottom = midis[0];
+    switch (options.mode ?? "below") {
+      case "below":
+        return top <= anchor.midi;
+      case "duck":
+        return top < anchor.midi && !midis.includes(anchor.midi);
+      case "above":
+        return bottom >= anchor.midi;
+      case "root":
+        return bottom >= anchor.midi && candidate.pitches[0].chroma === options.rootChroma;
+    }
+    return true;
+  }
+  var TEMPLATES = {
+    shell: { "*": [
+      "R-3",
+      "R-7",
+      "R-3-7",
+      "R-7-3"
+    ] },
+    "guide-tones": { "*": ["R | 3-7", "R | 7-3"] },
+    rootless: {
+      major: [
+        "3-7-9",
+        "7-3-5",
+        "3-5-7-9",
+        "7-9-3-5"
+      ],
+      minor: [
+        "3-7-9",
+        "7-3-5",
+        "3-5-7-9",
+        "7-9-3-5"
+      ],
+      dominant: [
+        "3-7-9",
+        "7-3-13",
+        "3-13-7-9",
+        "7-9-3-13"
+      ],
+      altered: [
+        "3-7-b9",
+        "7-3-#5",
+        "3-#5-7-b9",
+        "7-b9-3-#5"
+      ],
+      suspended: ["7-9-11-13", "11-13-7-9"],
+      "half-diminished": [
+        "3-7-R",
+        "7-3-5",
+        "3-5-7-R",
+        "7-R-3-5"
+      ],
+      diminished: [
+        "3-7-R",
+        "7-3-5",
+        "3-5-7-R",
+        "7-R-3-5"
+      ]
+    },
+    "rootless-spread": {
+      major: ["3-7 | 9-5", "7-3 | 5-9"],
+      minor: ["3-7 | 9-5", "7-3 | 5-9"],
+      dominant: ["3-7 | 9-13", "7-3 | 13-9"]
+    },
+    "so-what": {
+      minor: ["R-11-7 | 3-5"],
+      major: ["3-13-9 | 5-7", "13-9-5 | R-3"],
+      suspended: ["5-R-11 | 7-9"]
+    },
+    fourths: {
+      major: [
+        "3-13-9",
+        "13-9-5",
+        "7-3-13",
+        "3-13-9-5-R",
+        "7-3-13-9-5"
+      ],
+      minor: [
+        "R-11-7",
+        "5-R-11",
+        "11-7-3",
+        "5-R-11-7-3"
+      ],
+      dominant: [
+        "7-3-13",
+        "7-3-13-9-5",
+        "3-7-9-5-R"
+      ],
+      suspended: ["R-11-7", "5-R-11"]
+    },
+    "upper-structure-II": dominant(["R-3-7", "9-#11-13"]),
+    "upper-structure-bIII": dominant(["R-3", "#9-5-7"]),
+    "upper-structure-bV": dominant(["R-3", "b5-7-b9"]),
+    "upper-structure-bVI": dominant(["R-3-7", "b13-R-#9"]),
+    "upper-structure-VI": dominant(["R-7", "13-b9-3"]),
+    "triad-over-root": {
+      major: [
+        "R | R-3-5",
+        "R | 3-5-7",
+        "R | 5-7-9"
+      ],
+      minor: ["R | R-3-5", "R | 3-5-7"],
+      dominant: ["R | R-3-5", "R | 3-5-7"],
+      suspended: ["R | 7-9-11"],
+      "half-diminished": ["R | 3-5-7"]
+    }
+  };
+  TEMPLATES["upper-structure"] = dominantForms([
+    "II",
+    "bIII",
+    "bV",
+    "bVI",
+    "VI"
+  ].flatMap((d) => TEMPLATES["upper-structure-" + d].dominant));
+  function dominant([left, triad]) {
+    const t = triad.split("-");
+    return dominantForms([
+      0,
+      1,
+      2
+    ].map((r) => `${left} | ${[...t.slice(r), ...t.slice(0, r)].join("-")}`));
+  }
+  function dominantForms(forms) {
+    return {
+      dominant: forms,
+      altered: forms
+    };
+  }
+  var degreeNum$1 = (d) => +(d.match(/\d+$/)?.[0] ?? NaN);
+  function resolveForm(symbol, form) {
+    const own = (0, _tonaljs_chord.formula)(symbol);
+    const result = [];
+    const hands = form.split("|");
+    for (let hand = 0;hand < hands.length; hand++)
+      for (const token of hands[hand].split("-").map((t) => t.trim())) {
+        if (!token)
+          continue;
+        let degree = token === "R" ? "1" : token;
+        if (/^\d+$/.test(degree)) {
+          const num = +degree;
+          const found = (num === 3 ? [
+            3,
+            4,
+            2
+          ] : num === 7 ? [7, 6] : [num]).map((n) => own.find((d) => degreeNum$1(d) === n)).find((d) => d !== undefined);
+          if (found)
+            degree = found;
+          else if (num <= 7)
+            return;
+        }
+        const note = (0, _tonaljs_chord.noteOf)(symbol, degree);
+        if (!note)
+          return;
+        result.push({
+          degree,
+          note: (0, _tonaljs_note.get)(note).pc,
+          hand
+        });
+      }
+    return result.length ? result : undefined;
+  }
+  function templateForms(template, family) {
+    if (Array.isArray(template))
+      return template;
+    const entry = TEMPLATES[template];
+    if (!entry)
+      return /\d/.test(template) ? [template] : [];
+    const fallback = family === "altered" ? entry.dominant : undefined;
+    return entry[family] ?? fallback ?? entry["*"] ?? [];
+  }
+  function placeForm(form, low, high) {
+    const at = (pc, midi) => {
+      for (let oct = -1;oct <= 10; oct++) {
+        const n = (0, _tonaljs_note.get)(pc + oct);
+        if (n.midi === midi)
+          return {
+            name: n.name,
+            midi,
+            chroma: (0, _tonaljs_note.chroma)(n.name),
+            degree: ""
+          };
+      }
+    };
+    const results = [];
+    const firstChroma = (0, _tonaljs_note.chroma)(form[0].note);
+    for (let start = low;start <= high; start++) {
+      if ((start % 12 + 12) % 12 !== firstChroma)
+        continue;
+      let partial = [[{
+        ...at(form[0].note, start),
+        degree: form[0].degree
+      }]];
+      for (let i = 1;i < form.length; i++) {
+        const { note, degree, hand } = form[i];
+        const c = (0, _tonaljs_note.chroma)(note);
+        partial = partial.flatMap((list) => {
+          let next = list[list.length - 1].midi + 1;
+          while ((next % 12 + 12) % 12 !== c)
+            next++;
+          return (hand !== form[i - 1].hand ? [next, next + 12] : [next]).filter((m) => m <= high).map((m) => [...list, {
+            ...at(note, m),
+            degree
+          }]);
+        });
+      }
+      results.push(...partial);
+    }
+    return results;
+  }
+  var AVAILABLE = {
+    major: {
+      root: ["9"],
+      fifth: [],
+      extras: ["13"]
+    },
+    minor: {
+      root: ["9"],
+      fifth: [],
+      extras: ["11"]
+    },
+    dominant: {
+      root: ["9"],
+      fifth: ["13"],
+      extras: []
+    },
+    altered: {
+      root: ["b9", "#9"],
+      fifth: ["b13", "#5"],
+      extras: ["#11"]
+    },
+    suspended: {
+      root: ["9"],
+      fifth: ["13"],
+      extras: []
+    },
+    "half-diminished": {
+      root: [],
+      fifth: [],
+      extras: ["11", "9"]
+    },
+    diminished: {
+      root: [],
+      fifth: [],
+      extras: [
+        "7",
+        "11",
+        "b13",
+        "9"
+      ]
+    }
+  };
+  var KEEP_ROOT = ["half-diminished", "diminished"];
+  var ALTERED = [
+    "b9",
+    "#9",
+    "#5",
+    "b13",
+    "#11",
+    "b5"
+  ];
+  var degreeNum = (degree) => +(degree.match(/\d+$/)?.[0] ?? NaN);
+  function chordInfo(symbol) {
+    const chord = (0, _tonaljs_chord.get)(symbol);
+    if (chord.empty || !chord.tonic)
+      return;
+    const degrees = (0, _tonaljs_chord.formula)(symbol);
+    const bassDegree = chord.bass ? (0, _tonaljs_chord.degreeOf)(symbol, chord.bass) || "" : "1";
+    const altered = degrees.some((d) => ALTERED.includes(d));
+    return {
+      chord,
+      degrees,
+      bassDegree,
+      family: chord.family === "dominant" && altered ? "altered" : chord.family
+    };
+  }
+  function chooseTones(symbol, options = {}) {
+    const info2 = chordInfo(symbol);
+    if (!info2)
+      return [];
+    const { degrees, bassDegree, family } = info2;
+    const bass2 = options.bass ?? "none";
+    const lead = options.lead ? (0, _tonaljs_chord.degreeOf)(symbol, options.lead) : "";
+    const leadPc = options.lead ? (0, _tonaljs_note.get)(options.lead).pc : "";
+    const noteFor = (degree) => lead && degree === lead && leadPc ? leadPc : info2.chord.bass && degree === bassDegree ? info2.chord.bass : (0, _tonaljs_chord.noteOf)(symbol, degree);
+    if (options.degrees) {
+      const own = (d) => /^\d+$/.test(d) ? degrees.find((c) => degreeNum(c) === +d) ?? d : d === "R" ? "1" : d;
+      const list = options.degrees.map(own).filter((d) => noteFor(d) !== "");
+      if (!list.length)
+        return [];
+      return withDoublings(list, options.voices ?? list.length, [], noteFor);
+    }
+    const find = (...nums) => nums.map((n) => degrees.find((d) => degreeNum(d) === n)).find((d) => d !== undefined);
+    const third = find(3, 4, 2, 11);
+    const seventh = find(7, 6);
+    const fifth = find(5);
+    const required = (0, _tonaljs_chord.degreesByImportance)(symbol).filter((d) => ![
+      third,
+      seventh,
+      fifth,
+      "1"
+    ].includes(d) && d !== bassDegree);
+    const table2 = AVAILABLE[family] ?? {
+      root: [],
+      fifth: [],
+      extras: []
+    };
+    const asked = options.extensions ?? [];
+    const allowed = (d) => asked === "available" ? true : asked.includes(d);
+    const chromaOf = (d) => (0, _tonaljs_note.get)(noteFor(d)).chroma;
+    const conflicts = (d) => family !== "diminished" && degrees.some((c) => c !== d && (degreeNum(c) === degreeNum(d) || chromaOf(c) === chromaOf(d)));
+    const pick = (list) => list.filter((d) => allowed(d) && !conflicts(d) && noteFor(d) !== "");
+    const explicitExtras = asked === "available" ? [] : asked.filter((d) => ![
+      ...table2.root,
+      ...table2.fifth,
+      ...table2.extras
+    ].includes(d) && !conflicts(d) && noteFor(d) !== "");
+    const bassElsewhere = bass2 !== "none";
+    const keepRoot = KEEP_ROOT.includes(family);
+    const slots = [];
+    if (!bassElsewhere)
+      slots.push([bassDegree]);
+    if (bassDegree !== "1")
+      slots.push(["1"]);
+    const guides = [third, seventh].filter((d) => !!d && !(bassElsewhere && d === bassDegree));
+    guides.forEach((g) => slots.push([g]));
+    if (fifth && fifth !== "5")
+      slots.push([fifth]);
+    required.forEach((d) => slots.push([d]));
+    const rootSlotIndex = slots.length;
+    const rootTensions = pick(table2.root);
+    if (bassElsewhere && bassDegree === "1") {
+      if (rootTensions.length)
+        slots.push(rootTensions);
+      else if (keepRoot && bass2 === "external")
+        slots.push(["1"]);
+      else
+        slots.push([]);
+    } else
+      slots.push(bassElsewhere ? [] : rootTensions);
+    const fifthTensions = pick(table2.fifth);
+    const naturalFifth = fifth === "5" && !(bassElsewhere && bassDegree === "5") ? ["5"] : [];
+    slots.push(fifthTensions.length ? fifthTensions : naturalFifth);
+    pick(table2.extras).forEach((d) => slots.push([d]));
+    explicitExtras.forEach((d) => slots.push([d]));
+    if (fifthTensions.length && naturalFifth.length)
+      slots.push(naturalFifth);
+    if (bass2 === "root")
+      slots.push([bassDegree]);
+    const leadOnBass = !!lead && lead === bassDegree && bassDegree !== "1" && bass2 === "none";
+    const voices = options.voices ?? defaultVoices(degrees, bass2, bassDegree) + (leadOnBass ? 1 : 0);
+    const results = [];
+    const walk = (i, chosen) => {
+      if (chosen.length === voices || i >= slots.length) {
+        results.push(chosen);
+        return;
+      }
+      const slot = slots[i].filter((d) => !chosen.includes(d));
+      if (!slot.length)
+        return walk(i + 1, chosen);
+      slot.forEach((d) => walk(i + 1, [...chosen, d]));
+    };
+    walk(0, []);
+    const ties = [];
+    for (const r of results) {
+      const g = guides.filter((x) => r.includes(x));
+      if (guides.length === 2 && g.length === 1) {
+        const other = guides.find((x) => x !== g[0]);
+        ties.push(r.map((x) => x === g[0] ? other : x));
+      }
+      const rootSlot = slots[rootSlotIndex];
+      const fifthSlot = slots[rootSlotIndex + 1];
+      const usedRoot = r.find((x) => rootSlot.includes(x));
+      const usesFifth = r.some((x) => fifthSlot.includes(x));
+      if (usedRoot && !usesFifth && r[r.length - 1] === usedRoot)
+        fifthSlot.forEach((f) => ties.push(r.map((x) => x === usedRoot ? f : x)));
+    }
+    const sets = unique([...results, ...ties]).map((set) => lead && (!set.includes(lead) || leadOnBass && voices > 1) ? [...set.slice(0, Math.max(0, voices - 1)), lead] : set);
+    const doubling = [...bass2 === "external" ? [] : ["1"], ...fifth ? [fifth] : []];
+    return unique(sets).flatMap((set) => withDoublings(set, voices, doubling, noteFor, leadOnBass ? "" : lead));
+  }
+  function defaultVoices(degrees, bass2, bassDegree) {
+    const all2 = degrees.includes(bassDegree) ? degrees.length : degrees.length + 1;
+    return bass2 === "none" ? all2 : all2 - 1;
+  }
+  function withDoublings(set, voices, doubling, noteFor, lead) {
+    const base = [...set];
+    if (lead && base.length < voices)
+      base.push(lead);
+    const toTones = (degrees) => ({
+      degrees,
+      notes: degrees.map((d) => (0, _tonaljs_note.get)(noteFor(d)).pc)
+    });
+    const extra = voices - base.length;
+    if (extra <= 0)
+      return [toTones(base)];
+    const options = doubling.filter((d) => noteFor(d) !== "");
+    if (!options.length)
+      return [];
+    const mixes = [];
+    const add = (start, chosen) => {
+      if (chosen.length === extra)
+        return mixes.push(chosen);
+      for (let i = start;i < options.length; i++)
+        add(i, [...chosen, options[i]]);
+    };
+    add(0, []);
+    return mixes.map((mix) => toTones([...base, ...mix]));
+  }
+  function unique(sets) {
+    const seen = /* @__PURE__ */ new Set;
+    return sets.filter((s) => {
+      const key = [...s].sort().join(" ");
+      if (seen.has(key))
+        return false;
+      seen.add(key);
+      return true;
+    });
+  }
+  function pitches(notes) {
+    if (!Array.isArray(notes) || notes.length === 0)
+      return;
+    const list = [];
+    for (const n of notes) {
+      const note = (0, _tonaljs_note.get)(n);
+      if (note.empty || note.midi === null)
+        return;
+      list.push({
+        name: note.name,
+        pc: note.pc,
+        midi: note.midi,
+        chroma: note.chroma
+      });
+    }
+    return list.sort((a, b) => a.midi - b.midi);
+  }
+  var EMPTY = {
+    empty: true,
+    notes: [],
+    bass: "",
+    top: "",
+    span: "",
+    steps: [],
+    spacing: "",
+    degrees: []
+  };
+  function analyze(notes, chord) {
+    const list = pitches(notes);
+    if (!list)
+      return EMPTY;
+    const midis = list.map((p) => p.midi);
+    const tonic = chord ? (0, _tonaljs_chord.get)(chord).tonic : null;
+    const rootChroma = tonic ? (0, _tonaljs_note.get)(tonic).chroma : undefined;
+    const bass2 = list[0].name;
+    const top = list[list.length - 1].name;
+    return {
+      empty: false,
+      notes: list.map((p) => p.name),
+      bass: bass2,
+      top,
+      span: (0, _tonaljs_interval.distance)(bass2, top),
+      steps: stepsOf(midis),
+      spacing: spacingName(midis, rootChroma),
+      degrees: chord ? list.map((p) => (0, _tonaljs_chord.degreeOf)(chord, p.name)) : []
+    };
+  }
+  function spell(pc, midi) {
+    for (let oct = -1;oct <= 10; oct++) {
+      const note = (0, _tonaljs_note.get)(pc + oct);
+      if (note.midi === midi)
+        return note.name;
+    }
+    return "";
+  }
+  function invert(notes, n) {
+    const list = pitches(notes);
+    if (!list || !Number.isInteger(n))
+      return [];
+    const names = /* @__PURE__ */ new Map;
+    list.forEach((p) => {
+      if (!names.has(p.chroma))
+        names.set(p.chroma, p.pc);
+    });
+    const dir = Math.sign(n);
+    return list.map((p) => {
+      let midi = p.midi;
+      for (let i = 0;i < Math.abs(n); i++)
+        do
+          midi += dir;
+        while (!names.has((midi % 12 + 12) % 12));
+      return spell(names.get((midi % 12 + 12) % 12), midi);
+    }).filter((name) => name !== "");
+  }
+  function drop(notes, n) {
+    const list = pitches(notes);
+    const positions = Array.isArray(n) ? n : [n];
+    if (!list || positions.length === 0 || positions.some((p) => !Number.isInteger(p) || p < 1 || p > list.length))
+      return [];
+    return pitches(list.map((p, i) => positions.includes(list.length - i) ? (0, _tonaljs_note.transpose)(p.name, "-8P") : p.name))?.map((p) => p.name) ?? [];
+  }
+  function steps(notes) {
+    const list = pitches(notes);
+    if (!list)
+      return () => "";
+    const n = list.length;
+    const span = list[n - 1].midi - list[0].midi;
+    const octaves = Math.max(1, Math.ceil(span / 12));
+    return (step) => {
+      if (!Number.isInteger(step))
+        return "";
+      const copy = Math.floor(step / n);
+      const note = list[step - copy * n].name;
+      return copy === 0 ? note : (0, _tonaljs_note.transposeOctaves)(note, copy * octaves);
+    };
+  }
+  var defaultRange = ["C3", "C5"];
+  var defaultDictionary = _tonaljs_voicing_dictionary.default.all;
+  var defaultVoiceLeading = _tonaljs_voice_leading.default.topNoteDiff;
+  var DEFAULT_RANGE = ["C3", "C5"];
+  var DEFAULT_BASS_RANGE = ["C2", "C3"];
+  function rankVoicings(chord, options = {}) {
+    const info2 = chordInfo(chord);
+    if (!info2)
+      return [];
+    const given = options.voices;
+    const ranges = Array.isArray(given) ? given : undefined;
+    const voices = Array.isArray(given) ? given.length : given;
+    if (voices !== undefined && !(Number.isInteger(voices) && voices > 0))
+      return [];
+    const tones = chooseTones(chord, {
+      voices,
+      extensions: options.extensions,
+      bass: options.bass,
+      degrees: options.degrees,
+      lead: typeof options.top === "string" ? options.top : undefined
+    });
+    const place = {
+      range: options.range ?? DEFAULT_RANGE,
+      ranges,
+      top: options.top,
+      bass: options.bass ?? "none",
+      bassRange: options.bassRange ?? DEFAULT_BASS_RANGE,
+      bassNote: info2.chord.bass || info2.chord.tonic || undefined,
+      rootChroma: _tonaljs_note.default.chroma(info2.chord.tonic ?? ""),
+      family: info2.family,
+      guides: guideDegrees(info2.degrees),
+      lowIntervals: options.lowIntervals ?? true,
+      spacing: options.spacing,
+      previous: options.previous,
+      metric: options.metric,
+      anchor: options.anchor,
+      mode: options.mode
+    };
+    if (typeof options.template === "string" && !TEMPLATES[options.template] && !/\d/.test(options.template))
+      return [];
+    const fromTemplate = options.template ? templateArrangements(chord, options.template, info2.family, voices, place) : [];
+    const upper = fromTemplate.length ? fromTemplate : tones.flatMap((t) => arrangements(t.notes, t.degrees, place));
+    const ranked = (upper.length ? withBass(upper, place).filter((c) => passesAnchor(c, place)) : []).map((c) => ({
+      notes: c.notes,
+      cost: cost(c, place),
+      centroid: c.pitches.reduce((sum, p) => sum + p.midi, 0) / c.pitches.length,
+      midis: c.notes.map((n) => _tonaljs_note.default.midi(n) ?? 0)
+    }));
+    ranked.sort((a, b) => a.cost - b.cost || a.centroid - b.centroid || compareMidis(a.midis, b.midis));
+    const seen = /* @__PURE__ */ new Set;
+    return ranked.filter((r) => {
+      const key = r.notes.join(" ");
+      if (seen.has(key))
+        return false;
+      seen.add(key);
+      return true;
+    }).map(({ notes, cost: cost2 }) => ({
+      notes,
+      cost: cost2
+    }));
+  }
+  function searchVoicings(chord, options = {}) {
+    return rankVoicings(chord, options).map((r) => r.notes);
+  }
+  function sequenceVoicings(chords, options = {}) {
+    if (!Array.isArray(chords))
+      return [];
+    const { previous, maxLeap, metric, ...shared } = options;
+    const lists = chords.map((item) => {
+      const { chord, ...own } = typeof item === "string" ? { chord: item } : item ?? { chord: "" };
+      const merged = {
+        ...shared,
+        ...own,
+        previous: undefined,
+        metric: undefined
+      };
+      return rankVoicings(chord ?? "", merged);
+    });
+    return (0, _tonaljs_voice_leading.path)(lists.map((list) => list.map((r) => r.notes)), {
+      metric,
+      previous,
+      maxLeap,
+      costs: lists.map((list) => list.map((r) => r.cost))
+    }).voicings;
+  }
+  function guideDegrees(degrees) {
+    const num = (d) => +(d.match(/\d+$/)?.[0] ?? NaN);
+    const find = (...nums) => nums.map((n) => degrees.find((d) => num(d) === n)).find((d) => !!d);
+    return [find(3, 4, 2, 11), find(7, 6)].filter((d) => !!d);
+  }
+  function templateArrangements(chord, template, family, voices, place) {
+    const forms = templateForms(template, family).map((form) => resolveForm(chord, form)).filter((f) => !!f);
+    if (!forms.length)
+      return [];
+    const ranges = place.ranges;
+    const low = _tonaljs_note.default.midi(ranges ? ranges[0][0] : place.range[0]);
+    const high = _tonaljs_note.default.midi(ranges ? ranges[ranges.length - 1][1] : place.range[1]);
+    if (low === null || high === null)
+      return [];
+    const rules = {
+      ...place,
+      gaps: false
+    };
+    const placed = (size) => forms.filter((f) => f.length === size).flatMap((f) => placeForm(f, low, high)).filter((p) => fits(p, rules));
+    if (voices !== undefined)
+      return placed(voices);
+    const sizes = [...new Set(forms.map((f) => f.length))].sort((a, b) => b - a);
+    for (const size of sizes) {
+      const result = placed(size);
+      if (result.length)
+        return result;
+    }
+    return [];
+  }
+  function templates() {
+    return Object.keys(TEMPLATES);
+  }
+  function compareMidis(a, b) {
+    for (let i = 0;i < Math.min(a.length, b.length); i++)
+      if (a[i] !== b[i])
+        return a[i] - b[i];
+    return a.length - b.length;
+  }
+  function get(chord, options, ...legacy) {
+    if (Array.isArray(options) || legacy.length > 0)
+      return legacyGet(chord, options ?? defaultRange, legacy[0] ?? defaultDictionary, legacy[1] ?? defaultVoiceLeading, legacy[2]);
+    return searchVoicings(chord, options)[0] ?? [];
+  }
+  function search(chord, options, dictionary) {
+    if (Array.isArray(options) || dictionary !== undefined)
+      return legacySearch(chord, options ?? defaultRange, dictionary ?? defaultDictionary);
+    return searchVoicings(chord, options);
+  }
+  function legacyGet(chord, range = defaultRange, dictionary = defaultDictionary, voiceLeading = defaultVoiceLeading, lastVoicing) {
+    const voicings = legacySearch(chord, range, dictionary);
+    if (!voicings.length)
+      return [];
+    if (!lastVoicing || !lastVoicing.length)
+      return voicings[0];
+    else
+      return voiceLeading(voicings, lastVoicing) ?? [];
+  }
+  function legacySearch(chord, range = defaultRange, dictionary = defaultDictionary) {
+    const [tonic, symbol] = _tonaljs_chord.default.tokenize(chord);
+    const sets = _tonaljs_voicing_dictionary.default.lookup(symbol, dictionary);
+    if (!sets)
+      return [];
+    const voicings = sets.map((intervals) => intervals.split(" "));
+    const notesInRange = _tonaljs_range.default.chromatic(range);
+    return voicings.reduce((voiced, voicing) => {
+      const relativeIntervals = voicing.map((interval) => _tonaljs_interval.default.subtract(interval, voicing[0]) || "");
+      const bottomPitchClass = _tonaljs_note.default.transpose(tonic, voicing[0]);
+      const notes = notesInRange.filter((note) => _tonaljs_note.default.chroma(note) === _tonaljs_note.default.chroma(bottomPitchClass)).filter((note) => (_tonaljs_note.default.midi(_tonaljs_note.default.transpose(note, relativeIntervals[relativeIntervals.length - 1])) || 0) <= (_tonaljs_note.default.midi(range[1]) || 0)).map((note) => _tonaljs_note.default.enharmonic(note, bottomPitchClass)).map((start) => relativeIntervals.map((interval) => _tonaljs_note.default.transpose(start, interval)));
+      return voiced.concat(notes);
+    }, []);
+  }
+  function sequence(chords, options, ...legacy) {
+    if (Array.isArray(options) || legacy.length > 0)
+      return legacySequence(chords, options ?? defaultRange, legacy[0] ?? defaultDictionary, legacy[1] ?? defaultVoiceLeading, legacy[2]);
+    return sequenceVoicings(chords, options);
+  }
+  function legacySequence(chords, range = defaultRange, dictionary = defaultDictionary, voiceLeading = defaultVoiceLeading, lastVoicing) {
+    const { voicings } = chords.reduce(({ voicings: voicings2, lastVoicing: lastVoicing2 }, chord) => {
+      const voicing = legacyGet(chord, range, dictionary, voiceLeading, lastVoicing2);
+      if (voicing.length)
+        lastVoicing2 = voicing;
+      voicings2.push(voicing);
+      return {
+        voicings: voicings2,
+        lastVoicing: lastVoicing2
+      };
+    }, {
+      voicings: [],
+      lastVoicing
+    });
+    return voicings;
+  }
+  var voicing_default = {
+    get,
+    search,
+    sequence
+  };
+  exports.analyze = analyze;
+  exports.default = voicing_default;
+  exports.drop = drop;
+  exports.get = get;
+  exports.invert = invert;
+  exports.search = search;
+  exports.sequence = sequence;
+  exports.steps = steps;
+  exports.templates = templates;
+});
+
+// ../../plugins/vocaloid-cli/node_modules/@tonaljs/core/dist/index.js
+var require_dist31 = __commonJS((exports) => {
+  Object.defineProperty(exports, Symbol.toStringTag, { value: "Module" });
+  var _tonaljs_pitch = require_dist();
+  var fillStr = (s, n) => typeof s === "string" && Number.isInteger(n) ? Array(Math.abs(n) + 1).join(s) : "";
+  function deprecate(original, alternative, fn) {
+    return function(...args) {
+      console.warn(`${original} is deprecated. Use ${alternative}.`);
+      return fn.apply(this, args);
+    };
+  }
+  var isNamed = deprecate("isNamed", "isNamedPitch", _tonaljs_pitch.isNamedPitch);
+  exports.deprecate = deprecate;
+  exports.fillStr = fillStr;
+  exports.isNamed = isNamed;
+  Object.keys(_tonaljs_pitch).forEach(function(k) {
+    if (k !== "default" && !Object.prototype.hasOwnProperty.call(exports, k))
+      Object.defineProperty(exports, k, {
+        enumerable: true,
+        get: function() {
+          return _tonaljs_pitch[k];
+        }
+      });
+  });
+  var _tonaljs_pitch_distance = require_dist4();
+  Object.keys(_tonaljs_pitch_distance).forEach(function(k) {
+    if (k !== "default" && !Object.prototype.hasOwnProperty.call(exports, k))
+      Object.defineProperty(exports, k, {
+        enumerable: true,
+        get: function() {
+          return _tonaljs_pitch_distance[k];
+        }
+      });
+  });
+  var _tonaljs_pitch_interval = require_dist2();
+  Object.keys(_tonaljs_pitch_interval).forEach(function(k) {
+    if (k !== "default" && !Object.prototype.hasOwnProperty.call(exports, k))
+      Object.defineProperty(exports, k, {
+        enumerable: true,
+        get: function() {
+          return _tonaljs_pitch_interval[k];
+        }
+      });
+  });
+  var _tonaljs_pitch_note = require_dist3();
+  Object.keys(_tonaljs_pitch_note).forEach(function(k) {
+    if (k !== "default" && !Object.prototype.hasOwnProperty.call(exports, k))
+      Object.defineProperty(exports, k, {
+        enumerable: true,
+        get: function() {
+          return _tonaljs_pitch_note[k];
+        }
+      });
+  });
+});
+
+// ../../plugins/vocaloid-cli/node_modules/@tonejs/midi/build/Midi.js
 var require_Midi = __commonJS((exports, module) => {
   (function(t, e) {
     if (typeof exports == "object" && typeof module == "object")
@@ -8649,7 +17604,7 @@ var require_Midi = __commonJS((exports, module) => {
   });
 });
 
-// node_modules/commander/lib/error.js
+// ../../plugins/vocaloid-cli/node_modules/commander/lib/error.js
 class CommanderError extends Error {
   constructor(exitCode, code, message) {
     super(message);
@@ -8669,7 +17624,7 @@ class InvalidArgumentError extends CommanderError {
   }
 }
 
-// node_modules/commander/lib/argument.js
+// ../../plugins/vocaloid-cli/node_modules/commander/lib/argument.js
 class Argument {
   constructor(name, description) {
     this.description = description || "";
@@ -8743,7 +17698,7 @@ function humanReadableArgName(arg) {
   return arg.required ? "<" + nameOutput + ">" : "[" + nameOutput + "]";
 }
 
-// node_modules/commander/lib/command.js
+// ../../plugins/vocaloid-cli/node_modules/commander/lib/command.js
 import { EventEmitter } from "node:events";
 import childProcess from "node:child_process";
 import path from "node:path";
@@ -8751,7 +17706,7 @@ import fs from "node:fs";
 import process2 from "node:process";
 import { stripVTControlCharacters as stripVTControlCharacters2 } from "node:util";
 
-// node_modules/commander/lib/help.js
+// ../../plugins/vocaloid-cli/node_modules/commander/lib/help.js
 import { stripVTControlCharacters } from "node:util";
 
 class Help {
@@ -8793,9 +17748,9 @@ class Help {
       if (!removeShort && !removeLong) {
         visibleOptions.push(helpOption);
       } else if (helpOption.long && !removeLong) {
-        visibleOptions.push(cmd.createOption(helpOption.long, helpOption.description));
+        visibleOptions.push(cmd.createOption(helpOption.long, helpOption.description).helpGroup(helpOption.helpGroupHeading));
       } else if (helpOption.short && !removeShort) {
-        visibleOptions.push(cmd.createOption(helpOption.short, helpOption.description));
+        visibleOptions.push(cmd.createOption(helpOption.short, helpOption.description).helpGroup(helpOption.helpGroupHeading));
       }
     }
     if (this.sortOptions) {
@@ -9100,14 +18055,14 @@ ${itemIndentStr}`);
   }
 }
 
-// node_modules/commander/lib/option.js
+// ../../plugins/vocaloid-cli/node_modules/commander/lib/option.js
 class Option {
   constructor(flags, description) {
     this.flags = flags;
     this.description = description || "";
     this.required = flags.includes("<");
     this.optional = flags.includes("[");
-    this.variadic = /\w\.\.\.[>\]]$/.test(flags);
+    this.variadic = /\p{ID_Continue}\.\.\.[>\]]$/u.test(flags);
     this.mandatory = false;
     const optionFlags = splitOptionFlags(flags);
     this.short = optionFlags.shortFlag;
@@ -9278,7 +18233,7 @@ function splitOptionFlags(flags) {
   return { shortFlag, longFlag };
 }
 
-// node_modules/commander/lib/suggestSimilar.js
+// ../../plugins/vocaloid-cli/node_modules/commander/lib/suggestSimilar.js
 var maxDistance = 3;
 function editDistance(a, b) {
   if (Math.abs(a.length - b.length) > maxDistance)
@@ -9348,7 +18303,7 @@ function suggestSimilar(word, candidates) {
   return "";
 }
 
-// node_modules/commander/lib/command.js
+// ../../plugins/vocaloid-cli/node_modules/commander/lib/command.js
 class Command extends EventEmitter {
   constructor(name) {
     super();
@@ -9779,7 +18734,7 @@ Expecting one of '${allowedValues.join("', '")}'`);
   getOptionValueSourceWithGlobals(key) {
     let source;
     this._getCommandAndAncestors().forEach((cmd) => {
-      if (cmd.getOptionValueSource(key) !== undefined) {
+      if (Object.hasOwn(cmd._optionValueSources, key)) {
         source = cmd.getOptionValueSource(key);
       }
     });
@@ -10195,7 +19150,7 @@ Expecting one of '${allowedValues.join("', '")}'`);
       return arg.length > 1 && arg[0] === "-";
     }
     const negativeNumberArg = (arg) => {
-      if (!/^-(\d+|\d*\.\d+)(e[+-]?\d+)?$/.test(arg))
+      if (!/^-(\d+|\d*\.\d+)([eE][+-]?\d+)?$/.test(arg))
         return false;
       return !this._getCommandAndAncestors().some((cmd) => cmd.options.map((opt) => opt.short).some((short) => /^-\d$/.test(short)));
     };
@@ -10662,16 +19617,16 @@ function incrementNodeInspectorPort(args) {
     let debugHost = "127.0.0.1";
     let debugPort = "9229";
     let match;
-    if ((match = arg.match(/^(--inspect(-brk)?)$/)) !== null) {
+    if ((match = arg.match(/^(--inspect(-brk|-wait)?)$/)) !== null) {
       debugOption = match[1];
-    } else if ((match = arg.match(/^(--inspect(-brk|-port)?)=([^:]+)$/)) !== null) {
+    } else if ((match = arg.match(/^(--inspect(-brk|-port|-wait)?)=(\[[^\]]+\]|[^:]+)$/)) !== null) {
       debugOption = match[1];
       if (/^\d+$/.test(match[3])) {
         debugPort = match[3];
       } else {
         debugHost = match[3];
       }
-    } else if ((match = arg.match(/^(--inspect(-brk|-port)?)=([^:]+):(\d+)$/)) !== null) {
+    } else if ((match = arg.match(/^(--inspect(-brk|-port|-wait)?)=(\[[^\]]+\]|[^:]+):(\d+)$/)) !== null) {
       debugOption = match[1];
       debugHost = match[3];
       debugPort = match[4];
@@ -10690,31 +19645,47 @@ function useColor() {
   return;
 }
 
-// node_modules/commander/index.js
+// ../../plugins/vocaloid-cli/node_modules/commander/index.js
 var program = new Command;
 // package.json
 var package_default = {
-  name: "@jibaru/vocaloid-cli",
+  name: "@zhxs502/vocaloid-cli",
   version: "0.1.0",
-  description: "Agent-first CLI to compose VOCALOID-style songs and render them headlessly (OpenUtau/DiffSinger), with VOCALOID project export.",
+  description: "Fork of @jibaru/vocaloid-cli 0.1.0 with a DeepSeek Harness plugin bundle plus the agent-first CLI to compose VOCALOID-style songs and render them headlessly (OpenUtau/DiffSinger).",
   license: "MIT",
   author: "Ignacio Rueda (Jibaru)",
-  homepage: "https://github.com/Jibaru/vocaloid-cli",
+  contributors: [
+    "zhxs502"
+  ],
+  homepage: "https://github.com/zhxs502/vocaloid-cli#readme",
   repository: {
     type: "git",
-    url: "git+https://github.com/Jibaru/vocaloid-cli.git"
+    url: "git+https://github.com/zhxs502/vocaloid-cli.git"
   },
   type: "module",
   bin: {
     vocaloid: "./dist/cli.js"
   },
+  exports: {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
   files: [
     "dist",
     "skills",
-    "THIRD_PARTY_NOTICES.md"
+    "THIRD_PARTY_NOTICES.md",
+    "index.js",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
   ],
   engines: {
-    node: ">=20"
+    node: ">=20",
+    dsh: "^0.3.0-rc.2"
   },
   scripts: {
     build: "bun build src/cli.ts --target node --outfile dist/cli.js --banner '#!/usr/bin/env node' && chmod +x dist/cli.js",
@@ -10729,28 +19700,34 @@ var package_default = {
     "diffsinger",
     "cli",
     "agent",
-    "music"
+    "music",
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness"
   ],
-  dependencies: {
+  devDependencies: {
     "@tonejs/midi": "^2.0.28",
+    "@types/bun": "^1.4.3",
+    "@types/node": "^26.6.5",
     commander: "^15.0.0",
     "fast-xml-parser": "^5.11.2",
     fflate: "^0.8.3",
     tonal: "^6.5.0",
+    typescript: "^7.0.2",
     yaml: "^2.9.1",
     zod: "^4.6.6"
   },
-  devDependencies: {
-    "@types/bun": "^1.4.3",
-    "@types/node": "^26.6.5",
-    typescript: "^7.0.2"
-  },
   publishConfig: {
     access: "public"
+  },
+  dsh: {
+    bundle: {
+      patch: "./cordis.patch.yml"
+    }
   }
 };
 
-// node_modules/yaml/dist/index.js
+// ../../plugins/vocaloid-cli/node_modules/yaml/dist/index.js
 var composer = require_composer();
 var Document = require_Document();
 var Schema = require_Schema();
@@ -11795,2681 +20772,73 @@ function findStyle(id) {
   return STYLES.find((s) => s.id === id);
 }
 
-// node_modules/tonal/dist/index.d.mts
+// ../../plugins/vocaloid-cli/node_modules/tonal/dist/index.d.mts
 var exports_index_d = {};
 __export(exports_index_d, {
-  transpose: () => transpose,
-  tonicIntervalsTransposer: () => tonicIntervalsTransposer,
-  tokenizeNote: () => tokenizeNote,
-  tokenizeInterval: () => tokenizeInterval,
-  stepToLetter: () => stepToLetter,
-  note: () => note,
-  isNamed: () => isNamed,
-  interval: () => interval,
-  fillStr: () => fillStr4,
-  distance: () => distance,
-  deprecate: () => deprecate,
-  coordToNote: () => coordToNote,
-  coordToInterval: () => coordToInterval,
-  altToAcc: () => altToAcc,
-  accToAlt: () => accToAlt,
-  VoicingDictionary: () => exports_dist19,
-  Voicing: () => exports_dist20,
-  VoiceLeading: () => exports_dist18,
-  TimeSignature: () => exports_dist17,
-  ScaleType: () => exports_dist7,
-  Scale: () => exports_dist16,
-  RomanNumeral: () => exports_dist11,
+  VoicingDictionary: () => VoicingDictionary,
+  Voicing: () => Voicing,
+  VoiceLeading: () => VoiceLeading,
+  TimeSignature: () => TimeSignature,
+  Time: () => Time,
+  ScaleType: () => ScaleType,
+  Scale: () => Scale,
+  RomanNumeral: () => RomanNumeral,
   RhythmPattern: () => RhythmPattern,
-  Range: () => exports_dist15,
-  Progression: () => exports_dist14,
-  Pcset: () => exports_dist5,
-  Note: () => exports_dist10,
-  Mode: () => exports_dist13,
-  Midi: () => exports_dist9,
-  Key: () => exports_dist12,
-  Interval: () => Interval2,
+  Range: () => Range,
+  Progression: () => Progression,
+  Pcset: () => Pcset,
+  Pattern: () => Pattern,
+  Note: () => Note,
+  Mode: () => Mode,
+  Midi: () => Midi,
+  Key: () => Key,
+  Interval: () => Interval,
   DurationValue: () => DurationValue,
-  Core: () => exports_dist21,
+  Core: () => Core,
   Collection: () => Collection,
-  ChordType: () => exports_dist6,
-  Chord: () => exports_dist8,
-  Array: () => exports_dist4,
-  AbcNotation: () => exports_dist3
+  ChordType: () => ChordType,
+  Chord: () => Chord,
+  Chart: () => Chart,
+  Array: () => Array2,
+  AbcNotation: () => AbcNotation
 });
-
-// node_modules/@tonaljs/abc-notation/dist/index.mjs
-init_dist3();
-init_dist2();
-var exports_dist3 = {};
-__export(exports_dist3, {
-  transpose: () => transpose2,
-  tokenize: () => tokenize,
-  scientificToAbcNotation: () => scientificToAbcNotation,
-  distance: () => distance2,
-  default: () => abc_notation_default,
-  abcToScientificNotation: () => abcToScientificNotation
-});
-var fillStr3 = (character, times) => Array(times + 1).join(character);
-var REGEX3 = /^(_{1,}|=|\^{1,}|)([abcdefgABCDEFG])([,']*)$/;
-function tokenize(str) {
-  const m = REGEX3.exec(str);
-  if (!m)
-    return [
-      "",
-      "",
-      ""
-    ];
-  return [
-    m[1],
-    m[2],
-    m[3]
-  ];
-}
-function abcToScientificNotation(str) {
-  const [acc, letter, oct] = tokenize(str);
-  if (letter === "")
-    return "";
-  let o = 4;
-  for (let i = 0;i < oct.length; i++)
-    o += oct.charAt(i) === "," ? -1 : 1;
-  const a = acc[0] === "_" ? acc.replace(/_/g, "b") : acc[0] === "^" ? acc.replace(/\^/g, "#") : "";
-  return letter.charCodeAt(0) > 96 ? letter.toUpperCase() + a + (o + 1) : letter + a + o;
-}
-function scientificToAbcNotation(str) {
-  const n = note(str);
-  if (n.empty || !n.oct && n.oct !== 0)
-    return "";
-  const { letter, acc, oct } = n;
-  const a = acc[0] === "b" ? acc.replace(/b/g, "_") : acc.replace(/#/g, "^");
-  const l = oct > 4 ? letter.toLowerCase() : letter;
-  const o = oct === 5 ? "" : oct > 4 ? fillStr3("'", oct - 5) : fillStr3(",", 4 - oct);
-  return a + l + o;
-}
-function transpose2(note2, interval2) {
-  return scientificToAbcNotation(transpose(abcToScientificNotation(note2), interval2));
-}
-function distance2(from, to) {
-  return distance(abcToScientificNotation(from), abcToScientificNotation(to));
-}
-var abc_notation_default = {
-  abcToScientificNotation,
-  scientificToAbcNotation,
-  tokenize,
-  transpose: transpose2,
-  distance: distance2
-};
-
-// node_modules/@tonaljs/array/dist/index.mjs
-init_dist2();
-var exports_dist4 = {};
-__export(exports_dist4, {
-  sortedUniqNoteNames: () => sortedUniqNoteNames,
-  sortedNoteNames: () => sortedNoteNames,
-  shuffle: () => shuffle,
-  rotate: () => rotate,
-  range: () => range,
-  permutations: () => permutations,
-  compact: () => compact
-});
-function ascR(b, n) {
-  const a = [];
-  for (;n--; a[n] = n + b)
-    ;
-  return a;
-}
-function descR(b, n) {
-  const a = [];
-  for (;n--; a[n] = b - n)
-    ;
-  return a;
-}
-function range(from, to) {
-  return from < to ? ascR(from, to - from + 1) : descR(from, from - to + 1);
-}
-function rotate(times, arr) {
-  const len = arr.length;
-  const n = (times % len + len) % len;
-  return arr.slice(n, len).concat(arr.slice(0, n));
-}
-function compact(arr) {
-  return arr.filter((n) => n === 0 || n);
-}
-function sortedNoteNames(notes) {
-  return notes.map((n) => note(n)).filter((n) => !n.empty).sort((a, b) => a.height - b.height).map((n) => n.name);
-}
-function sortedUniqNoteNames(arr) {
-  return sortedNoteNames(arr).filter((n, i, a) => i === 0 || n !== a[i - 1]);
-}
-function shuffle(arr, rnd = Math.random) {
-  let i;
-  let t;
-  let m = arr.length;
-  while (m) {
-    i = Math.floor(rnd() * m--);
-    t = arr[m];
-    arr[m] = arr[i];
-    arr[i] = t;
-  }
-  return arr;
-}
-function permutations(arr) {
-  if (arr.length === 0)
-    return [[]];
-  return permutations(arr.slice(1)).reduce((acc, perm) => {
-    return acc.concat(arr.map((e, pos) => {
-      const newPerm = perm.slice();
-      newPerm.splice(pos, 0, arr[0]);
-      return newPerm;
-    }));
-  }, []);
-}
-
-// node_modules/@tonaljs/chord/dist/index.mjs
-var exports_dist8 = {};
-__export(exports_dist8, {
-  transpose: () => transpose3,
-  tokenize: () => tokenize2,
-  steps: () => steps,
-  reduced: () => reduced,
-  notes: () => notes2,
-  getChord: () => getChord,
-  get: () => get4,
-  extended: () => extended,
-  detect: () => detect,
-  degrees: () => degrees,
-  default: () => chord_default,
-  chordScales: () => chordScales,
-  chord: () => chord
-});
-
-// node_modules/@tonaljs/chord-type/dist/index.mjs
-var exports_dist6 = {};
-__export(exports_dist6, {
-  symbols: () => symbols,
-  removeAll: () => removeAll,
-  names: () => names,
-  keys: () => keys2,
-  get: () => get2,
-  entries: () => entries,
-  default: () => chord_type_default,
-  chordType: () => chordType,
-  all: () => all2,
-  addAlias: () => addAlias,
-  add: () => add
-});
-
-// node_modules/@tonaljs/pcset/dist/index.mjs
-init_dist3();
-init_dist();
-init_dist2();
-var exports_dist5 = {};
-__export(exports_dist5, {
-  pcset: () => pcset,
-  num: () => num,
-  notes: () => notes,
-  modes: () => modes,
-  isSupersetOf: () => isSupersetOf,
-  isSubsetOf: () => isSubsetOf,
-  isNoteIncludedIn: () => isNoteIncludedIn,
-  isEqual: () => isEqual,
-  isChroma: () => isChroma,
-  intervals: () => intervals,
-  includes: () => includes,
-  get: () => get,
-  filter: () => filter,
-  default: () => pcset_default,
-  chromas: () => chromas,
-  chroma: () => chroma,
-  EmptyPcset: () => EmptyPcset
-});
-var import_collection = __toESM(require_dist2(), 1);
-var EmptyPcset = {
-  empty: true,
-  name: "",
-  setNum: 0,
-  chroma: "000000000000",
-  normalized: "000000000000",
-  intervals: []
-};
-var setNumToChroma = (num) => Number(num).toString(2).padStart(12, "0");
-var chromaToNumber = (chroma) => parseInt(chroma, 2);
-var REGEX4 = /^[01]{12}$/;
-function isChroma(set) {
-  return REGEX4.test(set);
-}
-var isPcsetNum = (set) => typeof set === "number" && set >= 0 && set <= 4095;
-var isPcset = (set) => set && isChroma(set.chroma);
-var cache3 = { [EmptyPcset.chroma]: EmptyPcset };
-function get(src) {
-  const chroma = isChroma(src) ? src : isPcsetNum(src) ? setNumToChroma(src) : Array.isArray(src) ? listToChroma(src) : isPcset(src) ? src.chroma : EmptyPcset.chroma;
-  return cache3[chroma] = cache3[chroma] || chromaToPcset(chroma);
-}
-var pcset = get;
-var chroma = (set) => get(set).chroma;
-var intervals = (set) => get(set).intervals;
-var num = (set) => get(set).setNum;
-var IVLS = [
-  "1P",
-  "2m",
-  "2M",
-  "3m",
-  "3M",
-  "4P",
-  "5d",
-  "5P",
-  "6m",
-  "6M",
-  "7m",
-  "7M"
-];
-function chromaToIntervals(chroma2) {
-  const intervals2 = [];
-  for (let i = 0;i < 12; i++)
-    if (chroma2.charAt(i) === "1")
-      intervals2.push(IVLS[i]);
-  return intervals2;
-}
-function notes(set) {
-  return get(set).intervals.map((ivl) => transpose("C", ivl));
-}
-function chromas() {
-  return import_collection.range(2048, 4095).map(setNumToChroma);
-}
-function modes(set, normalize = true) {
-  const binary = get(set).chroma.split("");
-  return import_collection.compact(binary.map((_, i) => {
-    const r = import_collection.rotate(i, binary);
-    return normalize && r[0] === "0" ? null : r.join("");
-  }));
-}
-function isEqual(s1, s2) {
-  return get(s1).setNum === get(s2).setNum;
-}
-function isSubsetOf(set) {
-  const s = get(set).setNum;
-  return (notes2) => {
-    const o = get(notes2).setNum;
-    return s && s !== o && (o & s) === o;
-  };
-}
-function isSupersetOf(set) {
-  const s = get(set).setNum;
-  return (notes2) => {
-    const o = get(notes2).setNum;
-    return s && s !== o && (o | s) === o;
-  };
-}
-function isNoteIncludedIn(set) {
-  const s = get(set);
-  return (noteName) => {
-    const n = note(noteName);
-    return s && !n.empty && s.chroma.charAt(n.chroma) === "1";
-  };
-}
-var includes = isNoteIncludedIn;
-function filter(set) {
-  const isIncluded = isNoteIncludedIn(set);
-  return (notes2) => {
-    return notes2.filter(isIncluded);
-  };
-}
-var pcset_default = {
-  get,
-  chroma,
-  num,
-  intervals,
-  chromas,
-  isSupersetOf,
-  isSubsetOf,
-  isNoteIncludedIn,
-  isEqual,
-  filter,
-  modes,
-  notes,
-  pcset
-};
-function rotateChroma(v) {
-  return (v << 1 | v >>> 11) & 4095;
-}
-function chromaToPcset(chroma2) {
-  const setNum = chromaToNumber(chroma2);
-  if (setNum === 0)
-    return EmptyPcset;
-  let normalizedNum = Infinity;
-  let r = setNum;
-  for (let i = 0;i < 12; i++) {
-    if (r >= 2048 && r < normalizedNum)
-      normalizedNum = r;
-    r = rotateChroma(r);
-  }
-  return {
-    empty: false,
-    name: "",
-    setNum,
-    chroma: chroma2,
-    normalized: setNumToChroma(normalizedNum),
-    intervals: chromaToIntervals(chroma2)
-  };
-}
-function listToChroma(set) {
-  if (set.length === 0)
-    return EmptyPcset.chroma;
-  let pitch3;
-  const binary = [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-  ];
-  for (let i = 0;i < set.length; i++) {
-    pitch3 = note(set[i]);
-    if (pitch3.empty)
-      pitch3 = interval(set[i]);
-    if (!pitch3.empty)
-      binary[pitch3.chroma] = 1;
-  }
-  return binary.join("");
-}
-
-// node_modules/@tonaljs/chord-type/dist/index.mjs
-var CHORDS = [
-  [
-    "1P 3M 5P",
-    "major",
-    "M ^  maj"
-  ],
-  [
-    "1P 3M 5P 7M",
-    "major seventh",
-    "maj7 Δ ma7 M7 Maj7 ^7"
-  ],
-  [
-    "1P 3M 5P 7M 9M",
-    "major ninth",
-    "maj9 Δ9 ^9"
-  ],
-  [
-    "1P 3M 5P 7M 9M 11P",
-    "major eleventh",
-    "maj11 Maj11 M11 Δ11 ^11"
-  ],
-  [
-    "1P 3M 5P 7M 9M 13M",
-    "major thirteenth",
-    "maj13 Maj13 ^13"
-  ],
-  [
-    "1P 3M 5P 6M",
-    "sixth",
-    "6 add6 add13 M6"
-  ],
-  [
-    "1P 3M 5P 6M 9M",
-    "sixth added ninth",
-    "6add9 6/9 69 M69"
-  ],
-  [
-    "1P 3M 6m 7M",
-    "major seventh flat sixth",
-    "M7b6 ^7b6"
-  ],
-  [
-    "1P 3M 5P 7M 11A",
-    "major seventh sharp eleventh",
-    "maj#4 Δ#4 Δ#11 M7#11 ^7#11 maj7#11"
-  ],
-  [
-    "1P 3m 5P",
-    "minor",
-    "m min -"
-  ],
-  [
-    "1P 3m 5P 7m",
-    "minor seventh",
-    "m7 min7 mi7 -7"
-  ],
-  [
-    "1P 3m 5P 7M",
-    "minor/major seventh",
-    "m/ma7 m/maj7 mM7 mMaj7 m/M7 -Δ7 mΔ -^7 -maj7"
-  ],
-  [
-    "1P 3m 5P 6M",
-    "minor sixth",
-    "m6 -6"
-  ],
-  [
-    "1P 3m 5P 7m 9M",
-    "minor ninth",
-    "m9 -9"
-  ],
-  [
-    "1P 3m 5P 7M 9M",
-    "minor/major ninth",
-    "mM9 mMaj9 -^9"
-  ],
-  [
-    "1P 3m 5P 7m 9M 11P",
-    "minor eleventh",
-    "m11 -11"
-  ],
-  [
-    "1P 3m 5P 7m 9M 13M",
-    "minor thirteenth",
-    "m13 -13"
-  ],
-  [
-    "1P 3m 5d",
-    "diminished",
-    "dim ° o"
-  ],
-  [
-    "1P 3m 5d 7d",
-    "diminished seventh",
-    "dim7 °7 o7"
-  ],
-  [
-    "1P 3m 5d 7m",
-    "half-diminished",
-    "m7b5 ø -7b5 h7 h"
-  ],
-  [
-    "1P 3M 5P 7m",
-    "dominant seventh",
-    "7 dom"
-  ],
-  [
-    "1P 3M 5P 7m 9M",
-    "dominant ninth",
-    "9"
-  ],
-  [
-    "1P 3M 5P 7m 9M 13M",
-    "dominant thirteenth",
-    "13"
-  ],
-  [
-    "1P 3M 5P 7m 11A",
-    "lydian dominant seventh",
-    "7#11 7#4"
-  ],
-  [
-    "1P 3M 5P 7m 9m",
-    "dominant flat ninth",
-    "7b9"
-  ],
-  [
-    "1P 3M 5P 7m 9A",
-    "dominant sharp ninth",
-    "7#9"
-  ],
-  [
-    "1P 3M 7m 9m",
-    "altered",
-    "alt7"
-  ],
-  [
-    "1P 4P 5P",
-    "suspended fourth",
-    "sus4 sus"
-  ],
-  [
-    "1P 2M 5P",
-    "suspended second",
-    "sus2"
-  ],
-  [
-    "1P 4P 5P 7m",
-    "suspended fourth seventh",
-    "7sus4 7sus"
-  ],
-  [
-    "1P 5P 7m 9M 11P",
-    "eleventh",
-    "11"
-  ],
-  [
-    "1P 4P 5P 7m 9m",
-    "suspended fourth flat ninth",
-    "b9sus phryg 7b9sus 7b9sus4"
-  ],
-  [
-    "1P 5P",
-    "fifth",
-    "5"
-  ],
-  [
-    "1P 3M 5A",
-    "augmented",
-    "aug + +5 ^#5"
-  ],
-  [
-    "1P 3m 5A",
-    "minor augmented",
-    "m#5 -#5 m+"
-  ],
-  [
-    "1P 3M 5A 7M",
-    "augmented seventh",
-    "maj7#5 maj7+5 +maj7 ^7#5"
-  ],
-  [
-    "1P 3M 5P 7M 9M 11A",
-    "major sharp eleventh (lydian)",
-    "maj9#11 Δ9#11 ^9#11"
-  ],
-  [
-    "1P 2M 4P 5P",
-    "",
-    "sus24 sus4add9"
-  ],
-  [
-    "1P 3M 5A 7M 9M",
-    "",
-    "maj9#5 Maj9#5"
-  ],
-  [
-    "1P 3M 5A 7m",
-    "seventh augmented fifth",
-    "7#5 +7 7+ 7aug aug7"
-  ],
-  [
-    "1P 3M 5A 7m 9A",
-    "",
-    "7#5#9 7#9#5 7alt"
-  ],
-  [
-    "1P 3M 5A 7m 9M",
-    "",
-    "9#5 9+"
-  ],
-  [
-    "1P 3M 5A 7m 9M 11A",
-    "",
-    "9#5#11"
-  ],
-  [
-    "1P 3M 5A 7m 9m",
-    "",
-    "7#5b9 7b9#5"
-  ],
-  [
-    "1P 3M 5A 7m 9m 11A",
-    "",
-    "7#5b9#11"
-  ],
-  [
-    "1P 3M 5A 9A",
-    "",
-    "+add#9"
-  ],
-  [
-    "1P 3M 5A 9M",
-    "",
-    "M#5add9 +add9"
-  ],
-  [
-    "1P 3M 5P 6M 11A",
-    "",
-    "M6#11 M6b5 6#11 6b5"
-  ],
-  [
-    "1P 3M 5P 6M 7M 9M",
-    "",
-    "M7add13"
-  ],
-  [
-    "1P 3M 5P 6M 9M 11A",
-    "",
-    "69#11"
-  ],
-  [
-    "1P 3m 5P 6M 9M",
-    "",
-    "m69 -69"
-  ],
-  [
-    "1P 3M 5P 6m 7m",
-    "",
-    "7b6"
-  ],
-  [
-    "1P 3M 5P 7M 9A 11A",
-    "",
-    "maj7#9#11"
-  ],
-  [
-    "1P 3M 5P 7M 9M 11A 13M",
-    "",
-    "M13#11 maj13#11 M13+4 M13#4"
-  ],
-  [
-    "1P 3M 5P 7M 9m",
-    "",
-    "M7b9"
-  ],
-  [
-    "1P 3M 5P 7m 11A 13m",
-    "",
-    "7#11b13 7b5b13"
-  ],
-  [
-    "1P 3M 5P 7m 13M",
-    "",
-    "7add6 67 7add13"
-  ],
-  [
-    "1P 3M 5P 7m 9A 11A",
-    "",
-    "7#9#11 7b5#9 7#9b5"
-  ],
-  [
-    "1P 3M 5P 7m 9A 11A 13M",
-    "",
-    "13#9#11"
-  ],
-  [
-    "1P 3M 5P 7m 9A 11A 13m",
-    "",
-    "7#9#11b13"
-  ],
-  [
-    "1P 3M 5P 7m 9A 13M",
-    "",
-    "13#9"
-  ],
-  [
-    "1P 3M 5P 7m 9A 13m",
-    "",
-    "7#9b13"
-  ],
-  [
-    "1P 3M 5P 7m 9M 11A",
-    "",
-    "9#11 9+4 9#4"
-  ],
-  [
-    "1P 3M 5P 7m 9M 11A 13M",
-    "",
-    "13#11 13+4 13#4"
-  ],
-  [
-    "1P 3M 5P 7m 9M 11A 13m",
-    "",
-    "9#11b13 9b5b13"
-  ],
-  [
-    "1P 3M 5P 7m 9m 11A",
-    "",
-    "7b9#11 7b5b9 7b9b5"
-  ],
-  [
-    "1P 3M 5P 7m 9m 11A 13M",
-    "",
-    "13b9#11"
-  ],
-  [
-    "1P 3M 5P 7m 9m 11A 13m",
-    "",
-    "7b9b13#11 7b9#11b13 7b5b9b13"
-  ],
-  [
-    "1P 3M 5P 7m 9m 13M",
-    "",
-    "13b9"
-  ],
-  [
-    "1P 3M 5P 7m 9m 13m",
-    "",
-    "7b9b13"
-  ],
-  [
-    "1P 3M 5P 7m 9m 9A",
-    "",
-    "7b9#9"
-  ],
-  [
-    "1P 3M 5P 9M",
-    "",
-    "Madd9 2 add9 add2"
-  ],
-  [
-    "1P 3M 5P 9m",
-    "",
-    "Maddb9"
-  ],
-  [
-    "1P 3M 5d",
-    "",
-    "Mb5"
-  ],
-  [
-    "1P 3M 5d 6M 7m 9M",
-    "",
-    "13b5"
-  ],
-  [
-    "1P 3M 5d 7M",
-    "",
-    "M7b5"
-  ],
-  [
-    "1P 3M 5d 7M 9M",
-    "",
-    "M9b5"
-  ],
-  [
-    "1P 3M 5d 7m",
-    "",
-    "7b5"
-  ],
-  [
-    "1P 3M 5d 7m 9M",
-    "",
-    "9b5"
-  ],
-  [
-    "1P 3M 7m",
-    "",
-    "7no5"
-  ],
-  [
-    "1P 3M 7m 13m",
-    "",
-    "7b13"
-  ],
-  [
-    "1P 3M 7m 9M",
-    "",
-    "9no5"
-  ],
-  [
-    "1P 3M 7m 9M 13M",
-    "",
-    "13no5"
-  ],
-  [
-    "1P 3M 7m 9M 13m",
-    "",
-    "9b13"
-  ],
-  [
-    "1P 3m 4P 5P",
-    "",
-    "madd4"
-  ],
-  [
-    "1P 3m 5P 6m 7M",
-    "",
-    "mMaj7b6"
-  ],
-  [
-    "1P 3m 5P 6m 7M 9M",
-    "",
-    "mMaj9b6"
-  ],
-  [
-    "1P 3m 5P 7m 11P",
-    "",
-    "m7add11 m7add4"
-  ],
-  [
-    "1P 3m 5P 9M",
-    "",
-    "madd9"
-  ],
-  [
-    "1P 3m 5d 6M 7M",
-    "",
-    "o7M7"
-  ],
-  [
-    "1P 3m 5d 7M",
-    "",
-    "oM7"
-  ],
-  [
-    "1P 3m 6m 7M",
-    "",
-    "mb6M7"
-  ],
-  [
-    "1P 3m 6m 7m",
-    "",
-    "m7#5"
-  ],
-  [
-    "1P 3m 6m 7m 9M",
-    "",
-    "m9#5"
-  ],
-  [
-    "1P 3m 5A 7m 9M 11P",
-    "",
-    "m11A"
-  ],
-  [
-    "1P 3m 6m 9m",
-    "",
-    "mb6b9"
-  ],
-  [
-    "1P 2M 3m 5d 7m",
-    "",
-    "m9b5"
-  ],
-  [
-    "1P 4P 5A 7M",
-    "",
-    "M7#5sus4"
-  ],
-  [
-    "1P 4P 5A 7M 9M",
-    "",
-    "M9#5sus4"
-  ],
-  [
-    "1P 4P 5A 7m",
-    "",
-    "7#5sus4"
-  ],
-  [
-    "1P 4P 5P 7M",
-    "",
-    "M7sus4"
-  ],
-  [
-    "1P 4P 5P 7M 9M",
-    "",
-    "M9sus4"
-  ],
-  [
-    "1P 4P 5P 7m 9M",
-    "",
-    "9sus4 9sus"
-  ],
-  [
-    "1P 4P 5P 7m 9M 13M",
-    "",
-    "13sus4 13sus"
-  ],
-  [
-    "1P 4P 5P 7m 9m 13m",
-    "",
-    "7sus4b9b13 7b9b13sus4"
-  ],
-  [
-    "1P 4P 7m 10m",
-    "",
-    "4 quartal"
-  ],
-  [
-    "1P 5P 7m 9m 11P",
-    "",
-    "11b9"
-  ]
-];
-var NoChordType = {
-  ...EmptyPcset,
-  name: "",
-  quality: "Unknown",
-  intervals: [],
-  aliases: []
-};
-var dictionary = [];
-var index = Object.create(null);
-function get2(type) {
-  return index[type] || NoChordType;
-}
-var chordType = get2;
-function names() {
-  return dictionary.map((chord) => chord.name).filter((x) => x);
-}
-function symbols() {
-  return dictionary.map((chord) => chord.aliases[0]).filter((x) => x);
-}
-function keys2() {
-  return Object.keys(index);
-}
-function all2() {
-  return dictionary.slice();
-}
-var entries = all2;
-function removeAll() {
-  dictionary = [];
-  index = Object.create(null);
-}
-function add(intervals2, aliases, fullName) {
-  const quality = getQuality(intervals2);
-  const chord = {
-    ...get(intervals2),
-    name: fullName || "",
-    quality,
-    intervals: intervals2,
-    aliases
-  };
-  dictionary.push(chord);
-  if (chord.name)
-    index[chord.name] = chord;
-  index[chord.setNum] = chord;
-  index[chord.chroma] = chord;
-  chord.aliases.forEach((alias) => addAlias(chord, alias));
-}
-function addAlias(chord, alias) {
-  index[alias] = chord;
-}
-function getQuality(intervals2) {
-  const has = (interval2) => intervals2.indexOf(interval2) !== -1;
-  return has("5A") ? "Augmented" : has("3M") ? "Major" : has("5d") ? "Diminished" : has("3m") ? "Minor" : "Unknown";
-}
-CHORDS.forEach(([ivls, fullName, names2]) => add(ivls.split(" "), names2.split(" "), fullName));
-dictionary.sort((a, b) => a.setNum - b.setNum);
-var chord_type_default = {
-  names,
-  symbols,
-  get: get2,
-  all: all2,
-  add,
-  removeAll,
-  keys: keys2,
-  entries,
-  chordType
-};
-
-// node_modules/@tonaljs/chord-detect/dist/index.mjs
-init_dist2();
-var namedSet = (notes2) => {
-  const pcToName = notes2.reduce((record, n) => {
-    const chroma2 = note(n).chroma;
-    if (chroma2 !== undefined)
-      record[chroma2] = record[chroma2] || note(n).name;
-    return record;
-  }, {});
-  return (chroma2) => pcToName[chroma2];
-};
-function detect(source, options = {}) {
-  const notes2 = source.map((n) => note(n).pc).filter((x) => x);
-  if (note.length === 0)
-    return [];
-  return findMatches(notes2, 1, options).filter((chord) => chord.weight).sort((a, b) => b.weight - a.weight).map((chord) => chord.name);
-}
-var BITMASK = {
-  anyThirds: 384,
-  perfectFifth: 16,
-  nonPerfectFifths: 40,
-  anySeventh: 3
-};
-var testChromaNumber = (bitmask) => (chromaNumber) => Boolean(chromaNumber & bitmask);
-var hasAnyThird = testChromaNumber(BITMASK.anyThirds);
-var hasPerfectFifth = testChromaNumber(BITMASK.perfectFifth);
-var hasAnySeventh = testChromaNumber(BITMASK.anySeventh);
-var hasNonPerfectFifth = testChromaNumber(BITMASK.nonPerfectFifths);
-function hasAnyThirdAndPerfectFifthAndAnySeventh(chordType2) {
-  const chromaNumber = parseInt(chordType2.chroma, 2);
-  return hasAnyThird(chromaNumber) && hasPerfectFifth(chromaNumber) && hasAnySeventh(chromaNumber);
-}
-function withPerfectFifth(chroma2) {
-  const chromaNumber = parseInt(chroma2, 2);
-  return hasNonPerfectFifth(chromaNumber) ? chroma2 : (chromaNumber | 16).toString(2);
-}
-function findMatches(notes2, weight, options) {
-  const tonic = notes2[0];
-  const tonicChroma = note(tonic).chroma;
-  const noteName = namedSet(notes2);
-  const allModes = modes(notes2, false);
-  const found = [];
-  allModes.forEach((mode, index2) => {
-    const modeWithPerfectFifth = options.assumePerfectFifth && withPerfectFifth(mode);
-    all2().filter((chordType2) => {
-      if (options.assumePerfectFifth && hasAnyThirdAndPerfectFifthAndAnySeventh(chordType2))
-        return chordType2.chroma === modeWithPerfectFifth;
-      return chordType2.chroma === mode;
-    }).forEach((chordType2) => {
-      const chordName = chordType2.aliases[0];
-      const baseNote = noteName(index2);
-      if (index2 !== tonicChroma)
-        found.push({
-          weight: 0.5 * weight,
-          name: `${baseNote}${chordName}/${tonic}`
-        });
-      else
-        found.push({
-          weight: 1 * weight,
-          name: `${baseNote}${chordName}`
-        });
-    });
-  });
-  return found;
-}
-
-// node_modules/@tonaljs/chord/dist/index.mjs
-var import_interval = __toESM(require_dist3(), 1);
-init_dist3();
-init_dist2();
-
-// node_modules/@tonaljs/scale-type/dist/index.mjs
-var exports_dist7 = {};
-__export(exports_dist7, {
-  scaleType: () => scaleType,
-  removeAll: () => removeAll2,
-  names: () => names2,
-  keys: () => keys3,
-  get: () => get3,
-  entries: () => entries2,
-  default: () => scale_type_default,
-  all: () => all3,
-  addAlias: () => addAlias2,
-  add: () => add2,
-  NoScaleType: () => NoScaleType
-});
-var SCALES = [
-  [
-    "1P 2M 3M 5P 6M",
-    "major pentatonic",
-    "pentatonic"
-  ],
-  [
-    "1P 2M 3M 4P 5P 6M 7M",
-    "major",
-    "ionian"
-  ],
-  [
-    "1P 2M 3m 4P 5P 6m 7m",
-    "minor",
-    "aeolian"
-  ],
-  ["1P 2M 3m 3M 5P 6M", "major blues"],
-  [
-    "1P 3m 4P 5d 5P 7m",
-    "minor blues",
-    "blues"
-  ],
-  ["1P 2M 3m 4P 5P 6M 7M", "melodic minor"],
-  ["1P 2M 3m 4P 5P 6m 7M", "harmonic minor"],
-  ["1P 2M 3M 4P 5P 6M 7m 7M", "bebop"],
-  [
-    "1P 2M 3m 4P 5d 6m 6M 7M",
-    "diminished",
-    "whole-half diminished"
-  ],
-  ["1P 2M 3m 4P 5P 6M 7m", "dorian"],
-  ["1P 2M 3M 4A 5P 6M 7M", "lydian"],
-  [
-    "1P 2M 3M 4P 5P 6M 7m",
-    "mixolydian",
-    "dominant"
-  ],
-  ["1P 2m 3m 4P 5P 6m 7m", "phrygian"],
-  ["1P 2m 3m 4P 5d 6m 7m", "locrian"],
-  ["1P 3M 4P 5P 7M", "ionian pentatonic"],
-  [
-    "1P 3M 4P 5P 7m",
-    "mixolydian pentatonic",
-    "indian"
-  ],
-  ["1P 2M 4P 5P 6M", "ritusen"],
-  ["1P 2M 4P 5P 7m", "egyptian"],
-  ["1P 3M 4P 5d 7m", "neapolitan major pentatonic"],
-  ["1P 3m 4P 5P 6m", "vietnamese 1"],
-  ["1P 2m 3m 5P 6m", "pelog"],
-  ["1P 2m 4P 5P 6m", "kumoijoshi"],
-  ["1P 2M 3m 5P 6m", "hirajoshi"],
-  ["1P 2m 4P 5d 7m", "iwato"],
-  ["1P 2m 4P 5P 7m", "in-sen"],
-  [
-    "1P 3M 4A 5P 7M",
-    "lydian pentatonic",
-    "chinese"
-  ],
-  ["1P 3m 4P 6m 7m", "malkos raga"],
-  [
-    "1P 3m 4P 5d 7m",
-    "locrian pentatonic",
-    "minor seven flat five pentatonic"
-  ],
-  [
-    "1P 3m 4P 5P 7m",
-    "minor pentatonic",
-    "vietnamese 2"
-  ],
-  ["1P 3m 4P 5P 6M", "minor six pentatonic"],
-  [
-    "1P 2M 3m 5P 6M",
-    "flat three pentatonic",
-    "kumoi"
-  ],
-  ["1P 2M 3M 5P 6m", "flat six pentatonic"],
-  ["1P 2m 3M 5P 6M", "scriabin"],
-  ["1P 3M 5d 6m 7m", "whole tone pentatonic"],
-  ["1P 3M 4A 5A 7M", "lydian #5p pentatonic"],
-  ["1P 3M 4A 5P 7m", "lydian dominant pentatonic"],
-  ["1P 3m 4P 5P 7M", "minor #7m pentatonic"],
-  ["1P 3m 4d 5d 7m", "super locrian pentatonic"],
-  ["1P 2M 3m 4P 5P 7M", "minor hexatonic"],
-  ["1P 2A 3M 5P 5A 7M", "augmented"],
-  ["1P 2M 4P 5P 6M 7m", "piongio"],
-  ["1P 2m 3M 4A 6M 7m", "prometheus neapolitan"],
-  ["1P 2M 3M 4A 6M 7m", "prometheus"],
-  ["1P 2m 3M 5d 6m 7m", "mystery #1"],
-  ["1P 2m 3M 4P 5A 6M", "six tone symmetric"],
-  [
-    "1P 2M 3M 4A 5A 6A",
-    "whole tone",
-    "messiaen's mode #1"
-  ],
-  ["1P 2m 4P 4A 5P 7M", "messiaen's mode #5"],
-  [
-    "1P 2M 3M 4P 5d 6m 7m",
-    "locrian major",
-    "arabian"
-  ],
-  ["1P 2m 3M 4A 5P 6m 7M", "double harmonic lydian"],
-  [
-    "1P 2m 2A 3M 4A 6m 7m",
-    "altered",
-    "super locrian",
-    "diminished whole tone",
-    "pomeroy"
-  ],
-  [
-    "1P 2M 3m 4P 5d 6m 7m",
-    "locrian #2",
-    "half-diminished",
-    "aeolian b5"
-  ],
-  [
-    "1P 2M 3M 4P 5P 6m 7m",
-    "mixolydian b6",
-    "melodic minor fifth mode",
-    "hindu"
-  ],
-  [
-    "1P 2M 3M 4A 5P 6M 7m",
-    "lydian dominant",
-    "lydian b7",
-    "overtone"
-  ],
-  ["1P 2M 3M 4A 5A 6M 7M", "lydian augmented"],
-  [
-    "1P 2m 3m 4P 5P 6M 7m",
-    "dorian b2",
-    "phrygian #6",
-    "melodic minor second mode"
-  ],
-  [
-    "1P 2m 3m 4d 5d 6m 7d",
-    "ultralocrian",
-    "superlocrian bb7",
-    "superlocrian diminished"
-  ],
-  [
-    "1P 2m 3m 4P 5d 6M 7m",
-    "locrian 6",
-    "locrian natural 6",
-    "locrian sharp 6"
-  ],
-  ["1P 2A 3M 4P 5P 5A 7M", "augmented heptatonic"],
-  [
-    "1P 2M 3m 4A 5P 6M 7m",
-    "dorian #4",
-    "ukrainian dorian",
-    "romanian minor",
-    "altered dorian"
-  ],
-  ["1P 2M 3m 4A 5P 6M 7M", "lydian diminished"],
-  ["1P 2M 3M 4A 5A 7m 7M", "leading whole tone"],
-  ["1P 2M 3M 4A 5P 6m 7m", "lydian minor"],
-  [
-    "1P 2m 3M 4P 5P 6m 7m",
-    "phrygian dominant",
-    "spanish",
-    "phrygian major"
-  ],
-  ["1P 2m 3m 4P 5P 6m 7M", "balinese"],
-  ["1P 2m 3m 4P 5P 6M 7M", "neapolitan major"],
-  ["1P 2M 3M 4P 5P 6m 7M", "harmonic major"],
-  [
-    "1P 2m 3M 4P 5P 6m 7M",
-    "double harmonic major",
-    "gypsy"
-  ],
-  ["1P 2M 3m 4A 5P 6m 7M", "hungarian minor"],
-  ["1P 2A 3M 4A 5P 6M 7m", "hungarian major"],
-  ["1P 2m 3M 4P 5d 6M 7m", "oriental"],
-  ["1P 2m 3m 3M 4A 5P 7m", "flamenco"],
-  ["1P 2m 3m 4A 5P 6m 7M", "todi raga"],
-  ["1P 2m 3M 4P 5d 6m 7M", "persian"],
-  ["1P 2m 3M 5d 6m 7m 7M", "enigmatic"],
-  [
-    "1P 2M 3M 4P 5A 6M 7M",
-    "major augmented",
-    "major #5",
-    "ionian augmented",
-    "ionian #5"
-  ],
-  ["1P 2A 3M 4A 5P 6M 7M", "lydian #9"],
-  ["1P 2m 2M 4P 4A 5P 6m 7M", "messiaen's mode #4"],
-  ["1P 2m 3M 4P 4A 5P 6m 7M", "purvi raga"],
-  ["1P 2m 3m 3M 4P 5P 6m 7m", "spanish heptatonic"],
-  ["1P 2M 3m 3M 4P 5P 6M 7m", "bebop minor"],
-  ["1P 2M 3M 4P 5P 5A 6M 7M", "bebop major"],
-  ["1P 2m 3m 4P 5d 5P 6m 7m", "bebop locrian"],
-  ["1P 2M 3m 4P 5P 6m 7m 7M", "minor bebop"],
-  ["1P 2M 3M 4P 5d 5P 6M 7M", "ichikosucho"],
-  ["1P 2M 3m 4P 5P 6m 6M 7M", "minor six diminished"],
-  [
-    "1P 2m 3m 3M 4A 5P 6M 7m",
-    "half-whole diminished",
-    "dominant diminished",
-    "messiaen's mode #2"
-  ],
-  ["1P 3m 3M 4P 5P 6M 7m 7M", "kafi raga"],
-  ["1P 2M 3M 4P 4A 5A 6A 7M", "messiaen's mode #6"],
-  ["1P 2M 3m 3M 4P 5d 5P 6M 7m", "composite blues"],
-  ["1P 2M 3m 3M 4A 5P 6m 7m 7M", "messiaen's mode #3"],
-  ["1P 2m 2M 3m 4P 4A 5P 6m 6M 7M", "messiaen's mode #7"],
-  ["1P 2m 2M 3m 3M 4P 5d 5P 6m 6M 7m 7M", "chromatic"]
-];
-var NoScaleType = {
-  ...EmptyPcset,
-  intervals: [],
-  aliases: []
-};
-var dictionary2 = [];
-var index2 = Object.create(null);
-function names2() {
-  return dictionary2.map((scale) => scale.name);
-}
-function get3(type) {
-  return index2[type] || NoScaleType;
-}
-var scaleType = get3;
-function all3() {
-  return dictionary2.slice();
-}
-var entries2 = all3;
-function keys3() {
-  return Object.keys(index2);
-}
-function removeAll2() {
-  dictionary2 = [];
-  index2 = Object.create(null);
-}
-function add2(intervals2, name, aliases = []) {
-  const scale = {
-    ...get(intervals2),
-    name,
-    intervals: intervals2,
-    aliases
-  };
-  dictionary2.push(scale);
-  index2[scale.name] = scale;
-  index2[scale.setNum] = scale;
-  index2[scale.chroma] = scale;
-  scale.aliases.forEach((alias) => addAlias2(scale, alias));
-  return scale;
-}
-function addAlias2(scale, alias) {
-  index2[alias] = scale;
-}
-SCALES.forEach(([ivls, name, ...aliases]) => add2(ivls.split(" "), name, aliases));
-var scale_type_default = {
-  names: names2,
-  get: get3,
-  all: all3,
-  add: add2,
-  removeAll: removeAll2,
-  keys: keys3,
-  entries: entries2,
-  scaleType
-};
-
-// node_modules/@tonaljs/chord/dist/index.mjs
-var NoChord = {
-  empty: true,
-  name: "",
-  symbol: "",
-  root: "",
-  bass: "",
-  rootDegree: 0,
-  type: "",
-  tonic: null,
-  setNum: NaN,
-  quality: "Unknown",
-  chroma: "",
-  normalized: "",
-  aliases: [],
-  notes: [],
-  intervals: []
-};
-function tokenize2(name) {
-  const [letter, acc, oct, type] = tokenizeNote(name);
-  if (letter === "")
-    return tokenizeBass("", name);
-  else if (letter === "A" && type === "ug")
-    return tokenizeBass("", "aug");
-  else
-    return tokenizeBass(letter + acc, oct + type);
-}
-function tokenizeBass(note2, chord) {
-  const split = chord.split("/");
-  if (split.length === 1)
-    return [
-      note2,
-      split[0],
-      ""
-    ];
-  const [letter, acc, oct, type] = tokenizeNote(split[1]);
-  if (letter !== "" && oct === "" && type === "")
-    return [
-      note2,
-      split[0],
-      letter + acc
-    ];
-  else
-    return [
-      note2,
-      chord,
-      ""
-    ];
-}
-function get4(src) {
-  if (Array.isArray(src))
-    return getChord(src[1] || "", src[0], src[2]);
-  else if (src === "")
-    return NoChord;
-  else {
-    const [tonic, type, bass2] = tokenize2(src);
-    const chord = getChord(type, tonic, bass2);
-    return chord.empty ? getChord(src) : chord;
-  }
-}
-function getChord(typeName, optionalTonic, optionalBass) {
-  const type = get2(typeName);
-  const tonic = note(optionalTonic || "");
-  const bass2 = note(optionalBass || "");
-  if (type.empty || optionalTonic && tonic.empty || optionalBass && bass2.empty)
-    return NoChord;
-  const bassInterval = distance(tonic.pc, bass2.pc);
-  const bassIndex = type.intervals.indexOf(bassInterval);
-  const hasRoot = bassIndex >= 0;
-  const root = hasRoot ? bass2 : note("");
-  const rootDegree = bassIndex === -1 ? NaN : bassIndex + 1;
-  const hasBass = bass2.pc && bass2.pc !== tonic.pc;
-  const intervals2 = Array.from(type.intervals);
-  if (hasRoot)
-    for (let i = 1;i < rootDegree; i++) {
-      const num2 = intervals2[0][0];
-      const quality = intervals2[0][1];
-      const newNum = parseInt(num2, 10) + 7;
-      intervals2.push(`${newNum}${quality}`);
-      intervals2.shift();
-    }
-  else if (hasBass) {
-    const ivl = import_interval.subtract(distance(tonic.pc, bass2.pc), "8P");
-    if (ivl)
-      intervals2.unshift(ivl);
-  }
-  const notes2 = tonic.empty ? [] : intervals2.map((i) => transpose(tonic.pc, i));
-  typeName = type.aliases.indexOf(typeName) !== -1 ? typeName : type.aliases[0];
-  const symbol = `${tonic.empty ? "" : tonic.pc}${typeName}${hasRoot && rootDegree > 1 ? "/" + root.pc : hasBass ? "/" + bass2.pc : ""}`;
-  const name = `${optionalTonic ? tonic.pc + " " : ""}${type.name}${hasRoot && rootDegree > 1 ? " over " + root.pc : hasBass ? " over " + bass2.pc : ""}`;
-  return {
-    ...type,
-    name,
-    symbol,
-    tonic: tonic.pc,
-    type: type.name,
-    root: root.pc,
-    bass: hasBass ? bass2.pc : "",
-    intervals: intervals2,
-    rootDegree,
-    notes: notes2
-  };
-}
-var chord = get4;
-function transpose3(chordName, interval2) {
-  const [tonic, type, bass2] = tokenize2(chordName);
-  if (!tonic)
-    return chordName;
-  const tr = transpose(bass2, interval2);
-  const slash = tr ? "/" + tr : "";
-  return transpose(tonic, interval2) + type + slash;
-}
-function chordScales(name) {
-  const isChordIncluded = isSupersetOf(get4(name).chroma);
-  return all3().filter((scale) => isChordIncluded(scale.chroma)).map((scale) => scale.name);
-}
-function extended(chordName) {
-  const s = get4(chordName);
-  const isSuperset = isSupersetOf(s.chroma);
-  return all2().filter((chord2) => isSuperset(chord2.chroma)).map((chord2) => s.tonic + chord2.aliases[0]);
-}
-function reduced(chordName) {
-  const s = get4(chordName);
-  const isSubset = isSubsetOf(s.chroma);
-  return all2().filter((chord2) => isSubset(chord2.chroma)).map((chord2) => s.tonic + chord2.aliases[0]);
-}
-function notes2(chordName, tonic) {
-  const chord2 = get4(chordName);
-  const note2 = tonic || chord2.tonic;
-  if (!note2 || chord2.empty)
-    return [];
-  return chord2.intervals.map((ivl) => transpose(note2, ivl));
-}
-function degrees(chordName, tonic) {
-  const chord2 = get4(chordName);
-  const note2 = tonic || tonicOf(chordName) || chord2.tonic;
-  const transpose4 = tonicIntervalsTransposer(chord2.intervals, note2);
-  return (degree) => degree ? transpose4(degree > 0 ? degree - 1 : degree) : "";
-}
-function steps(chordName, tonic) {
-  const chord2 = get4(chordName);
-  const note2 = tonic || tonicOf(chordName) || chord2.tonic;
-  return tonicIntervalsTransposer(chord2.intervals, note2);
-}
-function tonicOf(chordName) {
-  return Array.isArray(chordName) && chordName.length > 1 ? chordName[0] : undefined;
-}
-var chord_default = {
-  getChord,
-  get: get4,
-  detect,
-  chordScales,
-  extended,
-  reduced,
-  tokenize: tokenize2,
-  transpose: transpose3,
-  degrees,
-  steps,
-  notes: notes2,
-  chord
-};
-
-// node_modules/tonal/dist/index.d.mts
-var Collection = __toESM(require_dist2(), 1);
-var DurationValue = __toESM(require_dist4(), 1);
-var Interval2 = __toESM(require_dist3(), 1);
-
-// node_modules/@tonaljs/key/dist/index.mjs
-var exports_dist12 = {};
-__export(exports_dist12, {
-  minorKeyChords: () => minorKeyChords,
-  minorKey: () => minorKey,
-  majorTonicFromKeySignature: () => majorTonicFromKeySignature,
-  majorKeyChords: () => majorKeyChords,
-  majorKey: () => majorKey,
-  default: () => key_default
-});
-
-// node_modules/@tonaljs/note/dist/index.mjs
-var exports_dist10 = {};
-__export(exports_dist10, {
-  transposeOctaves: () => transposeOctaves,
-  transposeFrom: () => transposeFrom,
-  transposeFifths: () => transposeFifths,
-  transposeBy: () => transposeBy,
-  transpose: () => transpose4,
-  trFrom: () => trFrom,
-  trFifths: () => trFifths,
-  trBy: () => trBy,
-  tr: () => tr,
-  sortedUniqNames: () => sortedUniqNames,
-  sortedNames: () => sortedNames,
-  simplify: () => simplify,
-  pitchClass: () => pitchClass,
-  octave: () => octave,
-  names: () => names3,
-  name: () => name,
-  midi: () => midi,
-  get: () => get5,
-  fromMidiSharps: () => fromMidiSharps,
-  fromMidi: () => fromMidi,
-  fromFreqSharps: () => fromFreqSharps,
-  fromFreq: () => fromFreq,
-  freq: () => freq,
-  enharmonic: () => enharmonic,
-  distance: () => distance3,
-  descending: () => descending,
-  default: () => note_default,
-  chroma: () => chroma3,
-  ascending: () => ascending,
-  accidentals: () => accidentals
-});
-
-// node_modules/@tonaljs/midi/dist/index.mjs
-init_dist2();
-var exports_dist9 = {};
-__export(exports_dist9, {
-  toMidi: () => toMidi,
-  pcsetSteps: () => pcsetSteps,
-  pcsetNearest: () => pcsetNearest,
-  pcsetDegrees: () => pcsetDegrees,
-  pcset: () => pcset2,
-  midiToNoteName: () => midiToNoteName,
-  midiToFreq: () => midiToFreq,
-  isMidi: () => isMidi,
-  freqToMidi: () => freqToMidi,
-  default: () => midi_default,
-  chroma: () => chroma2
-});
-function isMidi(arg) {
-  return +arg >= 0 && +arg <= 127;
-}
-function toMidi(note$1) {
-  if (isMidi(note$1))
-    return +note$1;
-  const n = note(note$1);
-  return n.empty ? null : n.midi;
-}
-function midiToFreq(midi, tuning = 440) {
-  return Math.pow(2, (midi - 69) / 12) * tuning;
-}
-var L2 = Math.log(2);
-var L440 = Math.log(440);
-function freqToMidi(freq) {
-  const v = 12 * (Math.log(freq) - L440) / L2 + 69;
-  return Math.round(v * 100) / 100;
-}
-var SHARPS = "C C# D D# E F F# G G# A A# B".split(" ");
-var FLATS = "C Db D Eb E F Gb G Ab A Bb B".split(" ");
-function midiToNoteName(midi, options = {}) {
-  if (isNaN(midi) || midi === -Infinity || midi === Infinity)
-    return "";
-  midi = Math.round(midi);
-  const pc = (options.sharps === true ? SHARPS : FLATS)[midi % 12];
-  if (options.pitchClass)
-    return pc;
-  return pc + (Math.floor(midi / 12) - 1);
-}
-function chroma2(midi) {
-  return midi % 12;
-}
-function pcsetFromChroma(chroma3) {
-  return chroma3.split("").reduce((pcset2, val, index3) => {
-    if (index3 < 12 && val === "1")
-      pcset2.push(index3);
-    return pcset2;
-  }, []);
-}
-function pcsetFromMidi(midi) {
-  return midi.map(chroma2).sort((a, b) => a - b).filter((n, i, a) => i === 0 || n !== a[i - 1]);
-}
-function pcset2(notes3) {
-  return Array.isArray(notes3) ? pcsetFromMidi(notes3) : pcsetFromChroma(notes3);
-}
-function pcsetNearest(notes3) {
-  const set = pcset2(notes3);
-  return (midi) => {
-    const ch = chroma2(midi);
-    for (let i = 0;i < 12; i++) {
-      const chUp = (ch + i) % 12;
-      const chDown = (ch - i + 12) % 12;
-      if (set.includes(chUp))
-        return midi + i;
-      if (set.includes(chDown))
-        return midi - i;
-    }
-  };
-}
-function pcsetSteps(notes3, tonic) {
-  const set = pcset2(notes3);
-  const len = set.length;
-  return (step) => {
-    const index3 = step < 0 ? (len - -step % len) % len : step % len;
-    const octaves = Math.floor(step / len);
-    return set[index3] + octaves * 12 + tonic;
-  };
-}
-function pcsetDegrees(notes3, tonic) {
-  const steps2 = pcsetSteps(notes3, tonic);
-  return (degree) => {
-    if (degree === 0)
-      return;
-    return steps2(degree > 0 ? degree - 1 : degree);
-  };
-}
-var midi_default = {
-  chroma: chroma2,
-  freqToMidi,
-  isMidi,
-  midiToFreq,
-  midiToNoteName,
-  pcsetNearest,
-  pcset: pcset2,
-  pcsetDegrees,
-  pcsetSteps,
-  toMidi
-};
-
-// node_modules/@tonaljs/note/dist/index.mjs
-init_dist3();
-init_dist2();
-var NAMES = [
-  "C",
-  "D",
-  "E",
-  "F",
-  "G",
-  "A",
-  "B"
-];
-var toName = (n) => n.name;
-var onlyNotes = (array) => array.map(note).filter((n) => !n.empty);
-function names3(array) {
-  if (array === undefined)
-    return NAMES.slice();
-  else if (!Array.isArray(array))
-    return [];
-  else
-    return onlyNotes(array).map(toName);
-}
-var get5 = note;
-var name = (note2) => get5(note2).name;
-var pitchClass = (note2) => get5(note2).pc;
-var accidentals = (note2) => get5(note2).acc;
-var octave = (note2) => get5(note2).oct;
-var midi = (note2) => get5(note2).midi;
-var freq = (note2) => get5(note2).freq;
-var chroma3 = (note2) => get5(note2).chroma;
-function fromMidi(midi2) {
-  return midiToNoteName(midi2);
-}
-function fromFreq(freq2) {
-  return midiToNoteName(freqToMidi(freq2));
-}
-function fromFreqSharps(freq2) {
-  return midiToNoteName(freqToMidi(freq2), { sharps: true });
-}
-function fromMidiSharps(midi2) {
-  return midiToNoteName(midi2, { sharps: true });
-}
-var distance3 = distance;
-var transpose4 = transpose;
-var tr = transpose;
-var transposeBy = (interval2) => (note2) => transpose4(note2, interval2);
-var trBy = transposeBy;
-var transposeFrom = (note2) => (interval2) => transpose4(note2, interval2);
-var trFrom = transposeFrom;
-function transposeFifths(noteName, fifths) {
-  return transpose4(noteName, [fifths, 0]);
-}
-var trFifths = transposeFifths;
-function transposeOctaves(noteName, octaves) {
-  return transpose4(noteName, [0, octaves]);
-}
-var ascending = (a, b) => a.height - b.height;
-var descending = (a, b) => b.height - a.height;
-function sortedNames(notes3, comparator) {
-  comparator = comparator || ascending;
-  return onlyNotes(notes3).sort(comparator).map(toName);
-}
-function sortedUniqNames(notes3) {
-  return sortedNames(notes3, ascending).filter((n, i, a) => i === 0 || n !== a[i - 1]);
-}
-var simplify = (noteName) => {
-  const note2 = get5(noteName);
-  if (note2.empty)
-    return "";
-  return midiToNoteName(note2.midi || note2.chroma, {
-    sharps: note2.alt > 0,
-    pitchClass: note2.midi === null
-  });
-};
-function enharmonic(noteName, destName) {
-  const src = get5(noteName);
-  if (src.empty)
-    return "";
-  const dest = get5(destName || midiToNoteName(src.midi || src.chroma, {
-    sharps: src.alt < 0,
-    pitchClass: true
-  }));
-  if (dest.empty || dest.chroma !== src.chroma)
-    return "";
-  if (src.oct === undefined)
-    return dest.pc;
-  const srcChroma = src.chroma - src.alt;
-  const destChroma = dest.chroma - dest.alt;
-  const destOctOffset = srcChroma > 11 || destChroma < 0 ? -1 : srcChroma < 0 || destChroma > 11 ? 1 : 0;
-  const destOct = src.oct + destOctOffset;
-  return dest.pc + destOct;
-}
-var note_default = {
-  names: names3,
-  get: get5,
-  name,
-  pitchClass,
-  accidentals,
-  octave,
-  midi,
-  ascending,
-  descending,
-  distance: distance3,
-  sortedNames,
-  sortedUniqNames,
-  fromMidi,
-  fromMidiSharps,
-  freq,
-  fromFreq,
-  fromFreqSharps,
-  chroma: chroma3,
-  transpose: transpose4,
-  tr,
-  transposeBy,
-  trBy,
-  transposeFrom,
-  trFrom,
-  transposeFifths,
-  transposeOctaves,
-  trFifths,
-  simplify,
-  enharmonic
-};
-
-// node_modules/@tonaljs/key/dist/index.mjs
-init_dist2();
-
-// node_modules/@tonaljs/roman-numeral/dist/index.mjs
-init_dist();
-init_dist2();
-var exports_dist11 = {};
-__export(exports_dist11, {
-  tokenize: () => tokenize3,
-  romanNumeral: () => romanNumeral,
-  names: () => names4,
-  get: () => get6,
-  default: () => roman_numeral_default
-});
-var import_pitch3 = __toESM(require_dist(), 1);
-var NO_ROMAN_NUMERAL = {
-  empty: true,
-  name: "",
-  chordType: ""
-};
-var cache4 = /* @__PURE__ */ new Map;
-function get6(src) {
-  return typeof src === "string" ? cached2(src) : typeof src === "number" ? get6(NAMES2[src] || "") : import_pitch3.isPitch(src) ? fromPitch(src) : import_pitch3.isNamedPitch(src) ? get6(src.name) : NO_ROMAN_NUMERAL;
-}
-function cached2(src) {
-  let value = cache4.get(src);
-  if (!value) {
-    value = parse3(src);
-    if (!value.empty)
-      cache4.set(src, value);
-  }
-  return value;
-}
-var romanNumeral = get6;
-function names4(major = true) {
-  return (major ? NAMES2 : NAMES_MINOR).slice();
-}
-function fromPitch(pitch3) {
-  return get6(altToAcc(pitch3.alt) + NAMES2[pitch3.step]);
-}
-var REGEX5 = /^(#{1,}|b{1,}|x{1,}|)(IV|I{1,3}|VI{0,2}|iv|i{1,3}|vi{0,2})([^IViv]*)$/;
-function tokenize3(str) {
-  return REGEX5.exec(str) || [
-    "",
-    "",
-    "",
-    ""
-  ];
-}
-var ROMANS = "I II III IV V VI VII";
-var NAMES2 = ROMANS.split(" ");
-var NAMES_MINOR = ROMANS.toLowerCase().split(" ");
-function parse3(src) {
-  const [name2, acc, roman, chordType2] = tokenize3(src);
-  if (!roman)
-    return NO_ROMAN_NUMERAL;
-  const upperRoman = roman.toUpperCase();
-  const step = NAMES2.indexOf(upperRoman);
-  const alt = accToAlt(acc);
-  const dir = 1;
-  return {
-    empty: false,
-    name: name2,
-    roman,
-    interval: interval({
-      step,
-      alt,
-      dir
-    }).name,
-    acc,
-    chordType: chordType2,
-    alt,
-    step,
-    major: roman === upperRoman,
-    oct: 0,
-    dir
-  };
-}
-var roman_numeral_default = {
-  names: names4,
-  get: get6,
-  romanNumeral
-};
-
-// node_modules/@tonaljs/key/dist/index.mjs
-var Empty = Object.freeze([]);
-var NoKey = {
-  type: "major",
-  tonic: "",
-  alteration: 0,
-  keySignature: ""
-};
-var NoKeyScale = {
-  tonic: "",
-  grades: Empty,
-  intervals: Empty,
-  scale: Empty,
-  triads: Empty,
-  chords: Empty,
-  chordsHarmonicFunction: Empty,
-  chordScales: Empty,
-  secondaryDominants: Empty,
-  secondaryDominantSupertonics: Empty,
-  substituteDominantsMinorRelative: Empty,
-  substituteDominants: Empty,
-  substituteDominantSupertonics: Empty,
-  secondaryDominantsMinorRelative: Empty
-};
-var NoMajorKey = {
-  ...NoKey,
-  ...NoKeyScale,
-  type: "major",
-  minorRelative: "",
-  scale: Empty,
-  substituteDominants: Empty,
-  secondaryDominantSupertonics: Empty,
-  substituteDominantsMinorRelative: Empty
-};
-var NoMinorKey = {
-  ...NoKey,
-  type: "minor",
-  relativeMajor: "",
-  natural: NoKeyScale,
-  harmonic: NoKeyScale,
-  melodic: NoKeyScale
-};
-var mapScaleToType = (scale, list, sep = "") => list.map((type, i) => `${scale[i]}${sep}${type}`);
-function keyScale(grades, triads, chordTypes, harmonicFunctions, chordScales2) {
-  return (tonic) => {
-    const intervals2 = grades.map((gr) => get6(gr).interval || "");
-    const scale = intervals2.map((interval2) => transpose4(tonic, interval2));
-    const chords = mapScaleToType(scale, chordTypes);
-    const secondaryDominants = scale.map((note2) => transpose4(note2, "5P")).map((note2) => scale.includes(note2) && !chords.includes(note2 + "7") ? note2 + "7" : "");
-    const secondaryDominantSupertonics = supertonics(secondaryDominants, triads);
-    const substituteDominants = secondaryDominants.map((chord2) => {
-      if (!chord2)
-        return "";
-      return transpose4(chord2.slice(0, -1), "5d") + "7";
-    });
-    const substituteDominantSupertonics = supertonics(substituteDominants, triads);
-    return {
-      tonic,
-      grades,
-      intervals: intervals2,
-      scale,
-      triads: mapScaleToType(scale, triads),
-      chords,
-      chordsHarmonicFunction: harmonicFunctions.slice(),
-      chordScales: mapScaleToType(scale, chordScales2, " "),
-      secondaryDominants,
-      secondaryDominantSupertonics,
-      substituteDominants,
-      substituteDominantSupertonics,
-      secondaryDominantsMinorRelative: secondaryDominantSupertonics,
-      substituteDominantsMinorRelative: substituteDominantSupertonics
-    };
-  };
-}
-var supertonics = (dominants, targetTriads) => {
-  return dominants.map((chord2, index3) => {
-    if (!chord2)
-      return "";
-    const minorRoot = transpose4(chord2.slice(0, -1), "5P");
-    return targetTriads[index3].endsWith("m") ? minorRoot + "m7" : minorRoot + "m7b5";
-  });
-};
-var distInFifths = (from, to) => {
-  const f = note(from);
-  const t = note(to);
-  return f.empty || t.empty ? 0 : t.coord[0] - f.coord[0];
-};
-var MajorScale = keyScale("I II III IV V VI VII".split(" "), " m m   m dim".split(" "), "maj7 m7 m7 maj7 7 m7 m7b5".split(" "), "T SD T SD D T D".split(" "), "major,dorian,phrygian,lydian,mixolydian,minor,locrian".split(","));
-var NaturalScale = keyScale("I II bIII IV V bVI bVII".split(" "), "m dim  m m  ".split(" "), "m7 m7b5 maj7 m7 m7 maj7 7".split(" "), "T SD T SD D SD SD".split(" "), "minor,locrian,major,dorian,phrygian,lydian,mixolydian".split(","));
-var HarmonicScale = keyScale("I II bIII IV V bVI VII".split(" "), "m dim aug m   dim".split(" "), "mMaj7 m7b5 +maj7 m7 7 maj7 o7".split(" "), "T SD T SD D SD D".split(" "), "harmonic minor,locrian 6,major augmented,lydian diminished,phrygian dominant,lydian #9,ultralocrian".split(","));
-var MelodicScale = keyScale("I II bIII IV V VI VII".split(" "), "m m aug   dim dim".split(" "), "m6 m7 +maj7 7 7 m7b5 m7b5".split(" "), "T SD T SD D  ".split(" "), "melodic minor,dorian b2,lydian augmented,lydian dominant,mixolydian b6,locrian #2,altered".split(","));
-function majorKey(tonic) {
-  const pc = note(tonic).pc;
-  if (!pc)
-    return NoMajorKey;
-  const keyScale2 = MajorScale(pc);
-  const alteration = distInFifths("C", pc);
-  return {
-    ...keyScale2,
-    type: "major",
-    minorRelative: transpose4(pc, "-3m"),
-    alteration,
-    keySignature: altToAcc(alteration)
-  };
-}
-function majorKeyChords(tonic) {
-  const key = majorKey(tonic);
-  const chords = [];
-  keyChordsOf(key, chords);
-  return chords;
-}
-function minorKeyChords(tonic) {
-  const key = minorKey(tonic);
-  const chords = [];
-  keyChordsOf(key.natural, chords);
-  keyChordsOf(key.harmonic, chords);
-  keyChordsOf(key.melodic, chords);
-  return chords;
-}
-function keyChordsOf(key, chords) {
-  const updateChord = (name2, newRole) => {
-    if (!name2)
-      return;
-    let keyChord = chords.find((chord2) => chord2.name === name2);
-    if (!keyChord) {
-      keyChord = {
-        name: name2,
-        roles: []
-      };
-      chords.push(keyChord);
-    }
-    if (newRole && !keyChord.roles.includes(newRole))
-      keyChord.roles.push(newRole);
-  };
-  key.chords.forEach((chordName, index3) => updateChord(chordName, key.chordsHarmonicFunction[index3]));
-  key.secondaryDominants.forEach((chordName, index3) => updateChord(chordName, `V/${key.grades[index3]}`));
-  key.secondaryDominantSupertonics.forEach((chordName, index3) => updateChord(chordName, `ii/${key.grades[index3]}`));
-  key.substituteDominants.forEach((chordName, index3) => updateChord(chordName, `subV/${key.grades[index3]}`));
-  key.substituteDominantSupertonics.forEach((chordName, index3) => updateChord(chordName, `subii/${key.grades[index3]}`));
-}
-function minorKey(tnc) {
-  const pc = note(tnc).pc;
-  if (!pc)
-    return NoMinorKey;
-  const alteration = distInFifths("C", pc) - 3;
-  return {
-    type: "minor",
-    tonic: pc,
-    relativeMajor: transpose4(pc, "3m"),
-    alteration,
-    keySignature: altToAcc(alteration),
-    natural: NaturalScale(pc),
-    harmonic: HarmonicScale(pc),
-    melodic: MelodicScale(pc)
-  };
-}
-function majorTonicFromKeySignature(sig) {
-  if (typeof sig === "number")
-    return transposeFifths("C", sig);
-  else if (typeof sig === "string" && /^b+|#+$/.test(sig))
-    return transposeFifths("C", accToAlt(sig));
-  return null;
-}
-var key_default = {
-  majorKey,
-  majorTonicFromKeySignature,
-  minorKey
-};
-
-// node_modules/@tonaljs/mode/dist/index.mjs
-var exports_dist13 = {};
-__export(exports_dist13, {
-  triads: () => triads,
-  seventhChords: () => seventhChords,
-  relativeTonic: () => relativeTonic,
-  notes: () => notes3,
-  names: () => names5,
-  mode: () => mode,
-  get: () => get7,
-  entries: () => entries3,
-  distance: () => distance4,
-  default: () => mode_default,
-  all: () => all4
-});
-var import_collection2 = __toESM(require_dist2(), 1);
-var import_interval2 = __toESM(require_dist3(), 1);
-init_dist3();
-var MODES = [
-  [
-    0,
-    2773,
-    0,
-    "ionian",
-    "",
-    "Maj7",
-    "major"
-  ],
-  [
-    1,
-    2902,
-    2,
-    "dorian",
-    "m",
-    "m7"
-  ],
-  [
-    2,
-    3418,
-    4,
-    "phrygian",
-    "m",
-    "m7"
-  ],
-  [
-    3,
-    2741,
-    -1,
-    "lydian",
-    "",
-    "Maj7"
-  ],
-  [
-    4,
-    2774,
-    1,
-    "mixolydian",
-    "",
-    "7"
-  ],
-  [
-    5,
-    2906,
-    3,
-    "aeolian",
-    "m",
-    "m7",
-    "minor"
-  ],
-  [
-    6,
-    3434,
-    5,
-    "locrian",
-    "dim",
-    "m7b5"
-  ]
-];
-var NoMode = {
-  ...EmptyPcset,
-  name: "",
-  alt: 0,
-  modeNum: NaN,
-  triad: "",
-  seventh: "",
-  aliases: []
-};
-var modes2 = MODES.map(toMode);
-var index3 = Object.create(null);
-modes2.forEach((mode) => {
-  index3[mode.name] = mode;
-  mode.aliases.forEach((alias) => {
-    index3[alias] = mode;
-  });
-});
-function get7(name2) {
-  return typeof name2 === "string" ? index3[name2.toLowerCase()] || NoMode : name2 && name2.name ? get7(name2.name) : NoMode;
-}
-var mode = get7;
-function all4() {
-  return modes2.slice();
-}
-var entries3 = all4;
-function names5() {
-  return modes2.map((mode2) => mode2.name);
-}
-function toMode(mode2) {
-  const [modeNum, setNum, alt, name2, triad, seventh, alias] = mode2;
-  const aliases = alias ? [alias] : [];
-  const chroma4 = Number(setNum).toString(2);
-  return {
-    empty: false,
-    intervals: get3(name2).intervals,
-    modeNum,
-    chroma: chroma4,
-    normalized: chroma4,
-    name: name2,
-    setNum,
-    alt,
-    triad,
-    seventh,
-    aliases
-  };
-}
-function notes3(modeName, tonic) {
-  return get7(modeName).intervals.map((ivl) => transpose(tonic, ivl));
-}
-function chords(chords2) {
-  return (modeName, tonic) => {
-    const mode2 = get7(modeName);
-    if (mode2.empty)
-      return [];
-    const triads = import_collection2.rotate(mode2.modeNum, chords2);
-    const tonics = mode2.intervals.map((i) => transpose(tonic, i));
-    return triads.map((triad, i) => tonics[i] + triad);
-  };
-}
-var triads = chords(MODES.map((x) => x[4]));
-var seventhChords = chords(MODES.map((x) => x[5]));
-function distance4(destination, source) {
-  const from = get7(source);
-  const to = get7(destination);
-  if (from.empty || to.empty)
-    return "";
-  return import_interval2.simplify(import_interval2.transposeFifths("1P", to.alt - from.alt));
-}
-function relativeTonic(destination, source, tonic) {
-  return transpose(tonic, distance4(destination, source));
-}
-var mode_default = {
-  get: get7,
-  names: names5,
-  all: all4,
-  distance: distance4,
-  relativeTonic,
-  notes: notes3,
-  triads,
-  seventhChords,
-  entries: entries3,
-  mode
-};
-
-// node_modules/@tonaljs/progression/dist/index.mjs
-var exports_dist14 = {};
-__export(exports_dist14, {
-  toRomanNumerals: () => toRomanNumerals,
-  fromRomanNumerals: () => fromRomanNumerals,
-  default: () => progression_default
-});
-init_dist3();
-init_dist();
-function fromRomanNumerals(tonic, chords2) {
-  return chords2.map(get6).map((rn) => transpose(tonic, interval(rn)) + rn.chordType);
-}
-function toRomanNumerals(tonic, chords2) {
-  return chords2.map((chord2) => {
-    const [note2, chordType2] = tokenize2(chord2);
-    return get6(interval(distance(tonic, note2))).name + chordType2;
-  });
-}
-var progression_default = {
-  fromRomanNumerals,
-  toRomanNumerals
-};
-
-// node_modules/@tonaljs/range/dist/index.mjs
-var exports_dist15 = {};
-__export(exports_dist15, {
-  numeric: () => numeric,
-  default: () => range_default,
-  chromatic: () => chromatic
-});
-var import_collection3 = __toESM(require_dist2(), 1);
-function numeric(notes4) {
-  const midi2 = import_collection3.compact(notes4.map((note2) => typeof note2 === "number" ? note2 : toMidi(note2)));
-  if (!notes4.length || midi2.length !== notes4.length)
-    return [];
-  return midi2.reduce((result, note2) => {
-    const last = result[result.length - 1];
-    return result.concat(import_collection3.range(last, note2).slice(1));
-  }, [midi2[0]]);
-}
-function chromatic(notes4, options) {
-  return numeric(notes4).map((midi2) => midiToNoteName(midi2, options));
-}
-var range_default = {
-  numeric,
-  chromatic
-};
-
-// node_modules/tonal/dist/index.d.mts
-var RhythmPattern = __toESM(require_dist5(), 1);
-
-// node_modules/@tonaljs/scale/dist/index.mjs
-var exports_dist16 = {};
-__export(exports_dist16, {
-  tokenize: () => tokenize4,
-  steps: () => steps2,
-  scaleNotes: () => scaleNotes,
-  scaleChords: () => scaleChords,
-  scale: () => scale,
-  reduced: () => reduced2,
-  rangeOf: () => rangeOf,
-  names: () => names6,
-  modeNames: () => modeNames,
-  get: () => get8,
-  extended: () => extended2,
-  detect: () => detect2,
-  degrees: () => degrees2,
-  default: () => scale_default
-});
-var import_collection4 = __toESM(require_dist2(), 1);
-init_dist3();
-init_dist2();
-var NoScale = {
-  empty: true,
-  name: "",
-  type: "",
-  tonic: null,
-  setNum: NaN,
-  chroma: "",
-  normalized: "",
-  aliases: [],
-  notes: [],
-  intervals: []
-};
-function tokenize4(name2) {
-  if (typeof name2 !== "string")
-    return ["", ""];
-  const i = name2.indexOf(" ");
-  const tonic = note(name2.substring(0, i));
-  if (tonic.empty) {
-    const n = note(name2);
-    return n.empty ? ["", name2.toLowerCase()] : [n.name, ""];
-  }
-  const type = name2.substring(tonic.name.length + 1).toLowerCase();
-  return [tonic.name, type.length ? type : ""];
-}
-var names6 = names2;
-function get8(src) {
-  const tokens = Array.isArray(src) ? src : tokenize4(src);
-  const tonic = note(tokens[0]).name;
-  const st = get3(tokens[1]);
-  if (st.empty)
-    return NoScale;
-  const type = st.name;
-  const notes4 = tonic ? st.intervals.map((i) => transpose(tonic, i)) : [];
-  const name2 = tonic ? tonic + " " + type : type;
-  return {
-    ...st,
-    name: name2,
-    type,
-    tonic,
-    notes: notes4
-  };
-}
-var scale = get8;
-function detect2(notes4, options = {}) {
-  const notesChroma = chroma(notes4);
-  const tonic = note(options.tonic ?? notes4[0] ?? "");
-  const tonicChroma = tonic.chroma;
-  if (tonicChroma === undefined)
-    return [];
-  const pitchClasses = notesChroma.split("");
-  pitchClasses[tonicChroma] = "1";
-  const scaleChroma = import_collection4.rotate(tonicChroma, pitchClasses).join("");
-  const match = all3().find((scaleType2) => scaleType2.chroma === scaleChroma);
-  const results = [];
-  if (match)
-    results.push(tonic.name + " " + match.name);
-  if (options.match === "exact")
-    return results;
-  extended2(scaleChroma).forEach((scaleName) => {
-    results.push(tonic.name + " " + scaleName);
-  });
-  return results;
-}
-function scaleChords(name2) {
-  const inScale = isSubsetOf(get8(name2).chroma);
-  return all2().filter((chord2) => inScale(chord2.chroma)).map((chord2) => chord2.aliases[0]);
-}
-function extended2(name2) {
-  const isSuperset = isSupersetOf(isChroma(name2) ? name2 : get8(name2).chroma);
-  return all3().filter((scale2) => isSuperset(scale2.chroma)).map((scale2) => scale2.name);
-}
-function reduced2(name2) {
-  const isSubset = isSubsetOf(get8(name2).chroma);
-  return all3().filter((scale2) => isSubset(scale2.chroma)).map((scale2) => scale2.name);
-}
-function scaleNotes(notes4) {
-  const pcset3 = notes4.map((n) => note(n).pc).filter((x) => x);
-  const tonic = pcset3[0];
-  const scale2 = sortedUniqNames(pcset3);
-  return import_collection4.rotate(scale2.indexOf(tonic), scale2);
-}
-function modeNames(name2) {
-  const s = get8(name2);
-  if (s.empty)
-    return [];
-  const tonics = s.tonic ? s.notes : s.intervals;
-  return modes(s.chroma).map((chroma4, i) => {
-    const modeName = get8(chroma4).name;
-    return modeName ? [tonics[i], modeName] : ["", ""];
-  }).filter((x) => x[0]);
-}
-function getNoteNameOf(scale2) {
-  const names7 = Array.isArray(scale2) ? scaleNotes(scale2) : get8(scale2).notes;
-  const chromas2 = names7.map((name2) => note(name2).chroma);
-  return (noteOrMidi) => {
-    const currNote = typeof noteOrMidi === "number" ? note(fromMidi(noteOrMidi)) : note(noteOrMidi);
-    const height = currNote.height;
-    if (height === undefined)
-      return;
-    const chroma4 = height % 12;
-    const position = chromas2.indexOf(chroma4);
-    if (position === -1)
-      return;
-    return enharmonic(currNote.name, names7[position]);
-  };
-}
-function rangeOf(scale2) {
-  const getName = getNoteNameOf(scale2);
-  return (fromNote, toNote) => {
-    const from = note(fromNote).height;
-    const to = note(toNote).height;
-    if (from === undefined || to === undefined)
-      return [];
-    return import_collection4.range(from, to).map(getName).filter((x) => x);
-  };
-}
-function degrees2(scaleName) {
-  const { intervals: intervals2, tonic } = get8(scaleName);
-  const transpose5 = tonicIntervalsTransposer(intervals2, tonic);
-  return (degree) => degree ? transpose5(degree > 0 ? degree - 1 : degree) : "";
-}
-function steps2(scaleName) {
-  const { intervals: intervals2, tonic } = get8(scaleName);
-  return tonicIntervalsTransposer(intervals2, tonic);
-}
-var scale_default = {
-  degrees: degrees2,
-  detect: detect2,
-  extended: extended2,
-  get: get8,
-  modeNames,
-  names: names6,
-  rangeOf,
-  reduced: reduced2,
-  scaleChords,
-  scaleNotes,
-  steps: steps2,
-  tokenize: tokenize4,
-  scale
-};
-
-// node_modules/@tonaljs/time-signature/dist/index.mjs
-var exports_dist17 = {};
-__export(exports_dist17, {
-  parse: () => parse4,
-  names: () => names7,
-  get: () => get9,
-  default: () => time_signature_default
-});
-var NONE = {
-  empty: true,
-  name: "",
-  upper: undefined,
-  lower: undefined,
-  type: undefined,
-  additive: []
-};
-var NAMES3 = [
-  "4/4",
-  "3/4",
-  "2/4",
-  "2/2",
-  "12/8",
-  "9/8",
-  "6/8",
-  "3/8"
-];
-function names7() {
-  return NAMES3.slice();
-}
-var REGEX6 = /^(\d*\d(?:\+\d)*)\/(\d+)$/;
-var ALIASES = /* @__PURE__ */ new Map([
-  ["C", "4/4"],
-  ["c", "4/4"],
-  ["C|", "2/2"],
-  ["¢", "2/2"]
-]);
-var CACHE = /* @__PURE__ */ new Map;
-function get9(literal) {
-  const stringifiedLiteral = JSON.stringify(literal);
-  const cached3 = CACHE.get(stringifiedLiteral);
-  if (cached3)
-    return cached3;
-  const ts = build(parse4(literal));
-  if (!ts.empty)
-    CACHE.set(stringifiedLiteral, ts);
-  return ts;
-}
-function parse4(literal) {
-  if (typeof literal === "string") {
-    const [_, up2, low] = REGEX6.exec(ALIASES.get(literal) ?? literal) || [];
-    return parse4([up2, low]);
-  }
-  const [up, down] = literal;
-  const denominator = +down;
-  if (typeof up === "number")
-    return [up, denominator];
-  if (typeof up !== "string")
-    return [0, 0];
-  const list = up.split("+").map((n) => +n);
-  return list.length === 1 ? [list[0], denominator] : [list, denominator];
-}
-var time_signature_default = {
-  names: names7,
-  parse: parse4,
-  get: get9
-};
-var isPowerOfTwo = (x) => Math.log(x) / Math.log(2) % 1 === 0;
-function build([up, down]) {
-  const upper = Array.isArray(up) ? up.reduce((a, b) => a + b, 0) : up;
-  const lower = down;
-  if (upper === 0 || lower === 0)
-    return NONE;
-  const name2 = Array.isArray(up) ? `${up.join("+")}/${down}` : `${up}/${down}`;
-  const additive = Array.isArray(up) ? up : [];
-  return {
-    empty: false,
-    name: name2,
-    type: lower === 4 || lower === 2 ? "simple" : lower === 8 && upper % 3 === 0 ? "compound" : isPowerOfTwo(lower) ? "irregular" : "irrational",
-    upper,
-    lower,
-    additive
-  };
-}
-
-// node_modules/@tonaljs/voice-leading/dist/index.mjs
-var exports_dist18 = {};
-__export(exports_dist18, {
-  topNoteDiff: () => topNoteDiff,
-  default: () => voice_leading_default
-});
-var topNoteDiff = (voicings, lastVoicing) => {
-  if (!lastVoicing || !lastVoicing.length)
-    return voicings[0];
-  const topNoteMidi = (voicing) => note_default.midi(voicing[voicing.length - 1]) || 0;
-  const diff = (voicing) => Math.abs(topNoteMidi(lastVoicing) - topNoteMidi(voicing));
-  return voicings.sort((a, b) => diff(a) - diff(b))[0];
-};
-var voice_leading_default = { topNoteDiff };
-
-// node_modules/@tonaljs/voicing/dist/index.mjs
-var exports_dist20 = {};
-__export(exports_dist20, {
-  sequence: () => sequence,
-  search: () => search,
-  get: () => get10,
-  default: () => voicing_default
-});
-var import_interval3 = __toESM(require_dist3(), 1);
-
-// node_modules/@tonaljs/voicing-dictionary/dist/index.mjs
-var exports_dist19 = {};
-__export(exports_dist19, {
-  triads: () => triads2,
-  lookup: () => lookup,
-  lefthand: () => lefthand,
-  defaultDictionary: () => defaultDictionary,
-  default: () => voicing_dictionary_default,
-  all: () => all5
-});
-var triads2 = {
-  M: [
-    "1P 3M 5P",
-    "3M 5P 8P",
-    "5P 8P 10M"
-  ],
-  m: [
-    "1P 3m 5P",
-    "3m 5P 8P",
-    "5P 8P 10m"
-  ],
-  o: [
-    "1P 3m 5d",
-    "3m 5d 8P",
-    "5d 8P 10m"
-  ],
-  aug: [
-    "1P 3M 5A",
-    "3M 5A 8P",
-    "5A 8P 10M"
-  ]
-};
-var lefthand = {
-  m7: ["3m 5P 7m 9M", "7m 9M 10m 12P"],
-  "7": ["3M 6M 7m 9M", "7m 9M 10M 13M"],
-  "^7": ["3M 5P 7M 9M", "7M 9M 10M 12P"],
-  "69": ["3M 5P 6A 9M"],
-  m7b5: ["3m 5d 7m 8P", "7m 8P 10m 12d"],
-  "7b9": ["3M 6m 7m 9m", "7m 9m 10M 13m"],
-  "7b13": ["3M 6m 7m 9m", "7m 9m 10M 13m"],
-  o7: ["1P 3m 5d 6M", "5d 6M 8P 10m"],
-  "7#11": ["7m 9M 11A 13A"],
-  "7#9": ["3M 7m 9A"],
-  mM7: ["3m 5P 7M 9M", "7M 9M 10m 12P"],
-  m6: ["3m 5P 6M 9M", "6M 9M 10m 12P"]
-};
-var all5 = {
-  ...triads2,
-  ...lefthand
-};
-var defaultDictionary = lefthand;
-function lookup(symbol, dictionary3 = defaultDictionary) {
-  if (dictionary3[symbol])
-    return dictionary3[symbol];
-  const { aliases } = chord_default.get("C" + symbol);
-  const match = Object.keys(dictionary3).find((_symbol) => aliases.includes(_symbol)) || "";
-  if (match !== undefined)
-    return dictionary3[match];
-}
-var voicing_dictionary_default = {
-  lookup,
-  lefthand,
-  triads: triads2,
-  all: all5,
-  defaultDictionary
-};
-
-// node_modules/@tonaljs/voicing/dist/index.mjs
-var defaultRange = ["C3", "C5"];
-var defaultDictionary2 = voicing_dictionary_default.all;
-var defaultVoiceLeading = voice_leading_default.topNoteDiff;
-function get10(chord2, range5 = defaultRange, dictionary3 = defaultDictionary2, voiceLeading = defaultVoiceLeading, lastVoicing) {
-  const voicings = search(chord2, range5, dictionary3);
-  if (!lastVoicing || !lastVoicing.length)
-    return voicings[0];
-  else
-    return voiceLeading(voicings, lastVoicing);
-}
-function search(chord2, range5 = defaultRange, dictionary3 = voicing_dictionary_default.triads) {
-  const [tonic, symbol] = chord_default.tokenize(chord2);
-  const sets = voicing_dictionary_default.lookup(symbol, dictionary3);
-  if (!sets)
-    return [];
-  const voicings = sets.map((intervals2) => intervals2.split(" "));
-  const notesInRange = range_default.chromatic(range5);
-  return voicings.reduce((voiced, voicing) => {
-    const relativeIntervals = voicing.map((interval2) => import_interval3.default.subtract(interval2, voicing[0]) || "");
-    const bottomPitchClass = note_default.transpose(tonic, voicing[0]);
-    const notes4 = notesInRange.filter((note2) => note_default.chroma(note2) === note_default.chroma(bottomPitchClass)).filter((note2) => (note_default.midi(note_default.transpose(note2, relativeIntervals[relativeIntervals.length - 1])) || 0) <= (note_default.midi(range5[1]) || 0)).map((note2) => note_default.enharmonic(note2, bottomPitchClass)).map((start) => relativeIntervals.map((interval2) => note_default.transpose(start, interval2)));
-    return voiced.concat(notes4);
-  }, []);
-}
-function sequence(chords2, range5 = defaultRange, dictionary3 = defaultDictionary2, voiceLeading = defaultVoiceLeading, lastVoicing) {
-  const { voicings } = chords2.reduce(({ voicings: voicings2, lastVoicing: lastVoicing2 }, chord2) => {
-    const voicing = get10(chord2, range5, dictionary3, voiceLeading, lastVoicing2);
-    lastVoicing2 = voicing;
-    voicings2.push(voicing);
-    return {
-      voicings: voicings2,
-      lastVoicing: lastVoicing2
-    };
-  }, {
-    voicings: [],
-    lastVoicing
-  });
-  return voicings;
-}
-var voicing_default = {
-  get: get10,
-  search,
-  sequence
-};
-
-// node_modules/@tonaljs/core/dist/index.mjs
-var exports_dist21 = {};
-__export(exports_dist21, {
-  transpose: () => transpose,
-  tonicIntervalsTransposer: () => tonicIntervalsTransposer,
-  tokenizeNote: () => tokenizeNote,
-  tokenizeInterval: () => tokenizeInterval,
-  stepToLetter: () => stepToLetter,
-  note: () => note,
-  isNamed: () => isNamed,
-  interval: () => interval,
-  fillStr: () => fillStr4,
-  distance: () => distance,
-  deprecate: () => deprecate,
-  coordToNote: () => coordToNote,
-  coordToInterval: () => coordToInterval,
-  altToAcc: () => altToAcc,
-  accToAlt: () => accToAlt
-});
-var import_pitch4 = __toESM(require_dist(), 1);
-__reExport(exports_dist21, __toESM(require_dist(), 1));
-init_dist3();
-init_dist();
-init_dist2();
-var fillStr4 = (s, n) => Array(Math.abs(n) + 1).join(s);
-function deprecate(original, alternative, fn) {
-  return function(...args) {
-    console.warn(`${original} is deprecated. Use ${alternative}.`);
-    return fn.apply(this, args);
-  };
-}
-var isNamed = deprecate("isNamed", "isNamedPitch", import_pitch4.isNamedPitch);
-
-// node_modules/tonal/dist/index.d.mts
-__reExport(exports_index_d, exports_dist21);
+var AbcNotation = __toESM(require_dist5(), 1);
+var Array2 = __toESM(require_dist6(), 1);
+var Chart = __toESM(require_dist17(), 1);
+var Chord = __toESM(require_dist13(), 1);
+var ChordType = __toESM(require_dist9(), 1);
+var Collection = __toESM(require_dist7(), 1);
+var DurationValue = __toESM(require_dist14(), 1);
+var Interval = __toESM(require_dist11(), 1);
+var Key = __toESM(require_dist22(), 1);
+var Midi = __toESM(require_dist18(), 1);
+var Mode = __toESM(require_dist23(), 1);
+var Note = __toESM(require_dist19(), 1);
+var Pattern = __toESM(require_dist24(), 1);
+var Pcset = __toESM(require_dist8(), 1);
+var Progression = __toESM(require_dist21(), 1);
+var Range = __toESM(require_dist25(), 1);
+var RhythmPattern = __toESM(require_dist26(), 1);
+var RomanNumeral = __toESM(require_dist20(), 1);
+var Scale = __toESM(require_dist27(), 1);
+var ScaleType = __toESM(require_dist12(), 1);
+var Time = __toESM(require_dist16(), 1);
+var TimeSignature = __toESM(require_dist15(), 1);
+var VoiceLeading = __toESM(require_dist28(), 1);
+var Voicing = __toESM(require_dist30(), 1);
+var VoicingDictionary = __toESM(require_dist29(), 1);
+var Core = __toESM(require_dist31(), 1);
+__reExport(exports_index_d, __toESM(require_dist31(), 1));
 
 // src/model/chords.ts
 function parseChord(symbol) {
-  const c = exports_dist8.get(symbol.trim());
+  const c = Chord.get(symbol.trim());
   if (c.empty || !c.tonic) {
     throw new RangeError(`Unknown chord "${symbol}" (examples: A, C#m, G#7, Dmaj7, F#m7, E/G#, Bsus4, D5)`);
   }
-  const root = exports_dist10.chroma(c.tonic);
-  const bass2 = c.bass ? exports_dist10.chroma(c.bass) : root;
-  const tones = [...new Set(c.notes.map((n) => exports_dist10.chroma(n)))];
+  const root = Note.chroma(c.tonic);
+  const bass2 = c.bass ? Note.chroma(c.bass) : root;
+  const tones = [...new Set(c.notes.map((n) => Note.chroma(n)))];
   const ordered = [root, ...tones.filter((t) => t !== root)];
   return { symbol: symbol.trim(), root, bass: bass2, tones: ordered };
 }
@@ -14484,27 +20853,27 @@ function romanToChord(roman, keyTonic) {
     throw new RangeError(`Invalid roman numeral "${roman}" (examples: I, vi, IV, V7, III7, bVII, iim7)`);
   const [, accidental = "", numeral, suffix = ""] = m;
   const degree = NUMERALS.indexOf(numeral.toUpperCase());
-  const tonic = exports_dist10.chroma(keyTonic);
+  const tonic = Note.chroma(keyTonic);
   if (tonic === undefined || Number.isNaN(tonic))
     throw new RangeError(`Invalid key tonic "${keyTonic}"`);
   const pc = (tonic + MAJOR_STEPS[degree] + (accidental === "#" ? 1 : accidental === "b" ? -1 : 0) + 12) % 12;
   const useFlats = /b/.test(keyTonic) || ["F"].includes(keyTonic) || accidental === "b";
-  const name2 = (useFlats ? FLAT : SHARP)[pc];
+  const name = (useFlats ? FLAT : SHARP)[pc];
   const minor = numeral === numeral.toLowerCase();
   const quality = minor && !suffix.startsWith("m") && !suffix.startsWith("dim") ? "m" : "";
-  return `${name2}${quality}${suffix}`;
+  return `${name}${quality}${suffix}`;
 }
 function parseKey(key) {
   const m = /^([A-Ga-g][#b]?)\s*(major|minor|maj|min|m)?$/i.exec(key.trim());
   if (!m)
     throw new RangeError(`Invalid key "${key}" (examples: "A major", "F# minor")`);
   const tonic = m[1][0].toUpperCase() + m[1].slice(1);
-  const mode2 = m[2] && /^m(in(or)?)?$/i.test(m[2]) ? "minor" : "major";
-  const majorTonic = mode2 === "minor" ? exports_dist10.pitchClass(exports_dist10.transpose(tonic, "3m")) : tonic;
-  return { tonic, mode: mode2, majorTonic };
+  const mode = m[2] && /^m(in(or)?)?$/i.test(m[2]) ? "minor" : "major";
+  const majorTonic = mode === "minor" ? Note.pitchClass(Note.transpose(tonic, "3m")) : tonic;
+  return { tonic, mode, majorTonic };
 }
 
-// node_modules/zod/v4/classic/external.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/classic/external.js
 var exports_external = {};
 __export(exports_external, {
   xor: () => xor,
@@ -14569,7 +20938,7 @@ __export(exports_external, {
   pipe: () => pipe,
   partialRecord: () => partialRecord,
   parseAsync: () => parseAsync2,
-  parse: () => parse7,
+  parse: () => parse3,
   overwrite: () => _overwrite,
   output: () => output,
   optional: () => optional,
@@ -14767,7 +21136,7 @@ __export(exports_external, {
   $brand: () => $brand
 });
 
-// node_modules/zod/v4/core/index.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/core/index.js
 var exports_core2 = {};
 __export(exports_core2, {
   withParser: () => withParser,
@@ -14797,7 +21166,7 @@ __export(exports_core2, {
   prettifyError: () => prettifyError,
   parseURLObject: () => parseURLObject,
   parseAsync: () => parseAsync,
-  parse: () => parse5,
+  parse: () => parse,
   meta: () => meta,
   mergeValues: () => mergeValues,
   memoizer: () => memoizer,
@@ -15084,7 +21453,7 @@ __export(exports_core2, {
   $ZodAny: () => $ZodAny
 });
 
-// node_modules/zod/v4/core/util.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/core/util.js
 var exports_util = {};
 __export(exports_util, {
   unwrapMessage: () => unwrapMessage,
@@ -15147,7 +21516,7 @@ __export(exports_util, {
   cleanRegex: () => cleanRegex,
   cleanEnum: () => cleanEnum,
   captureStackTrace: () => captureStackTrace,
-  cached: () => cached3,
+  cached: () => cached,
   base64urlToUint8Array: () => base64urlToUint8Array,
   base64ToUint8Array: () => base64ToUint8Array,
   attachSchema: () => attachSchema,
@@ -15178,9 +21547,9 @@ function assertNever(_x) {
   throw new Error("Unexpected value in exhaustive check");
 }
 function assert(_) {}
-function getEnumValues(entries4) {
-  const numericValues = Object.values(entries4).filter((v) => typeof v === "number");
-  const values = Object.entries(entries4).filter(([k, _]) => numericValues.indexOf(+k) === -1).map(([_, v]) => v);
+function getEnumValues(entries) {
+  const numericValues = Object.values(entries).filter((v) => typeof v === "number");
+  const values = Object.entries(entries).filter(([k, _]) => numericValues.indexOf(+k) === -1).map(([_, v]) => v);
   return values;
 }
 function joinValues(array, separator = "|") {
@@ -15206,7 +21575,7 @@ class Cached {
     return this._value;
   }
 }
-function cached3(getter) {
+function cached(getter) {
   return new Cached(getter);
 }
 function nullish(input) {
@@ -15282,9 +21651,9 @@ function putProp(target, key, value) {
   else
     target[key] = value;
 }
-function mirrorShape(target, source, keys4, wrap2) {
+function mirrorShape(target, source, keys2, wrap2) {
   const raw = sourceShape(source);
-  for (const key of keys4) {
+  for (const key of keys2) {
     const desc = Object.getOwnPropertyDescriptor(raw, key);
     if (!desc.enumerable)
       continue;
@@ -15325,12 +21694,12 @@ function getElementAtPath(obj, path2) {
   return path2.reduce((acc, key) => acc?.[key], obj);
 }
 function promiseAllObject(promisesObj) {
-  const keys4 = Object.keys(promisesObj);
-  const promises = keys4.map((key) => promisesObj[key]);
+  const keys2 = Object.keys(promisesObj);
+  const promises = keys2.map((key) => promisesObj[key]);
   return Promise.all(promises).then((results) => {
     const resolvedObj = {};
-    for (let i = 0;i < keys4.length; i++) {
-      resolvedObj[keys4[i]] = results[i];
+    for (let i = 0;i < keys2.length; i++) {
+      resolvedObj[keys2[i]] = results[i];
     }
     return resolvedObj;
   });
@@ -15353,7 +21722,7 @@ var captureStackTrace = "captureStackTrace" in Error ? Error.captureStackTrace :
 function isObject(data) {
   return typeof data === "object" && data !== null && !Array.isArray(data);
 }
-var allowsEval = /* @__PURE__ */ cached3(() => {
+var allowsEval = /* @__PURE__ */ cached(() => {
   if (globalConfig.jitless) {
     return false;
   }
@@ -15551,15 +21920,15 @@ function pick(schema, mask) {
 }
 function maskedKeys(schema, mask) {
   const raw = sourceShape(schema);
-  const keys4 = [];
+  const keys2 = [];
   for (const key of Reflect.ownKeys(mask)) {
     if (!Object.getOwnPropertyDescriptor(raw, key)?.enumerable) {
       throw new Error(`Unrecognized key: "${String(key)}"`);
     }
     if (mask[key])
-      keys4.push(key);
+      keys2.push(key);
   }
-  return keys4;
+  return keys2;
 }
 function omit(schema, mask) {
   const currDef = schema._zod.def;
@@ -15587,9 +21956,9 @@ function extend(schema, shape) {
       }
     }
   }
-  return clone(schema, mergeDefs(schema._zod.def, { shape: extended3(schema, shape) }));
+  return clone(schema, mergeDefs(schema._zod.def, { shape: extended(schema, shape) }));
 }
-function extended3(schema, shape) {
+function extended(schema, shape) {
   const newShape = {};
   mirrorShape(newShape, schema, Reflect.ownKeys(sourceShape(schema)));
   mirrorProps(newShape, shape);
@@ -15599,7 +21968,7 @@ function safeExtend(schema, shape) {
   if (!isPlainObject(shape)) {
     throw new Error("Invalid input to safeExtend: expected a plain object");
   }
-  return clone(schema, mergeDefs(schema._zod.def, { shape: extended3(schema, shape) }));
+  return clone(schema, mergeDefs(schema._zod.def, { shape: extended(schema, shape) }));
 }
 function merge(a, b) {
   if (!b?._zod?.def) {
@@ -15620,12 +21989,12 @@ function merge(a, b) {
   });
   return clone(a, def);
 }
-function partial(Class, schema, mask, name2 = "partial") {
+function partial(Class, schema, mask, name = "partial") {
   const currDef = schema._zod.def;
   const checks = currDef.checks;
   const hasChecks = checks && checks.length > 0;
   if (hasChecks) {
-    throw new Error(`.${name2}() cannot be used on object schemas containing refinements`);
+    throw new Error(`.${name}() cannot be used on object schemas containing refinements`);
   }
   const selected = mask ? new Set(maskedKeys(schema, mask)) : undefined;
   const newShape = {};
@@ -15933,7 +22302,7 @@ function constantCatch(value) {
   return fn;
 }
 
-// node_modules/zod/v4/core/core.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/core/core.js
 var _a;
 var NEVER = /* @__PURE__ */ Object.freeze({
   status: "aborted"
@@ -15960,7 +22329,7 @@ function newError(Definition) {
   }
   return new Definition;
 }
-function $constructor(name2, initializer, proto, params) {
+function $constructor(name, initializer, proto, params) {
   const zodProto = {};
   function Internals(def) {
     this.def = def;
@@ -15978,10 +22347,10 @@ function $constructor(name2, initializer, proto, params) {
       } finally {
         _zodDesc.value = undefined;
       }
-    } else if (inst._zod.traits.has(name2)) {
+    } else if (inst._zod.traits.has(name)) {
       return;
     }
-    inst._zod.traits.add(name2);
+    inst._zod.traits.add(name);
     initializer(inst, def);
     if (initialized) {
       const own2 = Object.getPrototypeOf(inst);
@@ -16008,7 +22377,7 @@ function $constructor(name2, initializer, proto, params) {
 
   class Definition extends Parent {
   }
-  Object.defineProperty(Definition, "name", { value: name2 });
+  Object.defineProperty(Definition, "name", { value: name });
   function _(def) {
     const inst = params?.Parent ? newError(Definition) : this;
     init(inst, def);
@@ -16029,10 +22398,10 @@ function $constructor(name2, initializer, proto, params) {
     value: (inst) => {
       if (params?.Parent && inst instanceof params.Parent)
         return true;
-      return inst?._zod?.traits?.has(name2);
+      return inst?._zod?.traits?.has(name);
     }
   });
-  Object.defineProperty(_, "name", { value: name2 });
+  Object.defineProperty(_, "name", { value: name });
   return _;
 }
 var $brand = /* @__PURE__ */ Symbol("zod_brand");
@@ -16044,8 +22413,8 @@ class $ZodAsyncError extends Error {
 }
 
 class $ZodEncodeError extends Error {
-  constructor(name2) {
-    super(`Encountered unidirectional transform during encode: ${name2}`);
+  constructor(name) {
+    super(`Encountered unidirectional transform during encode: ${name}`);
     this.name = "ZodEncodeError";
   }
 }
@@ -16056,7 +22425,7 @@ function config(newConfig) {
     Object.assign(globalConfig, newConfig);
   return globalConfig;
 }
-// node_modules/zod/v4/core/errors.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/core/errors.js
 function _getMessage() {
   const internals = this._zod;
   internals.message ?? (internals.message = JSON.stringify(internals.def, jsonStringifyReplacer, 2));
@@ -16249,7 +22618,7 @@ function prettifyError(error) {
 `);
 }
 
-// node_modules/zod/v4/core/parse.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/core/parse.js
 function finalizeParams(callee, params) {
   return { callee: params?.callee ?? callee, Err: params?.Err };
 }
@@ -16269,7 +22638,7 @@ var _parse = (_Err) => {
   };
   return fn;
 };
-var parse5 = /* @__PURE__ */ _parse($ZodRealError);
+var parse = /* @__PURE__ */ _parse($ZodRealError);
 var _parseAsync = (_Err) => {
   const fn = async (schema, value, _ctx, params) => {
     const ctx2 = _ctx ? { ..._ctx, async: true } : { async: true };
@@ -16357,18 +22726,18 @@ var validateAsync = async (schema, value, _ctx) => {
   return result.issues.length === 0;
 };
 var _encode = (_Err) => {
-  const parse6 = _parse(_Err);
+  const parse2 = _parse(_Err);
   const fn = (schema, value, _ctx, _params) => {
     const ctx2 = _ctx ? { ..._ctx, direction: "backward" } : { direction: "backward" };
-    return parse6(schema, value, ctx2, finalizeParams(fn, _params));
+    return parse2(schema, value, ctx2, finalizeParams(fn, _params));
   };
   return fn;
 };
 var encode = /* @__PURE__ */ _encode($ZodRealError);
 var _decode = (_Err) => {
-  const parse6 = _parse(_Err);
+  const parse2 = _parse(_Err);
   const fn = (schema, value, _ctx, _params) => {
-    return parse6(schema, value, _ctx, finalizeParams(fn, _params));
+    return parse2(schema, value, _ctx, finalizeParams(fn, _params));
   };
   return fn;
 };
@@ -16408,7 +22777,7 @@ var _safeDecodeAsync = (_Err) => async (schema, value, _ctx) => {
   return _safeParseAsync(_Err)(schema, value, _ctx);
 };
 var safeDecodeAsync = /* @__PURE__ */ _safeDecodeAsync($ZodRealError);
-// node_modules/zod/v4/core/regexes.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/core/regexes.js
 var exports_regexes = {};
 __export(exports_regexes, {
   xid: () => xid,
@@ -16580,7 +22949,7 @@ var sha512_hex = /^[0-9a-fA-F]{128}$/;
 var sha512_base64 = /* @__PURE__ */ fixedBase64(86, "==");
 var sha512_base64url = /* @__PURE__ */ fixedBase64url(86);
 
-// node_modules/zod/v4/core/checks.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/core/checks.js
 var $ZodCheck = /* @__PURE__ */ $constructor("$ZodCheck", (inst, def) => {
   var _a2;
   inst._zod ?? (inst._zod = {});
@@ -17007,16 +23376,16 @@ var $ZodCheckProperties = /* @__PURE__ */ $constructor("$ZodCheckProperties", (i
   hide(inst, Symbol.iterator, function* () {
     yield inst;
   });
-  let entries4;
+  let entries;
   inst._zod.check = (payload) => {
     if (payload.value == null) {
       payload.issues.push({ expected: "object", code: "invalid_type", input: payload.value, inst });
       return;
     }
-    entries4 ?? (entries4 = Reflect.ownKeys(def.shape).map((key) => [key, def.shape[key]]));
+    entries ?? (entries = Reflect.ownKeys(def.shape).map((key) => [key, def.shape[key]]));
     const input = payload.value;
     let proms;
-    for (const [key, schema] of entries4) {
+    for (const [key, schema] of entries) {
       const result = schema._zod.run({ value: input[key], issues: [] }, {});
       if (result instanceof Promise) {
         proms ?? (proms = []);
@@ -17054,7 +23423,7 @@ var $ZodCheckOverwrite = /* @__PURE__ */ $constructor("$ZodCheckOverwrite", (ins
   };
 });
 
-// node_modules/zod/v4/core/doc.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/core/doc.js
 class Doc {
   constructor(args = [], closed = {}) {
     this.content = [];
@@ -17096,14 +23465,14 @@ ${content.join(`
   }
 }
 
-// node_modules/zod/v4/core/versions.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/core/versions.js
 var version = {
   major: 4,
   minor: 6,
-  patch: 6
+  patch: 7
 };
 
-// node_modules/zod/v4/core/schemas.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/core/schemas.js
 var $ZodType = /* @__PURE__ */ $constructor("$ZodType", (inst, def) => {
   var _a2;
   inst ?? (inst = {});
@@ -17854,7 +24223,7 @@ function capSize(inst, size) {
   if (!caps.length)
     return;
   const cap = Math.min(...caps.map((c) => c[0]));
-  const parse6 = inst._zod.parse;
+  const parse2 = inst._zod.parse;
   inst._zod.parse = (payload, ctx2) => {
     const n = size(payload.value);
     if (n > cap && !ctx2?.skipChecks && ctx2?.direction !== "backward") {
@@ -17868,17 +24237,17 @@ function capSize(inst, size) {
         }
       }
     }
-    return parse6(payload, ctx2);
+    return parse2(payload, ctx2);
   };
 }
 var arraySize = (input) => Array.isArray(input) ? input.length : -1;
 var mapSize = (input) => input instanceof Map ? input.size : -1;
 var setSize = (input) => input instanceof Set ? input.size : -1;
-function handleArrayResult(result, final, index4) {
+function handleArrayResult(result, final, index) {
   if (result.issues.length) {
-    final.issues.push(...prefixIssues(index4, result.issues));
+    final.issues.push(...prefixIssues(index, result.issues));
   }
-  final.value[index4] = result.value;
+  final.value[index] = result.value;
 }
 var $ZodArray = /* @__PURE__ */ $constructor("$ZodArray", (inst, def) => {
   $ZodType.init(inst, def);
@@ -17952,10 +24321,10 @@ function handlePropertyResult(result, final, key, input, optin, optout) {
 }
 var NO_SYMBOL_KEYS = [];
 function normalizeDef(def) {
-  const keys4 = Object.keys(def.shape);
+  const keys2 = Object.keys(def.shape);
   const ownSymbols = Object.getOwnPropertySymbols(def.shape);
   const symbolKeys = ownSymbols.length ? ownSymbols : NO_SYMBOL_KEYS;
-  const allKeys = symbolKeys.length ? [...keys4, ...symbolKeys] : keys4;
+  const allKeys = symbolKeys.length ? [...keys2, ...symbolKeys] : keys2;
   for (const k of allKeys) {
     if (!def.shape?.[k]?._zod?.traits?.has("$ZodType")) {
       throw new Error(`Invalid element at key "${String(k)}": expected a Zod schema`);
@@ -17966,8 +24335,8 @@ function normalizeDef(def) {
     ...def,
     allKeys,
     symbolKeys,
-    keySet: new Set(keys4),
-    numKeys: keys4.length,
+    keySet: new Set(keys2),
+    numKeys: keys2.length,
     optionalKeys: new Set(okeys)
   };
 }
@@ -18023,16 +24392,16 @@ var $ZodObject = /* @__PURE__ */ $constructor("$ZodObject", (inst, def) => {
   const desc = Object.getOwnPropertyDescriptor(def, "shape");
   const sh = desc?.get ? desc.get.raw : def.shape ?? {};
   if (sh) {
-    const get11 = () => {
+    const get = () => {
       const newSh = { ...sh };
       Object.defineProperty(def, "shape", { value: newSh });
-      get11.raw = newSh;
+      get.raw = newSh;
       return newSh;
     };
-    get11.raw = sh;
-    Object.defineProperty(def, "shape", { get: get11 });
+    get.raw = sh;
+    Object.defineProperty(def, "shape", { get });
   }
-  const _normalized = cached3(() => normalizeDef(def));
+  const _normalized = cached(() => normalizeDef(def));
   defineLazyInternal(inst, "propValues", (zod) => {
     const shape = zod.def.shape;
     const propValues = {};
@@ -18099,7 +24468,7 @@ var $ZodObject = /* @__PURE__ */ $constructor("$ZodObject", (inst, def) => {
 var $ZodObjectJIT = /* @__PURE__ */ $constructor("$ZodObjectJIT", (inst, def) => {
   $ZodObject.init(inst, def);
   const superParse = inst._zod.parse;
-  const _normalized = cached3(() => normalizeDef(def));
+  const _normalized = cached(() => normalizeDef(def));
   const memo = globalConfig.memoizer;
   const generateFastpass = (shape) => {
     const normalized = _normalized.value;
@@ -18408,7 +24777,7 @@ var $ZodDiscriminatedUnion = /* @__PURE__ */ $constructor("$ZodDiscriminatedUnio
       throw new Error(`Invalid discriminated union option at index "${i}"`);
     }
   });
-  const disc = cached3(() => discriminatorMap(def));
+  const disc = cached(() => discriminatorMap(def));
   inst._zod.parse = (payload, ctx2) => {
     const input = payload.value;
     if (!isObject(input)) {
@@ -18488,14 +24857,14 @@ function mergeValues(a, b) {
       return { valid: false, mergeErrorPath: [] };
     }
     const newArray = [];
-    for (let index4 = 0;index4 < a.length; index4++) {
-      const itemA = a[index4];
-      const itemB = b[index4];
+    for (let index = 0;index < a.length; index++) {
+      const itemA = a[index];
+      const itemB = b[index];
       const sharedValue = mergeValues(itemA, itemB);
       if (!sharedValue.valid) {
         return {
           valid: false,
-          mergeErrorPath: [index4, ...sharedValue.mergeErrorPath]
+          mergeErrorPath: [index, ...sharedValue.mergeErrorPath]
         };
       }
       newArray.push(sharedValue.data);
@@ -18509,19 +24878,19 @@ function handleIntersectionResults(result, left, right) {
   let unrecIssue;
   const keyIssues = new Map;
   const collect = (iss, side) => {
-    let keys4;
+    let keys2;
     if (iss.code === "unrecognized_keys" && !iss.path?.length) {
       unrecIssue ?? (unrecIssue = iss);
-      keys4 = iss.keys;
+      keys2 = iss.keys;
     } else if (iss.code === "invalid_key" && iss.origin === "record" && iss.path?.length === 1) {
       const k = String(iss.path[0]);
       if (!keyIssues.has(k))
         keyIssues.set(k, iss);
-      keys4 = [k];
+      keys2 = [k];
     } else {
       return false;
     }
-    for (const k of keys4) {
+    for (const k of keys2) {
       if (!unrecKeys.has(k))
         unrecKeys.set(k, {});
       unrecKeys.get(k)[side] = true;
@@ -18646,11 +25015,11 @@ function getTupleOptStart(items, key) {
   }
   return 0;
 }
-function handleTupleResult(result, final, index4) {
+function handleTupleResult(result, final, index) {
   if (result.issues.length) {
-    final.issues.push(...prefixIssues(index4, result.issues));
+    final.issues.push(...prefixIssues(index, result.issues));
   }
-  final.value[index4] = result.value;
+  final.value[index] = result.value;
 }
 function handleTupleResults(itemResults, final, items, input, optoutStart) {
   for (let i = 0;i < items.length; i++) {
@@ -19411,10 +25780,10 @@ var $ZodFunction = /* @__PURE__ */ $constructor("$ZodFunction", (inst, def) => {
       throw new Error("implement() must be called with a function");
     }
     return Object.defineProperty(function(...args) {
-      const parsedArgs = inst._def.input ? parse5(inst._def.input, args) : args;
+      const parsedArgs = inst._def.input ? parse(inst._def.input, args) : args;
       const result = Reflect.apply(func, this, parsedArgs);
       if (inst._def.output) {
-        return parse5(inst._def.output, result);
+        return parse(inst._def.output, result);
       }
       return result;
     }, "_zod", { value: inst._zod, enumerable: false });
@@ -19532,7 +25901,7 @@ function handleRefineResult(result, payload, input, inst) {
     payload.issues.push(issue(_iss));
   }
 }
-// node_modules/zod/v4/core/memoizer.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/core/memoizer.js
 class $ZodCyclicError extends Error {
   constructor() {
     super(`Cannot parse a reference cycle that closes through a transform`);
@@ -19548,17 +25917,17 @@ function cloneIssues(issues) {
   return issues.map((iss) => iss.path ? { ...iss, path: iss.path.slice() } : { ...iss });
 }
 var recursive = /* @__PURE__ */ new WeakMap;
-var NONE2 = 0;
+var NONE = 0;
 var ASSUMED = 1;
 var PROVEN = 2;
 function isRecursive(inst, stack, resolve) {
-  const cached4 = recursive.get(inst);
-  if (cached4 !== undefined)
-    return cached4 ? PROVEN : NONE2;
+  const cached2 = recursive.get(inst);
+  if (cached2 !== undefined)
+    return cached2 ? PROVEN : NONE;
   if (stack.has(inst))
     return PROVEN;
   stack.add(inst);
-  let result = NONE2;
+  let result = NONE;
   const check = (child) => {
     if (result !== PROVEN && child?._zod) {
       const answer = isRecursive(child, stack, resolve);
@@ -19567,12 +25936,12 @@ function isRecursive(inst, stack, resolve) {
     }
   };
   const shape = (sh, spread) => {
-    let answer = NONE2;
+    let answer = NONE;
     for (const key of Reflect.ownKeys(sh)) {
       const desc = Object.getOwnPropertyDescriptor(sh, key);
       if (spread && !desc.enumerable)
         continue;
-      const child = desc.get ? ASSUMED : desc.value?._zod ? isRecursive(desc.value, stack, resolve) : NONE2;
+      const child = desc.get ? ASSUMED : desc.value?._zod ? isRecursive(desc.value, stack, resolve) : NONE;
       if (child > answer)
         answer = child;
     }
@@ -19685,7 +26054,7 @@ function settle(inst, answer) {
   return answer;
 }
 function isRecursiveSchema(inst) {
-  return isRecursive(inst, new Set, true) !== NONE2;
+  return isRecursive(inst, new Set, true) !== NONE;
 }
 function bucketFor(state, inst) {
   let bucket = state.buckets.get(inst);
@@ -19735,7 +26104,7 @@ var memo = {
       const wrapped = (payload, ctx2) => {
         if (isRecursiveInst === undefined) {
           const walked = isRecursive(inst, new Set, false);
-          if (walked === NONE2) {
+          if (walked === NONE) {
             inst._zod.parse = base;
             if (inst._zod.run === wrapped)
               inst._zod.run = base;
@@ -19804,7 +26173,7 @@ function isBackEdge(ctx2, value) {
   const backEdges = ctx2[STATE]?.backEdges;
   return backEdges !== undefined && isRef(value) && backEdges.has(value);
 }
-// node_modules/zod/v4/locales/index.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/index.js
 var exports_locales = {};
 __export(exports_locales, {
   zhTW: () => zh_TW_default,
@@ -19872,7 +26241,7 @@ __export(exports_locales, {
   ar: () => ar_default
 });
 
-// node_modules/zod/v4/locales/ar.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/ar.js
 var error = () => {
   const Sizable = {
     string: { unit: "حرف", verb: "أن يحوي" },
@@ -19983,7 +26352,7 @@ function ar_default() {
     localeError: error()
   };
 }
-// node_modules/zod/v4/locales/az.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/az.js
 var error2 = () => {
   const Sizable = {
     string: { unit: "simvol", verb: "olmalıdır" },
@@ -20093,7 +26462,7 @@ function az_default() {
     localeError: error2()
   };
 }
-// node_modules/zod/v4/locales/be.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/be.js
 function getBelarusianPlural(count, one, few, many) {
   const absCount = Math.abs(count);
   const lastDigit = absCount % 10;
@@ -20261,7 +26630,7 @@ function be_default() {
     localeError: error3()
   };
 }
-// node_modules/zod/v4/locales/bg.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/bg.js
 var error4 = () => {
   const Sizable = {
     string: { unit: "символа", verb: "да съдържа" },
@@ -20386,7 +26755,7 @@ function bg_default() {
     localeError: error4()
   };
 }
-// node_modules/zod/v4/locales/bn.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/bn.js
 var error5 = () => {
   const Sizable = {
     string: { unit: "অক্ষর", verb: "থাকতে হবে" },
@@ -20499,7 +26868,7 @@ function bn_default() {
     localeError: error5()
   };
 }
-// node_modules/zod/v4/locales/ca.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/ca.js
 var error6 = () => {
   const Sizable = {
     string: { unit: "caràcters", verb: "contenir" },
@@ -20611,7 +26980,7 @@ function ca_default() {
     localeError: error6()
   };
 }
-// node_modules/zod/v4/locales/ckb.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/ckb.js
 var error7 = () => {
   const Sizable = {
     string: { unit: "پیت", verb: "بێت" },
@@ -20743,7 +27112,7 @@ function ckb_default() {
     localeError: error7()
   };
 }
-// node_modules/zod/v4/locales/cs.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/cs.js
 var error8 = () => {
   const Sizable = {
     string: { unit: "znaků", verb: "mít" },
@@ -20859,7 +27228,7 @@ function cs_default() {
     localeError: error8()
   };
 }
-// node_modules/zod/v4/locales/da.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/da.js
 var error9 = () => {
   const Sizable = {
     string: { unit: "tegn", verb: "havde" },
@@ -20979,7 +27348,7 @@ function da_default() {
     localeError: error9()
   };
 }
-// node_modules/zod/v4/locales/de.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/de.js
 var error10 = () => {
   const Sizable = {
     string: { unit: "Zeichen", verb: "zu haben" },
@@ -21092,7 +27461,7 @@ function de_default() {
     localeError: error10()
   };
 }
-// node_modules/zod/v4/locales/el.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/el.js
 var error11 = () => {
   const Sizable = {
     string: { unit: "χαρακτήρες", verb: "να έχει" },
@@ -21204,7 +27573,7 @@ function el_default() {
     localeError: error11()
   };
 }
-// node_modules/zod/v4/locales/en.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/en.js
 var error12 = () => {
   const Sizable = {
     string: { unit: "characters", verb: "to have" },
@@ -21326,7 +27695,7 @@ function en_default() {
     localeError: error12()
   };
 }
-// node_modules/zod/v4/locales/eo.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/eo.js
 var error13 = () => {
   const Sizable = {
     string: { unit: "karaktrojn", verb: "havi" },
@@ -21440,7 +27809,7 @@ function eo_default() {
     localeError: error13()
   };
 }
-// node_modules/zod/v4/locales/es.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/es.js
 var error14 = () => {
   const Sizable = {
     string: { unit: "caracteres", verb: "tener" },
@@ -21576,7 +27945,7 @@ function es_default() {
     localeError: error14()
   };
 }
-// node_modules/zod/v4/locales/fa.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/fa.js
 var error15 = () => {
   const Sizable = {
     string: { unit: "کاراکتر", verb: "داشته باشد" },
@@ -21695,7 +28064,7 @@ function fa_default() {
     localeError: error15()
   };
 }
-// node_modules/zod/v4/locales/fi.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/fi.js
 var error16 = () => {
   const Sizable = {
     string: { unit: "merkkiä", subject: "merkkijonon" },
@@ -21812,7 +28181,7 @@ function fi_default() {
     localeError: error16()
   };
 }
-// node_modules/zod/v4/locales/fr.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/fr.js
 var error17 = () => {
   const Sizable = {
     string: { unit: "caractères", verb: "avoir" },
@@ -21941,7 +28310,7 @@ function fr_default() {
     localeError: error17()
   };
 }
-// node_modules/zod/v4/locales/fr-CA.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/fr-CA.js
 var error18 = () => {
   const Sizable = {
     string: { unit: "caractères", verb: "avoir" },
@@ -22053,7 +28422,7 @@ function fr_CA_default() {
     localeError: error18()
   };
 }
-// node_modules/zod/v4/locales/gu.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/gu.js
 var error19 = () => {
   const Sizable = {
     string: { unit: "અક્ષર", verb: "હોવા જોઈએ" },
@@ -22166,7 +28535,7 @@ function gu_default() {
     localeError: error19()
   };
 }
-// node_modules/zod/v4/locales/he.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/he.js
 var error20 = () => {
   const TypeNames = {
     string: { label: "מחרוזת", gender: "f" },
@@ -22366,7 +28735,7 @@ function he_default() {
     localeError: error20()
   };
 }
-// node_modules/zod/v4/locales/hi.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/hi.js
 var error21 = () => {
   const Sizable = {
     string: { unit: "अक्षर", verb: "रखने के लिए" },
@@ -22477,7 +28846,7 @@ function hi_default() {
     localeError: error21()
   };
 }
-// node_modules/zod/v4/locales/hr.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/hr.js
 var error22 = () => {
   const Sizable = {
     string: { unit: "znakova", verb: "imati" },
@@ -22603,7 +28972,7 @@ function hr_default() {
     localeError: error22()
   };
 }
-// node_modules/zod/v4/locales/hu.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/hu.js
 var error23 = () => {
   const Sizable = {
     string: { unit: "karakter", verb: "legyen" },
@@ -22716,7 +29085,7 @@ function hu_default() {
     localeError: error23()
   };
 }
-// node_modules/zod/v4/locales/hy.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/hy.js
 function getArmenianPlural(count, one, many) {
   return Math.abs(count) === 1 ? one : many;
 }
@@ -22874,7 +29243,7 @@ function hy_default() {
     localeError: error24()
   };
 }
-// node_modules/zod/v4/locales/id.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/id.js
 var error25 = () => {
   const Sizable = {
     string: { unit: "karakter", verb: "memiliki" },
@@ -22985,7 +29354,7 @@ function id_default() {
     localeError: error25()
   };
 }
-// node_modules/zod/v4/locales/is.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/is.js
 var error26 = () => {
   const Sizable = {
     string: { unit: "stafi", verb: "að hafa" },
@@ -23099,7 +29468,7 @@ function is_default() {
     localeError: error26()
   };
 }
-// node_modules/zod/v4/locales/it.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/it.js
 var error27 = () => {
   const Sizable = {
     string: { unit: "caratteri", verb: "avere" },
@@ -23212,7 +29581,7 @@ function it_default() {
     localeError: error27()
   };
 }
-// node_modules/zod/v4/locales/ja.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/ja.js
 var error28 = () => {
   const Sizable = {
     string: { unit: "文字", verb: "である" },
@@ -23324,7 +29693,7 @@ function ja_default() {
     localeError: error28()
   };
 }
-// node_modules/zod/v4/locales/ka.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/ka.js
 var error29 = () => {
   const Sizable = {
     string: { unit: "სიმბოლო", verb: "უნდა შეიცავდეს" },
@@ -23441,7 +29810,7 @@ function ka_default() {
     localeError: error29()
   };
 }
-// node_modules/zod/v4/locales/km.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/km.js
 var error30 = () => {
   const Sizable = {
     string: { unit: "តួអក្សរ", verb: "គួរមាន" },
@@ -23557,11 +29926,11 @@ function km_default() {
   };
 }
 
-// node_modules/zod/v4/locales/kh.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/kh.js
 function kh_default() {
   return km_default();
 }
-// node_modules/zod/v4/locales/kn.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/kn.js
 var error31 = () => {
   const Sizable = {
     string: { unit: "ಅಕ್ಷರಗಳು", verb: "ಹೊಂದಲು" },
@@ -23674,7 +30043,7 @@ function kn_default() {
     localeError: error31()
   };
 }
-// node_modules/zod/v4/locales/ko.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/ko.js
 var error32 = () => {
   const Sizable = {
     string: { unit: "문자", verb: "to have" },
@@ -23790,7 +30159,7 @@ function ko_default() {
     localeError: error32()
   };
 }
-// node_modules/zod/v4/locales/lt.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/lt.js
 var capitalizeFirstCharacter = (text) => {
   return text.charAt(0).toUpperCase() + text.slice(1);
 };
@@ -23997,7 +30366,7 @@ function lt_default() {
     localeError: error33()
   };
 }
-// node_modules/zod/v4/locales/mk.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/mk.js
 var error34 = () => {
   const Sizable = {
     string: { unit: "знаци", verb: "да имаат" },
@@ -24111,7 +30480,7 @@ function mk_default() {
     localeError: error34()
   };
 }
-// node_modules/zod/v4/locales/ms.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/ms.js
 var error35 = () => {
   const Sizable = {
     string: { unit: "aksara", verb: "mempunyai" },
@@ -24223,7 +30592,7 @@ function ms_default() {
     localeError: error35()
   };
 }
-// node_modules/zod/v4/locales/ne.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/ne.js
 var error36 = () => {
   const Sizable = {
     string: { unit: "अक्षर", verb: "हुनुपर्छ" },
@@ -24334,7 +30703,7 @@ function ne_default() {
     localeError: error36()
   };
 }
-// node_modules/zod/v4/locales/nl.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/nl.js
 var error37 = () => {
   const Sizable = {
     string: { unit: "tekens", verb: "heeft" },
@@ -24449,7 +30818,7 @@ function nl_default() {
     localeError: error37()
   };
 }
-// node_modules/zod/v4/locales/nn.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/nn.js
 var error38 = () => {
   const Sizable = {
     string: { unit: "teikn", verb: "å ha" },
@@ -24562,7 +30931,7 @@ function nn_default() {
     localeError: error38()
   };
 }
-// node_modules/zod/v4/locales/no.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/no.js
 var error39 = () => {
   const Sizable = {
     string: { unit: "tegn", verb: "å ha" },
@@ -24675,7 +31044,7 @@ function no_default() {
     localeError: error39()
   };
 }
-// node_modules/zod/v4/locales/ota.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/ota.js
 var error40 = () => {
   const Sizable = {
     string: { unit: "harf", verb: "olmalıdır" },
@@ -24789,7 +31158,7 @@ function ota_default() {
     localeError: error40()
   };
 }
-// node_modules/zod/v4/locales/ps.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/ps.js
 var error41 = () => {
   const Sizable = {
     string: { unit: "توکي", verb: "ولري" },
@@ -24908,7 +31277,7 @@ function ps_default() {
     localeError: error41()
   };
 }
-// node_modules/zod/v4/locales/pl.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/pl.js
 var error42 = () => {
   const Sizable = {
     string: { unit: "znaków", verb: "mieć" },
@@ -25022,7 +31391,7 @@ function pl_default() {
     localeError: error42()
   };
 }
-// node_modules/zod/v4/locales/pt.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/pt.js
 var error43 = () => {
   const Sizable = {
     string: { unit: "caracteres" },
@@ -25164,7 +31533,7 @@ function pt_default() {
     localeError: error43()
   };
 }
-// node_modules/zod/v4/locales/pt-BR.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/pt-BR.js
 var error44 = () => {
   const Sizable = {
     string: { unit: "caracteres" },
@@ -25307,7 +31676,7 @@ function pt_BR_default() {
     localeError: error44()
   };
 }
-// node_modules/zod/v4/locales/ro.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/ro.js
 var error45 = () => {
   const Sizable = {
     string: { unit: "caractere", verb: "să aibă" },
@@ -25429,7 +31798,7 @@ function ro_default() {
     localeError: error45()
   };
 }
-// node_modules/zod/v4/locales/ru.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/ru.js
 function getRussianPlural(count, one, few, many) {
   const absCount = Math.abs(count);
   const lastDigit = absCount % 10;
@@ -25597,7 +31966,7 @@ function ru_default() {
     localeError: error46()
   };
 }
-// node_modules/zod/v4/locales/sk.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/sk.js
 var error47 = () => {
   const Sizable = {
     string: { unit: "znakov", verb: "mať" },
@@ -25713,7 +32082,7 @@ function sk_default() {
     localeError: error47()
   };
 }
-// node_modules/zod/v4/locales/sl.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/sl.js
 var error48 = () => {
   const Sizable = {
     string: { unit: "znakov", verb: "imeti" },
@@ -25827,7 +32196,7 @@ function sl_default() {
     localeError: error48()
   };
 }
-// node_modules/zod/v4/locales/sv.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/sv.js
 var error49 = () => {
   const Sizable = {
     string: { unit: "tecken", verb: "att ha" },
@@ -25942,7 +32311,7 @@ function sv_default() {
     localeError: error49()
   };
 }
-// node_modules/zod/v4/locales/ta.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/ta.js
 var error50 = () => {
   const Sizable = {
     string: { unit: "எழுத்துக்கள்", verb: "கொண்டிருக்க வேண்டும்" },
@@ -26057,7 +32426,7 @@ function ta_default() {
     localeError: error50()
   };
 }
-// node_modules/zod/v4/locales/tg.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/tg.js
 var error51 = () => {
   const Sizable = {
     string: { unit: "аломат", verb: "дошта бошад" },
@@ -26173,7 +32542,7 @@ function tg_default() {
     localeError: error51()
   };
 }
-// node_modules/zod/v4/locales/th.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/th.js
 var error52 = () => {
   const Sizable = {
     string: { unit: "ตัวอักษร", verb: "ควรมี" },
@@ -26288,7 +32657,7 @@ function th_default() {
     localeError: error52()
   };
 }
-// node_modules/zod/v4/locales/tk.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/tk.js
 var error53 = () => {
   const Sizable = {
     string: { unit: "simwol", verb: "bolmaly" },
@@ -26395,7 +32764,7 @@ function tk_default() {
     localeError: error53()
   };
 }
-// node_modules/zod/v4/locales/tr.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/tr.js
 var error54 = () => {
   const Sizable = {
     string: { unit: "karakter", verb: "olmalı" },
@@ -26505,7 +32874,7 @@ function tr_default() {
     localeError: error54()
   };
 }
-// node_modules/zod/v4/locales/uk.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/uk.js
 var error55 = () => {
   const Sizable = {
     string: { unit: "символів", verb: "матиме" },
@@ -26619,11 +32988,11 @@ function uk_default() {
   };
 }
 
-// node_modules/zod/v4/locales/ua.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/ua.js
 function ua_default() {
   return uk_default();
 }
-// node_modules/zod/v4/locales/ur.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/ur.js
 var error56 = () => {
   const Sizable = {
     string: { unit: "حروف", verb: "ہونا" },
@@ -26738,7 +33107,7 @@ function ur_default() {
     localeError: error56()
   };
 }
-// node_modules/zod/v4/locales/uz.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/uz.js
 var error57 = () => {
   const Sizable = {
     string: { unit: "belgi", verb: "bo‘lishi kerak" },
@@ -26851,7 +33220,7 @@ function uz_default() {
     localeError: error57()
   };
 }
-// node_modules/zod/v4/locales/vi.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/vi.js
 var error58 = () => {
   const Sizable = {
     string: { unit: "ký tự", verb: "có" },
@@ -26964,7 +33333,7 @@ function vi_default() {
     localeError: error58()
   };
 }
-// node_modules/zod/v4/locales/zh-CN.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/zh-CN.js
 var error59 = () => {
   const Sizable = {
     string: { unit: "字符", verb: "包含" },
@@ -27078,7 +33447,7 @@ function zh_CN_default() {
     localeError: error59()
   };
 }
-// node_modules/zod/v4/locales/zh-TW.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/zh-TW.js
 var error60 = () => {
   const Sizable = {
     string: { unit: "字元", verb: "擁有" },
@@ -27190,7 +33559,7 @@ function zh_TW_default() {
     localeError: error60()
   };
 }
-// node_modules/zod/v4/locales/yo.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/locales/yo.js
 var error61 = () => {
   const Sizable = {
     string: { unit: "àmi", verb: "ní" },
@@ -27302,7 +33671,7 @@ function yo_default() {
     localeError: error61()
   };
 }
-// node_modules/zod/v4/core/registries.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/core/registries.js
 var _a2;
 var $output = /* @__PURE__ */ Symbol("ZodOutput");
 var $input = /* @__PURE__ */ Symbol("ZodInput");
@@ -27352,7 +33721,7 @@ function registry() {
 }
 (_a2 = globalThis).__zod_globalRegistry ?? (_a2.__zod_globalRegistry = registry());
 var globalRegistry = globalThis.__zod_globalRegistry;
-// node_modules/zod/v4/core/compile.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/core/compile.js
 var INVALID = Symbol.for("zod.compile.invalid");
 var FALLBACK_FLAG = Symbol.for("zod.compile.fallback");
 
@@ -27485,13 +33854,13 @@ ${code}
   return fn;
 }
 function addConstant(ctx2, value) {
-  for (const [name3, v] of ctx2.constants) {
+  for (const [name2, v] of ctx2.constants) {
     if (v === value)
-      return name3;
+      return name2;
   }
-  const name2 = `c${ctx2.constantCounter++}`;
-  ctx2.constants.set(name2, value);
-  return name2;
+  const name = `c${ctx2.constantCounter++}`;
+  ctx2.constants.set(name, value);
+  return name;
 }
 function addUserConstant(ctx2, fn) {
   ctx2.definite = false;
@@ -28109,13 +34478,13 @@ function generateObjectCheck(doc, ctx2, schema, accessor, buildsValue = true) {
   const def = schema._zod.def;
   doc.write(`if (typeof ${accessor} !== "object" || ${accessor} === null || Array.isArray(${accessor})) return INVALID;`);
   const shape = def.shape;
-  const keys4 = Object.keys(shape);
+  const keys2 = Object.keys(shape);
   const symbolKeys = Object.getOwnPropertySymbols(shape);
-  const allKeys = symbolKeys.length ? [...keys4, ...symbolKeys] : keys4;
+  const allKeys = symbolKeys.length ? [...keys2, ...symbolKeys] : keys2;
   const keyExpr = (k) => typeof k === "symbol" ? addConstant(ctx2, k) : esc(k);
   const propKey = (k) => typeof k === "symbol" ? `[${keyExpr(k)}]` : esc(k);
   const propShape = shape;
-  if (keys4.includes("__proto__")) {
+  if (keys2.includes("__proto__")) {
     throw new ZodCompileUnsupportedError('object shape key "__proto__"');
   }
   const propOutputs = new Map;
@@ -28157,7 +34526,7 @@ function generateObjectCheck(doc, ctx2, schema, accessor, buildsValue = true) {
   if (catchall) {
     const catchallType = catchall._zod.def.type;
     if (catchallType === "never") {
-      const condition = keys4.map((k) => `k !== ${esc(k)}`).join(" && ") || "true";
+      const condition = keys2.map((k) => `k !== ${esc(k)}`).join(" && ") || "true";
       doc.write(`for (const k in ${accessor}) {`);
       doc.indented((d) => {
         d.write(`if (${condition}) return INVALID;`);
@@ -28173,7 +34542,7 @@ function generateObjectCheck(doc, ctx2, schema, accessor, buildsValue = true) {
   const hasConditionalKeys = allKeys.some((k) => mayOmitUndefined(propShape[k]) || dropsWhenAbsent(propShape[k]));
   if (!buildsValue) {
     if (unknownKeysMode === "schema") {
-      const knownSet = keys4.length > 0 ? addConstant(ctx2, new Set(keys4)) : null;
+      const knownSet = keys2.length > 0 ? addConstant(ctx2, new Set(keys2)) : null;
       doc.write(`for (const k in ${accessor}) {`);
       doc.indented((d) => {
         d.write(`if (k === "__proto__") continue;`);
@@ -28205,7 +34574,7 @@ function generateObjectCheck(doc, ctx2, schema, accessor, buildsValue = true) {
     }
   }
   if (unknownKeysMode !== "none") {
-    const knownSet = keys4.length > 0 ? addConstant(ctx2, new Set(keys4)) : null;
+    const knownSet = keys2.length > 0 ? addConstant(ctx2, new Set(keys2)) : null;
     doc.write(`for (const k in ${accessor}) {`);
     doc.indented((d) => {
       d.write(`if (k === "__proto__") continue;`);
@@ -28958,7 +35327,7 @@ function generateTransformCheck(doc, ctx2, schema, accessor) {
   }
   return accessor;
 }
-// node_modules/zod/v4/core/api.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/core/api.js
 function snapshotChecks(def) {
   if (def.checks)
     def.checks = [...def.checks];
@@ -29511,12 +35880,12 @@ function _uppercase(params) {
     ...normalizeParams(params)
   });
 }
-function _includes(includes2, params) {
+function _includes(includes, params) {
   return new $ZodCheckIncludes({
     check: "string_format",
     format: "includes",
     ...normalizeParams(params),
-    includes: includes2
+    includes
   });
 }
 function _startsWith(prefix, params) {
@@ -29650,17 +36019,17 @@ function _set(Class2, valueType, params) {
   });
 }
 function _enum(Class2, values, params) {
-  const entries4 = Array.isArray(values) ? Object.fromEntries(values.map((v) => [v, v])) : values;
+  const entries = Array.isArray(values) ? Object.fromEntries(values.map((v) => [v, v])) : values;
   return new Class2({
     type: "enum",
-    entries: entries4,
+    entries,
     ...normalizeParams(params)
   });
 }
-function _nativeEnum(Class2, entries4, params) {
+function _nativeEnum(Class2, entries, params) {
   return new Class2({
     type: "enum",
-    entries: entries4,
+    entries,
     ...normalizeParams(params)
   });
 }
@@ -29895,7 +36264,7 @@ function _stringFormat(Class2, format, fnOrRegex, _params = {}) {
   const inst = new Class2(def);
   return inst;
 }
-// node_modules/zod/v4/core/to-json-schema.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/core/to-json-schema.js
 function assignProps(target, ...sources) {
   for (const source of sources) {
     for (const key of Reflect.ownKeys(source)) {
@@ -30098,8 +36467,8 @@ function compactTypeUnion(schema) {
     if (!option || typeof option !== "object")
       return;
     compactTypeUnion(option);
-    const keys4 = Object.keys(option);
-    if (keys4.length !== 1 || keys4[0] !== "type")
+    const keys2 = Object.keys(option);
+    if (keys2.length !== 1 || keys2[0] !== "type")
       return;
     const type = option.type;
     for (const member of Array.isArray(type) ? type : [type]) {
@@ -30418,7 +36787,7 @@ var createStandardJSONSchemaMethod = (schema, io, processors = {}) => (params) =
   extractDefs(ctx2, schema);
   return finalize(ctx2, schema);
 };
-// node_modules/zod/v4/core/json-schema-processors.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/core/json-schema-processors.js
 var narrowMin = (agg, key, value) => {
   if (agg[key] === undefined || value > agg[key])
     agg[key] = value;
@@ -30928,12 +37297,12 @@ function rewriteKeyNames(ctx2) {
   const rewrites = new Map;
   for (const record of pendingRecords.get(ctx2) ?? []) {
     const seen = ctx2.seen.get(record);
-    const names8 = (seen?.def ?? seen?.schema)?.propertyNames;
-    if (!names8 || names8 === true || rewrites.has(names8))
+    const names = (seen?.def ?? seen?.schema)?.propertyNames;
+    if (!names || names === true || rewrites.has(names))
       continue;
-    const rewritten = stringifyKeyNames(bySchema, names8, new Set);
-    if (rewritten !== names8)
-      rewrites.set(names8, rewritten);
+    const rewritten = stringifyKeyNames(bySchema, names, new Set);
+    if (rewritten !== names)
+      rewrites.set(names, rewritten);
   }
   if (!rewrites.size)
     return;
@@ -31161,7 +37530,7 @@ function toJSONSchema(input, params) {
   extractDefs(ctx2, input);
   return finalize(ctx2, input);
 }
-// node_modules/zod/v4/core/json-schema-generator.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/core/json-schema-generator.js
 class JSONSchemaGenerator {
   get metadataRegistry() {
     return this.ctx.metadataRegistry;
@@ -31222,9 +37591,9 @@ class JSONSchemaGenerator {
     return plainResult;
   }
 }
-// node_modules/zod/v4/core/json-schema.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/core/json-schema.js
 var exports_json_schema = {};
-// node_modules/zod/v4/classic/schemas.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/classic/schemas.js
 var exports_schemas2 = {};
 __export(exports_schemas2, {
   xor: () => xor,
@@ -31405,7 +37774,7 @@ __export(exports_schemas2, {
   ZodAny: () => ZodAny
 });
 
-// node_modules/zod/v4/classic/checks.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/classic/checks.js
 var exports_checks2 = {};
 __export(exports_checks2, {
   uppercase: () => _uppercase,
@@ -31440,7 +37809,7 @@ __export(exports_checks2, {
   endsWith: () => _endsWith
 });
 
-// node_modules/zod/v4/classic/errors.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/classic/errors.js
 var _installedErrorProtos = /* @__PURE__ */ new WeakSet([Object.prototype, Error.prototype]);
 function _lazyMethod(proto, key, make) {
   Object.defineProperty(proto, key, {
@@ -31486,8 +37855,8 @@ var ZodRealError = /* @__PURE__ */ $constructor("ZodError", initializer2, undefi
   Parent: Error
 });
 
-// node_modules/zod/v4/classic/parse.js
-var parse7 = /* @__PURE__ */ _parse(ZodRealError);
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/classic/parse.js
+var parse3 = /* @__PURE__ */ _parse(ZodRealError);
 var parseAsync2 = /* @__PURE__ */ _parseAsync(ZodRealError);
 var safeParse2 = /* @__PURE__ */ _safeParse(ZodRealError);
 var safeParseAsync2 = /* @__PURE__ */ _safeParseAsync(ZodRealError);
@@ -31500,7 +37869,7 @@ var safeDecode2 = /* @__PURE__ */ _safeDecode(ZodRealError);
 var safeEncodeAsync2 = /* @__PURE__ */ _safeEncodeAsync(ZodRealError);
 var safeDecodeAsync2 = /* @__PURE__ */ _safeDecodeAsync(ZodRealError);
 
-// node_modules/zod/v4/classic/schemas.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/classic/schemas.js
 function _ensureDefaultLocale() {
   if (!globalConfig.localeError)
     config(en_default());
@@ -31623,7 +37992,7 @@ var ZodType = /* @__PURE__ */ $constructor("ZodType", (inst, def) => {
     exports_util.own(this, "~standard", value);
   },
   parse: function _parse2(data, params) {
-    return parse7(this, data, params, { callee: _parse2 });
+    return parse3(this, data, params, { callee: _parse2 });
   },
   parseAsync: async function _parseAsync2(data, params) {
     return await parseAsync2(this, data, params, { callee: _parseAsync2 });
@@ -32535,11 +38904,11 @@ var ZodEnum = /* @__PURE__ */ $constructor("ZodEnum", (inst, def) => {
   inst._zod.processJSONSchema = (ctx2, json, params) => enumProcessor(inst, ctx2, json, params);
   inst.enum = def.entries;
   inst.options = [...inst._zod.values];
-  const keys4 = new Set(Object.keys(def.entries));
+  const keys2 = new Set(Object.keys(def.entries));
   inst.extract = (values, params) => {
     const newEntries = {};
     for (const value of values) {
-      if (keys4.has(value)) {
+      if (keys2.has(value)) {
         newEntries[value] = def.entries[value];
       } else
         throw new Error(`Key ${value} not found in enum`);
@@ -32554,7 +38923,7 @@ var ZodEnum = /* @__PURE__ */ $constructor("ZodEnum", (inst, def) => {
   inst.exclude = (values, params) => {
     const newEntries = { ...def.entries };
     for (const value of values) {
-      if (keys4.has(value)) {
+      if (keys2.has(value)) {
         delete newEntries[value];
       } else
         throw new Error(`Key ${value} not found in enum`);
@@ -32568,17 +38937,17 @@ var ZodEnum = /* @__PURE__ */ $constructor("ZodEnum", (inst, def) => {
   };
 });
 function _enum2(values, params) {
-  const entries4 = Array.isArray(values) ? Object.fromEntries(values.map((v) => [v, v])) : values;
+  const entries = Array.isArray(values) ? Object.fromEntries(values.map((v) => [v, v])) : values;
   return new ZodEnum({
     type: "enum",
-    entries: entries4,
+    entries,
     ...exports_util.normalizeParams(params)
   });
 }
-function nativeEnum(entries4, params) {
+function nativeEnum(entries, params) {
   return new ZodEnum({
     type: "enum",
-    entries: entries4,
+    entries,
     ...exports_util.normalizeParams(params)
   });
 }
@@ -32942,7 +39311,7 @@ function preprocess(fn, schema) {
     out: schema
   });
 }
-// node_modules/zod/v4/classic/compat.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/classic/compat.js
 var ZodIssueCode = {
   invalid_type: "invalid_type",
   too_big: "too_big",
@@ -32966,7 +39335,7 @@ function getErrorMap() {
 }
 var ZodFirstPartyTypeKind;
 (function(ZodFirstPartyTypeKind2) {})(ZodFirstPartyTypeKind || (ZodFirstPartyTypeKind = {}));
-// node_modules/zod/v4/classic/iso.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/classic/iso.js
 var exports_iso = {};
 __export(exports_iso, {
   time: () => time2,
@@ -32991,7 +39360,7 @@ function duration2(params) {
   return _isoDuration(ZodISODuration, params);
 }
 
-// node_modules/zod/v4/classic/from-json-schema.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/classic/from-json-schema.js
 var z = {
   ...exports_schemas2,
   ...exports_checks2,
@@ -33070,7 +39439,7 @@ function detectVersion(schema, defaultTarget) {
   return defaultTarget ?? "draft-2020-12";
 }
 function applyMinItems(items, minItems) {
-  return items.map((item, index4) => index4 < minItems ? item : item.optional());
+  return items.map((item, index) => index < minItems ? item : item.optional());
 }
 function decodeJSONPointerSegment(segment) {
   return segment.replace(/~1/g, "/").replace(/~0/g, "~");
@@ -33098,8 +39467,8 @@ function checkObjectGuards(objectSchema, guards) {
     const value = payload.value;
     if (typeof value !== "object" || value === null || Array.isArray(value))
       return;
-    const keys4 = Object.getOwnPropertyNames(value);
-    if (guards.minProperties !== undefined && keys4.length < guards.minProperties) {
+    const keys2 = Object.getOwnPropertyNames(value);
+    if (guards.minProperties !== undefined && keys2.length < guards.minProperties) {
       payload.issues.push({
         origin: "object",
         code: "too_small",
@@ -33111,7 +39480,7 @@ function checkObjectGuards(objectSchema, guards) {
         continue: true
       });
     }
-    if (guards.maxProperties !== undefined && keys4.length > guards.maxProperties) {
+    if (guards.maxProperties !== undefined && keys2.length > guards.maxProperties) {
       payload.issues.push({
         origin: "object",
         code: "too_big",
@@ -33124,7 +39493,7 @@ function checkObjectGuards(objectSchema, guards) {
       });
     }
     if (guards.keySchema) {
-      for (const key of keys4) {
+      for (const key of keys2) {
         const result = guards.keySchema.safeParse(key);
         if (result.success)
           continue;
@@ -33165,9 +39534,9 @@ function canonicalKey(value, seen) {
       }
       return `a${parts2.length}:[${parts2.join(",")}]`;
     }
-    const keys4 = Object.keys(value).sort();
+    const keys2 = Object.keys(value).sort();
     const parts = [];
-    for (const k of keys4) {
+    for (const k of keys2) {
       const key = canonicalKey(value[k], seen);
       if (key === null)
         return null;
@@ -33711,28 +40080,28 @@ function fromJSONSchema(schema, params) {
   };
   return convertSchema(normalized, ctx2);
 }
-// node_modules/zod/v4/core/visit.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/core/visit.js
 var RESOLVING = Symbol("z.visit/resolving");
 function visit2(schema, fnOrHandlers) {
   const fn = typeof fnOrHandlers === "function" ? fnOrHandlers : (node2, rewritten) => {
     const h = fnOrHandlers[node2._zod.def.type];
     return h ? h(node2, rewritten) : node2;
   };
-  const cache5 = new Map;
+  const cache = new Map;
   function run(s) {
-    const cached4 = cache5.get(s);
-    if (cached4 === RESOLVING) {
+    const cached2 = cache.get(s);
+    if (cached2 === RESOLVING) {
       return new $ZodLazy({
         type: "lazy",
-        getter: () => cache5.get(s)
+        getter: () => cache.get(s)
       });
     }
-    if (cached4 !== undefined)
-      return cached4;
-    cache5.set(s, RESOLVING);
+    if (cached2 !== undefined)
+      return cached2;
+    cache.set(s, RESOLVING);
     const inner = mapInner(s);
     const mapped = fn(inner, inner !== s);
-    cache5.set(s, mapped);
+    cache.set(s, mapped);
     return mapped;
   }
   function mapInner(s) {
@@ -33741,10 +40110,10 @@ function visit2(schema, fnOrHandlers) {
     switch (kind) {
       case "object": {
         const oldShape = def.shape;
-        const keys4 = Object.keys(oldShape);
+        const keys2 = Object.keys(oldShape);
         let changed = false;
         const newShape = {};
-        for (const k of keys4) {
+        for (const k of keys2) {
           const mapped = run(oldShape[k]);
           if (mapped !== oldShape[k])
             changed = true;
@@ -33863,7 +40232,7 @@ function visit2(schema, fnOrHandlers) {
   return run(schema);
 }
 
-// node_modules/zod/v4/classic/deep-partial.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/classic/deep-partial.js
 function deepPartial(schema) {
   return visit2(schema, {
     object: (s) => s.partial(),
@@ -33873,7 +40242,7 @@ function deepPartial(schema) {
     }
   });
 }
-// node_modules/zod/v4/classic/in-out.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/classic/in-out.js
 function withChecks(side, checks2) {
   if (!checks2?.length)
     return side;
@@ -33899,7 +40268,7 @@ function output(schema) {
     prefault: (s, rewritten) => rewritten ? s._zod.def.innerType : s
   });
 }
-// node_modules/zod/v4/classic/coerce.js
+// ../../plugins/vocaloid-cli/node_modules/zod/v4/classic/coerce.js
 var exports_coerce = {};
 __export(exports_coerce, {
   string: () => string3,
@@ -34030,8 +40399,8 @@ var Song = exports_external.object({
 }).strict();
 
 // src/model/compile.ts
-function inferSectionKind(name2) {
-  const n = name2.trim().toLowerCase();
+function inferSectionKind(name) {
+  const n = name.trim().toLowerCase();
   if (/intro|イントロ/.test(n))
     return "intro";
   if (/outro|ending|アウトロ/.test(n))
@@ -34096,20 +40465,20 @@ function compileSong(song, voices) {
     return tick === undefined ? [] : [{ name: s.name, kind: s.kind ?? inferSectionKind(s.name), tick }];
   });
   rawSections.sort((a, b) => a.tick - b.tick);
-  const chords2 = [];
+  const chords = [];
   (song.chords ?? []).forEach((c, i) => {
     const tick = attempt(`chords[${i}].at`, () => positionTicks(c.at, grid));
     if (tick === undefined)
       return;
     if (/^n\.?c\.?$/i.test(c.chord.trim())) {
-      chords2.push({ index: i, tick, symbol: "N.C.", root: -1, bass: -1, tones: [] });
+      chords.push({ index: i, tick, symbol: "N.C.", root: -1, bass: -1, tones: [] });
       return;
     }
     const parsed = attempt(`chords[${i}].chord`, () => parseChord(c.chord));
     if (parsed)
-      chords2.push({ index: i, tick, ...parsed });
+      chords.push({ index: i, tick, ...parsed });
   });
-  chords2.sort((a, b) => a.tick - b.tick);
+  chords.sort((a, b) => a.tick - b.tick);
   const explicitEnd = song.end === undefined ? undefined : attempt("end", () => positionTicks(song.end, grid));
   const ids = new Set;
   const tracks = [];
@@ -34150,19 +40519,19 @@ function compileSong(song, voices) {
         checkColor(`${base}.voiceColor`, track.voiceColor);
         track.notes.forEach((n, ni) => checkColor(`${base}.notes[${ni}].voiceColor`, n.voiceColor));
       }
-      const notes4 = [];
+      const notes = [];
       track.notes.forEach((n, ni) => {
         const p = `${base}.notes[${ni}]`;
         const tick = attempt(`${p}.at`, () => positionTicks(n.at, grid));
         const dur = attempt(`${p}.dur`, () => durationTicks(n.dur));
-        const midi2 = attempt(`${p}.pitch`, () => parsePitch(n.pitch));
-        if (tick === undefined || dur === undefined || midi2 === undefined)
+        const midi = attempt(`${p}.pitch`, () => parsePitch(n.pitch));
+        if (tick === undefined || dur === undefined || midi === undefined)
           return;
-        notes4.push({
+        notes.push({
           index: ni,
           tick,
           dur,
-          midi: midi2,
+          midi,
           lyric: n.lyric,
           phonemes: n.phonemes,
           vibrato: n.vibrato,
@@ -34170,10 +40539,10 @@ function compileSong(song, voices) {
           voiceColor: n.voiceColor
         });
       });
-      notes4.sort((a, b) => a.tick - b.tick);
-      for (let i = 1;i < notes4.length; i++) {
-        const prev = notes4[i - 1];
-        const cur = notes4[i];
+      notes.sort((a, b) => a.tick - b.tick);
+      for (let i = 1;i < notes.length; i++) {
+        const prev = notes[i - 1];
+        const cur = notes[i];
         if (cur.tick < prev.tick + prev.dur) {
           errors4.push({
             path: `${base}.notes[${cur.index}]`,
@@ -34181,11 +40550,11 @@ function compileSong(song, voices) {
           });
         }
       }
-      for (let i = 0;i < notes4.length; i++) {
-        const cur = notes4[i];
+      for (let i = 0;i < notes.length; i++) {
+        const cur = notes[i];
         if (!cur.lyric.startsWith("+"))
           continue;
-        const prev = notes4[i - 1];
+        const prev = notes[i - 1];
         if (!prev || prev.tick + prev.dur !== cur.tick) {
           errors4.push({
             path: `${base}.notes[${cur.index}].lyric`,
@@ -34194,22 +40563,22 @@ function compileSong(song, voices) {
         }
       }
       const curves = {};
-      for (const name2 of CURVE_NAMES) {
-        const points = track.curves?.[name2];
+      for (const name of CURVE_NAMES) {
+        const points = track.curves?.[name];
         if (!points)
           continue;
-        const [min, max] = CURVE_RANGES[name2];
+        const [min, max] = CURVE_RANGES[name];
         const compiled2 = points.flatMap((pt, pi) => {
-          const p = `${base}.curves.${name2}[${pi}]`;
+          const p = `${base}.curves.${name}[${pi}]`;
           if (pt.value < min || pt.value > max) {
-            errors4.push({ path: `${p}.value`, message: `${name2} must be within ${min}..${max}, got ${pt.value}` });
+            errors4.push({ path: `${p}.value`, message: `${name} must be within ${min}..${max}, got ${pt.value}` });
           }
           const tick = attempt(`${p}.at`, () => positionTicks(pt.at, grid));
           return tick === undefined ? [] : [{ tick, value: pt.value }];
         });
-        curves[name2] = compiled2.sort((a, b) => a.tick - b.tick);
+        curves[name] = compiled2.sort((a, b) => a.tick - b.tick);
       }
-      const last = notes4.at(-1);
+      const last = notes.at(-1);
       if (last)
         endTick = Math.max(endTick, last.tick + last.dur);
       if (voice) {
@@ -34219,31 +40588,31 @@ function compileSong(song, voices) {
           voice,
           language: track.language,
           voiceColor: track.voiceColor,
-          notes: notes4,
+          notes,
           curves
         });
       }
     } else {
       const program2 = attempt(`${base}.instrument`, () => resolveInstrument(track.instrument));
-      const notes4 = [];
+      const notes = [];
       track.notes.forEach((n, ni) => {
         const p = `${base}.notes[${ni}]`;
         const tick = attempt(`${p}.at`, () => positionTicks(n.at, grid));
         const dur = attempt(`${p}.dur`, () => durationTicks(n.dur));
-        const midi2 = attempt(`${p}.pitch`, () => program2 === DRUMS ? parseDrum(n.pitch) : parsePitch(n.pitch));
-        if (tick === undefined || dur === undefined || midi2 === undefined)
+        const midi = attempt(`${p}.pitch`, () => program2 === DRUMS ? parseDrum(n.pitch) : parsePitch(n.pitch));
+        if (tick === undefined || dur === undefined || midi === undefined)
           return;
-        notes4.push({ index: ni, tick, dur, midi: midi2, velocity: n.velocity });
+        notes.push({ index: ni, tick, dur, midi, velocity: n.velocity });
       });
-      notes4.sort((a, b) => a.tick - b.tick || a.midi - b.midi);
-      for (const n of notes4)
+      notes.sort((a, b) => a.tick - b.tick || a.midi - b.midi);
+      for (const n of notes)
         endTick = Math.max(endTick, n.tick + n.dur);
       if (program2 !== undefined) {
-        tracks.push({ ...common, kind: "instrument", program: program2, instrument: track.instrument, notes: notes4 });
+        tracks.push({ ...common, kind: "instrument", program: program2, instrument: track.instrument, notes });
       }
     }
   });
-  const lastChord = chords2.at(-1);
+  const lastChord = chords.at(-1);
   if (lastChord)
     endTick = Math.max(endTick, lastChord.tick + grid.info(Number(grid.label(lastChord.tick).split(":")[0])).barTicks);
   if (explicitEnd !== undefined) {
@@ -34260,7 +40629,7 @@ function compileSong(song, voices) {
   const compiled = {
     title: song.title,
     style: song.style,
-    chords: chords2,
+    chords,
     artist: song.artist,
     key: song.key,
     tempos,
@@ -34424,15 +40793,15 @@ function trackIndex(loaded, id) {
       hint: `Tracks: ${loaded.data.tracks.map((t) => t.id).join(", ")}`
     });
   }
-  const index4 = loaded.data.tracks.findIndex((t) => t.id === id);
-  if (index4 < 0) {
+  const index = loaded.data.tracks.findIndex((t) => t.id === id);
+  if (index < 0) {
     throw new CliError({
       code: "TRACK_NOT_FOUND",
       message: `No track "${id}"`,
       hint: `Tracks: ${loaded.data.tracks.map((t) => t.id).join(", ") || "(none) — add one with `vocaloid track add`"}`
     });
   }
-  return index4;
+  return index;
 }
 function tracksSeq(doc2) {
   let seq = doc2.get("tracks", true);
@@ -34467,9 +40836,9 @@ function sortNotes(seq, grid) {
 function parseIndices(text, max) {
   const out = new Set;
   for (const part of text.split(",")) {
-    const range5 = /^(\d+)-(\d+)$/.exec(part.trim());
-    if (range5) {
-      for (let i = Number(range5[1]);i <= Number(range5[2]); i++)
+    const range = /^(\d+)-(\d+)$/.exec(part.trim());
+    if (range) {
+      for (let i = Number(range[1]);i <= Number(range[2]); i++)
         out.add(i);
     } else if (/^\d+$/.test(part.trim())) {
       out.add(Number(part.trim()));
@@ -34684,13 +41053,13 @@ function styledSong(style, opts) {
   const { majorTonic } = parseKey(key);
   const tempo = opts.tempo ?? style.tempo.default;
   const sections = [];
-  const chords2 = [];
+  const chords = [];
   let bar = 1;
   for (const section of style.form) {
     sections.push(`  - { name: ${JSON.stringify(section.name)}, kind: ${section.kind}, at: "${bar}:1" }`);
     const prog = style.progressions[section.kind];
     for (let i = 0;i < section.bars; i++) {
-      chords2.push(`  - { at: "${bar + i}:1", chord: ${JSON.stringify(romanToChord(prog[i % prog.length], majorTonic))} }`);
+      chords.push(`  - { at: "${bar + i}:1", chord: ${JSON.stringify(romanToChord(prog[i % prog.length], majorTonic))} }`);
     }
     bar += section.bars;
   }
@@ -34710,7 +41079,7 @@ sections:
 ${sections.join(`
 `)}
 chords:
-${chords2.join(`
+${chords.join(`
 `)}
 tracks:
   - id: lead
@@ -34725,7 +41094,7 @@ function starterSong(title, voice, language) {
   const melody = ["A4", "B4", "C#5", "E5", "F#5", "E5", "C#5", "B4", "A4", "A4"];
   const durs = ["1/8", "1/8", "1/8", "1/8", "1/4", "1/8", "1/8", "1/8", "1/8", "1/2"];
   let beat = 0;
-  const notes4 = lyrics.map((lyric, i) => {
+  const notes = lyrics.map((lyric, i) => {
     const at = beat;
     const d = durs[i];
     const [n, m] = d.split("/").map(Number);
@@ -34748,7 +41117,7 @@ tracks:
     voice: ${voice}
     language: ${language}
     notes:
-${notes4.join(`
+${notes.join(`
 `)}
     curves:
       dynamics:
@@ -34992,17 +41361,17 @@ function noteFromFlags(f) {
       message: `Missing --${missing.join(", --")} (or pass --params with a JSON note/array)`
     });
   }
-  const num2 = (v) => /^-?\d+(\.\d+)?$/.test(v) ? Number(v) : v;
-  const note2 = { at: num2(f.at), pitch: num2(f.pitch), dur: num2(f.dur) };
+  const num = (v) => /^-?\d+(\.\d+)?$/.test(v) ? Number(v) : v;
+  const note = { at: num(f.at), pitch: num(f.pitch), dur: num(f.dur) };
   if (f.lyric !== undefined)
-    note2.lyric = f.lyric;
+    note.lyric = f.lyric;
   if (f.velocity !== undefined)
-    note2.velocity = Number(f.velocity);
-  return note2;
+    note.velocity = Number(f.velocity);
+  return note;
 }
 function registerNote(program2) {
-  const note2 = program2.command("note").description("List, add, edit and delete notes on a track");
-  note2.command("list").description("List a track's notes with index, position, pitch, duration (quarter notes) and lyric").argument("[dir]", "song directory or song.yaml", ".").option("--track <id>", "track id (optional if the song has one track)").option("--from <pos>", 'start position, e.g. "9:1"').option("--to <pos>", "end position (exclusive)").option("--generated", "include notes generated by `arrange` (index null)").action(async (dir, opts) => {
+  const note = program2.command("note").description("List, add, edit and delete notes on a track");
+  note.command("list").description("List a track's notes with index, position, pitch, duration (quarter notes) and lyric").argument("[dir]", "song directory or song.yaml", ".").option("--track <id>", "track id (optional if the song has one track)").option("--from <pos>", 'start position, e.g. "9:1"').option("--to <pos>", "end position (exclusive)").option("--generated", "include notes generated by `arrange` (index null)").action(async (dir, opts) => {
     const loaded = await loadSong(dir);
     const ti = trackIndex(loaded, opts.track);
     const grid = loaded.compiled.grid;
@@ -35012,7 +41381,7 @@ function registerNote(program2) {
     const rows = noteRows(loaded, ti, opts.generated).filter((r) => r.beat * PPQ >= from && r.beat * PPQ < to);
     emit({ data: rows, human: renderRows });
   });
-  note2.command("add").description("Add one or more notes. Use --params with a JSON note or array for batches").argument("[dir]", "song directory or song.yaml", ".").option("--track <id>", "track id (optional if the song has one track)").option("--params <json>", `note object or array, e.g. '[{"at":"5:1","pitch":"A4","dur":"1/8","lyric":"ら"}]'`).option("--at <pos>", 'position: "bar:beat" or quarter notes').option("--pitch <pitch>", "e.g. C5, F#4, or MIDI number").option("--dur <dur>", 'quarter notes or fraction, e.g. 0.5 or "1/8"').option("--lyric <text>", "lyric for vocal tracks").option("--velocity <n>", "1-127 for instruments").option("--dry-run", "validate and show the result without writing").action(async (dir, opts) => {
+  note.command("add").description("Add one or more notes. Use --params with a JSON note or array for batches").argument("[dir]", "song directory or song.yaml", ".").option("--track <id>", "track id (optional if the song has one track)").option("--params <json>", `note object or array, e.g. '[{"at":"5:1","pitch":"A4","dur":"1/8","lyric":"ら"}]'`).option("--at <pos>", 'position: "bar:beat" or quarter notes').option("--pitch <pitch>", "e.g. C5, F#4, or MIDI number").option("--dur <dur>", 'quarter notes or fraction, e.g. 0.5 or "1/8"').option("--lyric <text>", "lyric for vocal tracks").option("--velocity <n>", "1-127 for instruments").option("--dry-run", "validate and show the result without writing").action(async (dir, opts) => {
     const loaded = await loadSong(dir);
     const ti = trackIndex(loaded, opts.track);
     const track = loaded.data.tracks[ti];
@@ -35048,7 +41417,7 @@ ${renderRows(d.added)}`,
       nextSteps: opts.dryRun ? [] : [`vocaloid render ${dir} --only ${track.id}`]
     });
   });
-  note2.command("edit").description(`Change fields of notes by index, e.g. --set '{"pitch":"D5"}'`).argument("[dir]", "song directory or song.yaml", ".").option("--track <id>", "track id (optional if the song has one track)").requiredOption("--index <list>", "note indices: 3, 3,5 or 3-7 (from `vocaloid note list`)").requiredOption("--set <json>", "fields to set; null removes a field").option("--dry-run", "validate and show the result without writing").action(async (dir, opts) => {
+  note.command("edit").description(`Change fields of notes by index, e.g. --set '{"pitch":"D5"}'`).argument("[dir]", "song directory or song.yaml", ".").option("--track <id>", "track id (optional if the song has one track)").requiredOption("--index <list>", "note indices: 3, 3,5 or 3-7 (from `vocaloid note list`)").requiredOption("--set <json>", "fields to set; null removes a field").option("--dry-run", "validate and show the result without writing").action(async (dir, opts) => {
     const loaded = await loadSong(dir);
     const ti = trackIndex(loaded, opts.track);
     const patch = parseJsonInput("--set", opts.set);
@@ -35078,7 +41447,7 @@ ${renderRows(d.added)}`,
 ${renderRows(d.after)}`
     });
   });
-  note2.command("delete").description("Delete notes by index or by position range").argument("[dir]", "song directory or song.yaml", ".").option("--track <id>", "track id (optional if the song has one track)").option("--index <list>", "note indices: 3, 3,5 or 3-7").option("--from <pos>", "delete notes starting at or after this position").option("--to <pos>", "…and before this position").option("--dry-run", "show what would be deleted without writing").action(async (dir, opts) => {
+  note.command("delete").description("Delete notes by index or by position range").argument("[dir]", "song directory or song.yaml", ".").option("--track <id>", "track id (optional if the song has one track)").option("--index <list>", "note indices: 3, 3,5 or 3-7").option("--from <pos>", "delete notes starting at or after this position").option("--to <pos>", "…and before this position").option("--dry-run", "show what would be deleted without writing").action(async (dir, opts) => {
     const loaded = await loadSong(dir);
     const ti = trackIndex(loaded, opts.track);
     const rows = noteRows(loaded, ti);
@@ -35110,10 +41479,12 @@ ${renderRows(d.removed)}`,
 
 // src/commands/render.ts
 import { copyFile as copyFile3, mkdir as mkdir3, writeFile as writeFile3 } from "node:fs/promises";
-import { join as join9, relative as relative2 } from "node:path";
+import { join as join10, relative as relative2 } from "node:path";
 
 // src/lib/proc.ts
 import { spawn } from "node:child_process";
+import { statSync } from "node:fs";
+import { delimiter, extname, join as join6 } from "node:path";
 function run(cmd, args, opts = {}) {
   return new Promise((resolve3, reject) => {
     const child = spawn(cmd, args, {
@@ -35135,6 +41506,22 @@ function run(cmd, args, opts = {}) {
   });
 }
 async function which(cmd) {
+  if (process.platform === "win32") {
+    const exts = (process.env.PATHEXT ?? ".EXE;.CMD;.BAT;.COM").split(";").filter(Boolean);
+    for (const raw of (process.env.PATH ?? "").split(delimiter)) {
+      const dir = raw.replace(/^"|"$/g, "");
+      if (!dir)
+        continue;
+      for (const ext of extname(cmd) ? [""] : exts) {
+        const full = join6(dir, cmd + ext);
+        try {
+          if (statSync(full).isFile())
+            return full;
+        } catch {}
+      }
+    }
+    return null;
+  }
   try {
     const r = await run("/usr/bin/env", ["which", cmd]);
     return r.code === 0 ? r.stdout.trim() || null : null;
@@ -35202,18 +41589,18 @@ async function probeDuration(path2) {
 
 // src/engines/openutau.ts
 import { readFile as readFile3 } from "node:fs/promises";
-import { join as join6 } from "node:path";
-var ENGINE_BINARY = "OpenUtau.Cli";
+import { join as join7 } from "node:path";
+var ENGINE_BINARY = process.platform === "win32" ? "OpenUtau.Cli.exe" : "OpenUtau.Cli";
 async function enginePath() {
   const override = process.env.VOCALOID_CLI_ENGINE;
   if (override)
     return await exists(override) ? override : null;
-  const path2 = join6(engineDir(), ENGINE_BINARY);
+  const path2 = join7(engineDir(), ENGINE_BINARY);
   return await exists(path2) ? path2 : null;
 }
 async function engineVersion() {
   try {
-    return (await readFile3(join6(engineDir(), "VERSION"), "utf8")).trim();
+    return (await readFile3(join7(engineDir(), "VERSION"), "utf8")).trim();
   } catch {
     return process.env.VOCALOID_CLI_ENGINE ? "custom" : "unknown";
   }
@@ -35309,25 +41696,25 @@ async function listEngineSingers() {
 }
 
 // src/formats/midi.ts
-var import_midi3 = __toESM(require_Midi(), 1);
-var { Midi } = import_midi3.default;
-function toMidi2(song, opts = {}) {
-  const midi2 = new Midi;
-  midi2.header.tempos = song.tempos.map((t) => ({ ticks: t.tick, bpm: t.bpm }));
-  if (midi2.header.ppq !== PPQ)
-    throw new Error(`Unexpected PPQ ${midi2.header.ppq}`);
-  midi2.header.timeSignatures = song.timeSignatures.map((s) => ({
+var import_midi = __toESM(require_Midi(), 1);
+var { Midi: Midi2 } = import_midi.default;
+function toMidi(song, opts = {}) {
+  const midi = new Midi2;
+  midi.header.tempos = song.tempos.map((t) => ({ ticks: t.tick, bpm: t.bpm }));
+  if (midi.header.ppq !== PPQ)
+    throw new Error(`Unexpected PPQ ${midi.header.ppq}`);
+  midi.header.timeSignatures = song.timeSignatures.map((s) => ({
     ticks: song.grid.info(s.bar).startTick,
     timeSignature: [s.numerator, s.denominator],
     measures: s.bar - 1
   }));
-  midi2.header.name = song.title;
-  midi2.header.update();
+  midi.header.name = song.title;
+  midi.header.update();
   let channel = 0;
   for (const track of song.tracks) {
     if (opts.trackIds && !opts.trackIds.includes(track.id))
       continue;
-    const t = midi2.addTrack();
+    const t = midi.addTrack();
     t.name = track.name;
     if (track.kind === "vocal") {
       t.channel = nextChannel();
@@ -35347,7 +41734,7 @@ function toMidi2(song, opts = {}) {
       }
     }
   }
-  return midi2.toArray();
+  return midi.toArray();
   function nextChannel() {
     const c = channel % 15;
     channel++;
@@ -35365,8 +41752,8 @@ var CURVE_ABBR = {
   tension: "tenc",
   voicing: "voic"
 };
-function curveValue(name2, value) {
-  if (name2 === "dynamics")
+function curveValue(name, value) {
+  if (name === "dynamics")
     return Math.round(value < 0 ? value * 2.4 : value * 1.2);
   return Math.round(value);
 }
@@ -35455,10 +41842,10 @@ function toUstx(song, opts = {}) {
             phoneme_overrides: []
           };
         }),
-        curves: Object.entries(t.curves).filter(([, pts]) => pts.length > 0).map(([name2, pts]) => ({
+        curves: Object.entries(t.curves).filter(([, pts]) => pts.length > 0).map(([name, pts]) => ({
           xs: pts.map((p) => p.tick),
-          ys: pts.map((p) => curveValue(name2, p.value)),
-          abbr: CURVE_ABBR[name2]
+          ys: pts.map((p) => curveValue(name, p.value)),
+          abbr: CURVE_ABBR[name]
         }))
       };
     }),
@@ -35468,15 +41855,15 @@ function toUstx(song, opts = {}) {
 }
 
 // src/lib/progress.ts
-var mode2 = "auto";
+var mode = "auto";
 function setProgressMode(value) {
   if (value === "json" || value === "none" || value === "auto")
-    mode2 = value;
+    mode = value;
 }
 var lastDraw = 0;
 var lastPercent = new Map;
 function progress(ev) {
-  if (mode2 === "json") {
+  if (mode === "json") {
     const pct2 = ev.total ? Math.floor(ev.done / ev.total * 100) : ev.done;
     if (lastPercent.get(ev.task) === pct2 && !(ev.total !== undefined && ev.done >= ev.total))
       return;
@@ -35485,7 +41872,7 @@ function progress(ev) {
 `);
     return;
   }
-  if (mode2 === "none" || isMachine() || !process.stderr.isTTY)
+  if (mode === "none" || isMachine() || !process.stderr.isTTY)
     return;
   const now = Date.now();
   const finished = ev.total !== undefined && ev.done >= ev.total;
@@ -35506,12 +41893,12 @@ function renderBar(ratio, width = 24) {
   return `${"█".repeat(filled)}${muted("░".repeat(width - filled))}`;
 }
 function step(task, message) {
-  if (mode2 === "json") {
+  if (mode === "json") {
     process.stderr.write(`${JSON.stringify({ event: "step", task, message })}
 `);
     return;
   }
-  if (mode2 === "none" || isMachine())
+  if (mode === "none" || isMachine())
     return;
   process.stderr.write(`${muted("›")} ${task} ${muted(message)}
 `);
@@ -35519,10 +41906,10 @@ function step(task, message) {
 
 // src/commands/instruments.ts
 import { copyFile as copyFile2, writeFile as writeFile2 } from "node:fs/promises";
-import { join as join8 } from "node:path";
+import { join as join9 } from "node:path";
 
 // src/engines/fluidsynth.ts
-import { join as join7 } from "node:path";
+import { join as join8 } from "node:path";
 var DEFAULT_SOUNDFONT = {
   id: "generaluser-gs-2.0.3",
   name: "GeneralUser GS v2.0.3",
@@ -35534,7 +41921,7 @@ var DEFAULT_SOUNDFONT = {
   license: "Free for private or commercial music creation (GeneralUser GS License v2.0)"
 };
 function soundfontsDir() {
-  return join7(cliHome(), "soundfonts");
+  return join8(cliHome(), "soundfonts");
 }
 async function requireFluidsynth() {
   const path2 = await which("fluidsynth");
@@ -35549,7 +41936,7 @@ async function requireFluidsynth() {
   return path2;
 }
 async function requireSoundfont() {
-  const path2 = join7(soundfontsDir(), DEFAULT_SOUNDFONT.file);
+  const path2 = join8(soundfontsDir(), DEFAULT_SOUNDFONT.file);
   if (!await exists(path2)) {
     throw new CliError({
       code: "SOUNDFONT_MISSING",
@@ -35565,13 +41952,13 @@ async function requireSoundfont() {
 async function renderInstrumentStem(song, track, cacheDir, stemPath) {
   const fluidsynth = await requireFluidsynth();
   const soundfont = await requireSoundfont();
-  const midi2 = toMidi2(song, { trackIds: [track.id] });
-  const key = sha256(Buffer.concat([Buffer.from(midi2), Buffer.from(`${soundfont.id}`)])).slice(0, 16);
-  const cachePath = join8(cacheDir, `inst-${track.id}-${key}.wav`);
-  const cached4 = await exists(cachePath);
-  if (!cached4) {
-    const midiPath = join8(cacheDir, `inst-${track.id}-${key}.mid`);
-    await writeFile2(midiPath, midi2);
+  const midi = toMidi(song, { trackIds: [track.id] });
+  const key = sha256(Buffer.concat([Buffer.from(midi), Buffer.from(`${soundfont.id}`)])).slice(0, 16);
+  const cachePath = join9(cacheDir, `inst-${track.id}-${key}.wav`);
+  const cached2 = await exists(cachePath);
+  if (!cached2) {
+    const midiPath = join9(cacheDir, `inst-${track.id}-${key}.mid`);
+    await writeFile2(midiPath, midi);
     const r = await run(fluidsynth, [
       "-ni",
       "-q",
@@ -35594,7 +41981,7 @@ async function renderInstrumentStem(song, track, cacheDir, stemPath) {
     }
   }
   await copyFile2(cachePath, stemPath);
-  return { cached: cached4, warnings: [] };
+  return { cached: cached2, warnings: [] };
 }
 
 // src/commands/render.ts
@@ -35604,7 +41991,7 @@ async function ensureVoicesInstalled(song) {
     if (t.kind !== "vocal" || t.mute || t.notes.length === 0)
       continue;
     const folder = t.voice.source === "catalog" ? t.voice.download.folder : t.voice.singerId;
-    if (!await exists(join9(singersDir(), folder))) {
+    if (!await exists(join10(singersDir(), folder))) {
       missing.push({ path: `tracks[${t.index}].voice`, message: `Voice "${t.voice.id}" is not installed`, voice: t.voice.id });
     }
   }
@@ -35642,9 +42029,9 @@ function checkLicenses(song, commercial) {
 }
 function phonemizationError(song, track, err) {
   const details = err.failures.map((f) => {
-    const note2 = track.notes.find((n) => n.tick === f.tick);
+    const note = track.notes.find((n) => n.tick === f.tick);
     return {
-      path: note2 ? `tracks[${track.index}].notes[${note2.index}].lyric` : `tracks[${track.index}]`,
+      path: note ? `tracks[${track.index}].notes[${note.index}].lyric` : `tracks[${track.index}]`,
       message: `"${f.lyric}" at ${song.grid.label(f.tick)}: ${f.error}`
     };
   });
@@ -35694,32 +42081,32 @@ async function renderSong(dir, opts) {
     await ensureVoicesInstalled(song);
   }
   await requireFfmpeg();
-  const build2 = join9(loaded.dir, BUILD_DIR);
-  const cacheDir = join9(build2, ".cache");
-  const stemsDir = join9(build2, "stems");
+  const build = join10(loaded.dir, BUILD_DIR);
+  const cacheDir = join10(build, ".cache");
+  const stemsDir = join10(build, "stems");
   await mkdir3(cacheDir, { recursive: true });
   await mkdir3(stemsDir, { recursive: true });
-  const ustxPath = join9(build2, "song.ustx");
-  const midiPath = join9(build2, "song.mid");
+  const ustxPath = join10(build, "song.ustx");
+  const midiPath = join10(build, "song.mid");
   await writeAtomic(ustxPath, toUstx(song));
-  await writeAtomic(midiPath, toMidi2(song));
+  await writeAtomic(midiPath, toMidi(song));
   const version2 = await engineVersion();
   const stems = [];
   const warnings = [...loaded.warnings];
   let done = 0;
   for (const track of selected) {
     progress({ task: "Rendering stems", done, total: selected.length, unit: "tracks", message: track.id });
-    const stemPath = join9(stemsDir, `${track.id}.wav`);
-    let cached4;
+    const stemPath = join10(stemsDir, `${track.id}.wav`);
+    let cached2;
     if (track.kind === "vocal") {
       const ustx = toUstx(song, { trackIds: [track.id] });
       const key = sha256(`${ustx}
 ${version2}`).slice(0, 16);
-      const cachePath = join9(cacheDir, `vocal-${track.id}-${key}.wav`);
-      cached4 = await exists(cachePath);
-      if (!cached4) {
+      const cachePath = join10(cacheDir, `vocal-${track.id}-${key}.wav`);
+      cached2 = await exists(cachePath);
+      if (!cached2) {
         step(track.id, `singing with ${track.voice.id}…`);
-        const ustxFile = join9(cacheDir, `vocal-${track.id}-${key}.ustx`);
+        const ustxFile = join10(cacheDir, `vocal-${track.id}-${key}.ustx`);
         await writeFile3(ustxFile, ustx);
         try {
           await renderUstx(ustxFile, cachePath);
@@ -35732,18 +42119,18 @@ ${version2}`).slice(0, 16);
       await copyFile3(cachePath, stemPath);
     } else {
       const result = await renderInstrumentStem(song, track, cacheDir, stemPath);
-      cached4 = result.cached;
+      cached2 = result.cached;
       warnings.push(...result.warnings);
     }
-    stems.push({ track: track.id, path: stemPath, volumeDb: track.volume, pan: track.pan, fx: track.fx, cached: cached4 });
+    stems.push({ track: track.id, path: stemPath, volumeDb: track.volume, pan: track.pan, fx: track.fx, cached: cached2 });
     done++;
   }
   progress({ task: "Rendering stems", done, total: selected.length, unit: "tracks" });
   step("mix", `mixing ${stems.length} stem(s) to ${loudness} LUFS…`);
-  const mixWav = join9(build2, "mix.wav");
-  const mixMp3 = opts.mp3 ? join9(build2, "mix.mp3") : null;
+  const mixWav = join10(build, "mix.wav");
+  const mixMp3 = opts.mp3 ? join10(build, "mix.mp3") : null;
   await mixStems(stems, mixWav, mixMp3, { loudness, sampleRate: 44100 });
-  const creditsPath = join9(loaded.dir, "CREDITS.md");
+  const creditsPath = join10(loaded.dir, "CREDITS.md");
   await writeAtomic(creditsPath, creditsMarkdown(song, credits, selected.some((t) => t.kind === "instrument")));
   return {
     song: song.title,
@@ -35829,9 +42216,9 @@ function walk(cmd, prefix = []) {
       out.push(...walk(sub, path2));
       continue;
     }
-    const name2 = path2.join(" ");
+    const name = path2.join(" ");
     out.push({
-      name: name2,
+      name,
       description: sub.description(),
       arguments: sub.registeredArguments.map((a) => ({ name: a.name(), required: a.required, description: a.description })),
       options: sub.options.map((o) => ({
@@ -35840,7 +42227,7 @@ function walk(cmd, prefix = []) {
         default: o.defaultValue,
         required: Boolean(o.mandatory)
       })),
-      output: OUTPUTS[name2]
+      output: OUTPUTS[name]
     });
   }
   return out;
@@ -35878,7 +42265,7 @@ function registerSchema(program2) {
       return;
     }
     if (topic === "instruments") {
-      emit({ data: { programs: GM_PROGRAMS.map((name2, program3) => ({ program: program3, name: name2 })), drums: DRUM_MAP } });
+      emit({ data: { programs: GM_PROGRAMS.map((name, program3) => ({ program: program3, name })), drums: DRUM_MAP } });
       return;
     }
     if (topic === "exit-codes") {
@@ -35895,9 +42282,9 @@ function registerSchema(program2) {
 
 // src/commands/singer.ts
 import { readFile as readFile5 } from "node:fs/promises";
-import { extname } from "node:path";
+import { extname as extname2 } from "node:path";
 
-// node_modules/fast-xml-parser/src/util.js
+// ../../plugins/vocaloid-cli/node_modules/fast-xml-parser/src/util.js
 var nameStartChar = ":A-Za-z_\\u00C0-\\u00D6\\u00D8-\\u00F6\\u00F8-\\u02FF\\u0370-\\u037D\\u037F-\\u1FFF\\u200C-\\u200D\\u2070-\\u218F\\u2C00-\\u2FEF\\u3001-\\uD7FF\\uF900-\\uFDCF\\uFDF0-\\uFFFD";
 var nameChar = nameStartChar + "\\-.\\d\\u00B7\\u0300-\\u036F\\u203F-\\u2040";
 var nameRegexp = "[" + nameStartChar + "][" + nameChar + "]*";
@@ -35909,8 +42296,8 @@ function getAllMatches(string4, regex) {
     const allmatches = [];
     allmatches.startIndex = regex.lastIndex - match[0].length;
     const len = match.length;
-    for (let index4 = 0;index4 < len; index4++) {
-      allmatches.push(match[index4]);
+    for (let index = 0;index < len; index++) {
+      allmatches.push(match[index]);
     }
     matches.push(allmatches);
     match = regex.exec(string4);
@@ -35935,7 +42322,7 @@ var DANGEROUS_PROPERTY_NAMES = [
 ];
 var criticalProperties = ["__proto__", "constructor", "prototype"];
 
-// node_modules/fast-xml-parser/src/validator.js
+// ../../plugins/vocaloid-cli/node_modules/fast-xml-parser/src/validator.js
 var defaultOptions = {
   allowBooleanAttributes: false,
   unpairedTags: []
@@ -36165,14 +42552,14 @@ function scanAttributeTokens(attrStr) {
     if (i >= len)
       break;
     if (attrStr[i] === "=") {
-      i = tokenStart + 1;
+      i++;
       continue;
     }
     const leadingWs = attrStr.slice(tokenStart, i);
     const nameStart = i;
     while (i < len && !isWhiteSpace(attrStr[i]) && attrStr[i] !== "=")
       i++;
-    const name2 = attrStr.slice(nameStart, i);
+    const name = attrStr.slice(nameStart, i);
     let equalsGroup;
     let j = i;
     while (j < len && isWhiteSpace(attrStr[j]))
@@ -36197,7 +42584,7 @@ function scanAttributeTokens(attrStr) {
     }
     const token = { startIndex: tokenStart };
     token[1] = leadingWs;
-    token[2] = name2;
+    token[2] = name;
     token[3] = equalsGroup;
     token[4] = quoteChar !== undefined ? true : undefined;
     token[5] = quoteChar;
@@ -36277,8 +42664,8 @@ function validateAttrName(attrName) {
 function validateTagName(tagname) {
   return isName(tagname);
 }
-function getLineNumberForPosition(xmlData, index4) {
-  const lines = xmlData.substring(0, index4).split(/\r?\n/);
+function getLineNumberForPosition(xmlData, index) {
+  const lines = xmlData.substring(0, index).split(/\r?\n/);
   return {
     line: lines.length,
     col: lines[lines.length - 1].length + 1
@@ -36288,7 +42675,7 @@ function getPositionFromMatch(match) {
   return match.startIndex + match[1].length;
 }
 
-// node_modules/@nodable/entities/src/entities.js
+// ../../plugins/vocaloid-cli/node_modules/@nodable/entities/src/entities.js
 var CURRENCY = {
   cent: "¢",
   pound: "£",
@@ -36336,23 +42723,23 @@ var COMMON_HTML = {
   frac34: "¾"
 };
 
-// node_modules/@nodable/entities/src/EntityDecoder.js
+// ../../plugins/vocaloid-cli/node_modules/@nodable/entities/src/EntityDecoder.js
 var ENTITY_ACTION = Object.freeze({
   ALLOW: "allow",
   BLOCK: "block",
   THROW: "throw"
 });
 var SPECIAL_CHARS = new Set("!?\\\\/[]$%{}^&*()<>|+");
-function validateEntityName(name2) {
-  if (name2[0] === "#") {
-    throw new Error(`[EntityReplacer] Invalid character '#' in entity name: "${name2}"`);
+function validateEntityName(name) {
+  if (name[0] === "#") {
+    throw new Error(`[EntityReplacer] Invalid character '#' in entity name: "${name}"`);
   }
-  for (const ch of name2) {
+  for (const ch of name) {
     if (SPECIAL_CHARS.has(ch)) {
-      throw new Error(`[EntityReplacer] Invalid character '${ch}' in entity name: "${name2}"`);
+      throw new Error(`[EntityReplacer] Invalid character '${ch}' in entity name: "${name}"`);
     }
   }
-  return name2;
+  return name;
 }
 function mergeEntityMaps(...maps) {
   const out = Object.create(null);
@@ -36422,14 +42809,14 @@ class EntityDecoder {
     this._onExternalEntity = typeof options.onExternalEntity === "function" ? options.onExternalEntity : null;
     this._onInputEntity = typeof options.onInputEntity === "function" ? options.onInputEntity : null;
   }
-  _applyRegistrationHook(hook, name2, value, context) {
+  _applyRegistrationHook(hook, name, value, context) {
     if (!hook)
       return true;
-    const action = hook(name2, value);
+    const action = hook(name, value);
     if (action === ENTITY_ACTION.BLOCK)
       return false;
     if (action === ENTITY_ACTION.THROW) {
-      throw new Error(`[EntityDecoder] Registration of ${context} entity "&${name2};" was rejected by hook`);
+      throw new Error(`[EntityDecoder] Registration of ${context} entity "&${name};" was rejected by hook`);
     }
     return true;
   }
@@ -36445,9 +42832,9 @@ class EntityDecoder {
     }
     const flat = mergeEntityMaps(map2);
     const filtered = Object.create(null);
-    for (const [name2, value] of Object.entries(flat)) {
-      if (this._applyRegistrationHook(this._onExternalEntity, name2, value, "external")) {
-        filtered[name2] = value;
+    for (const [name, value] of Object.entries(flat)) {
+      if (this._applyRegistrationHook(this._onExternalEntity, name, value, "external")) {
+        filtered[name] = value;
       }
     }
     this._externalMap = filtered;
@@ -36469,9 +42856,9 @@ class EntityDecoder {
     }
     const flat = mergeEntityMaps(map2);
     const filtered = Object.create(null);
-    for (const [name2, value] of Object.entries(flat)) {
-      if (this._applyRegistrationHook(this._onInputEntity, name2, value, "input")) {
-        filtered[name2] = value;
+    for (const [name, value] of Object.entries(flat)) {
+      if (this._applyRegistrationHook(this._onInputEntity, name, value, "input")) {
+        filtered[name] = value;
       }
     }
     this._inputMap = filtered;
@@ -36575,13 +42962,13 @@ class EntityDecoder {
       return true;
     return this._limitTiers.has(tier);
   }
-  _resolveName(name2) {
-    if (name2 in this._inputMap)
-      return { value: this._inputMap[name2], tier: LIMIT_TIER_EXTERNAL };
-    if (name2 in this._externalMap)
-      return { value: this._externalMap[name2], tier: LIMIT_TIER_EXTERNAL };
-    if (name2 in this._baseMap)
-      return { value: this._baseMap[name2], tier: LIMIT_TIER_BASE };
+  _resolveName(name) {
+    if (name in this._inputMap)
+      return { value: this._inputMap[name], tier: LIMIT_TIER_EXTERNAL };
+    if (name in this._externalMap)
+      return { value: this._externalMap[name], tier: LIMIT_TIER_EXTERNAL };
+    if (name in this._baseMap)
+      return { value: this._baseMap[name], tier: LIMIT_TIER_BASE };
     return;
   }
   _classifyNCR(cp) {
@@ -36626,12 +43013,12 @@ class EntityDecoder {
     return this._applyNCRAction(effective, token, cp);
   }
 }
-// node_modules/fast-xml-parser/src/xmlparser/OptionsBuilder.js
-var defaultOnDangerousProperty = (name2) => {
-  if (DANGEROUS_PROPERTY_NAMES.includes(name2)) {
-    return "__" + name2;
+// ../../plugins/vocaloid-cli/node_modules/fast-xml-parser/src/xmlparser/OptionsBuilder.js
+var defaultOnDangerousProperty = (name) => {
+  if (DANGEROUS_PROPERTY_NAMES.includes(name)) {
+    return "__" + name;
   }
-  return name2;
+  return name;
 };
 var defaultOptions2 = {
   preserveOrder: false,
@@ -36728,9 +43115,9 @@ var buildOptions = function(options) {
     { value: built.cdataPropName, name: "cdataPropName" },
     { value: built.commentPropName, name: "commentPropName" }
   ];
-  for (const { value, name: name2 } of propertyNameOptions) {
+  for (const { value, name } of propertyNameOptions) {
     if (value) {
-      validatePropertyName(value, name2);
+      validatePropertyName(value, name);
     }
   }
   if (built.onDangerousProperty === null) {
@@ -36749,7 +43136,7 @@ var buildOptions = function(options) {
   return built;
 };
 
-// node_modules/fast-xml-parser/src/xmlparser/xmlNode.js
+// ../../plugins/vocaloid-cli/node_modules/fast-xml-parser/src/xmlparser/xmlNode.js
 var METADATA_SYMBOL;
 if (typeof Symbol !== "function") {
   METADATA_SYMBOL = "@@xmlMetadata";
@@ -36794,11 +43181,12 @@ class XmlNode {
   }
 }
 
-// node_modules/xml-naming/src/index.js
+// ../../plugins/vocaloid-cli/node_modules/xml-naming/src/index.js
 var nameStartChar10 = ":A-Za-z_" + "À-ÖØ-öø-˿" + "Ͱ-ͽ" + "Ϳ-҆҈-῿" + "‌-‍" + "⁰-↏" + "Ⰰ-⿯" + "、-퟿" + "豈-﷏" + "ﷰ-�";
 var nameChar10 = nameStartChar10 + "\\-\\.\\d" + "·" + "̀-ͯ" + "‿-⁀";
 var nameStartChar11 = ":A-Za-z_" + "À-˿" + "Ͱ-ͽ" + "Ϳ-҆҈-῿" + "‌-‍" + "⁰-↏" + "Ⰰ-⿯" + "、-퟿" + "豈-﷏" + "ﷰ-�" + "\uD800\uDC00-\uDB7F\uDFFF";
 var nameChar11 = nameStartChar11 + "\\-\\.\\d" + "·" + "̀-ͯ" + "҇" + "‿-⁀";
+var XML_WS = "\\x20\\x09\\x0D\\x0A";
 var buildRegexes = (startChar, char, flags = "") => {
   const ncStart = startChar.replace(":", "");
   const ncChar = char.replace(":", "");
@@ -36808,7 +43196,7 @@ var buildRegexes = (startChar, char, flags = "") => {
     ncName: new RegExp(`^${ncNamePat}$`, flags),
     qName: new RegExp(`^${ncNamePat}(?::${ncNamePat})?$`, flags),
     nmToken: new RegExp(`^[${char}]+$`, flags),
-    nmTokens: new RegExp(`^[${char}]+(?:\\s+[${char}]+)*$`, flags)
+    nmTokens: new RegExp(`^[${char}]+(?:[${XML_WS}]+[${char}]+)*$`, flags)
   };
 };
 var regexes10 = buildRegexes(nameStartChar10, nameChar10);
@@ -36821,9 +43209,9 @@ var getRegexes = (xmlVersion = "1.0", asciiOnly = false) => {
     return regexesAscii;
   return xmlVersion === "1.1" ? regexes11 : regexes10;
 };
-var qName = (str, { xmlVersion = "1.0", asciiOnly = false } = {}) => getRegexes(xmlVersion, asciiOnly).qName.test(str);
+var qName = (str, { xmlVersion = "1.0", asciiOnly = false } = {}) => typeof str === "string" && getRegexes(xmlVersion, asciiOnly).qName.test(str);
 
-// node_modules/fast-xml-parser/src/xmlparser/DocTypeReader.js
+// ../../plugins/vocaloid-cli/node_modules/fast-xml-parser/src/xmlparser/DocTypeReader.js
 class DocTypeReader {
   constructor(options, xmlVersion) {
     this.suppressValidationErr = !options;
@@ -36868,14 +43256,14 @@ class DocTypeReader {
             }
           } else if (hasBody && hasSeq(xmlData, "!ELEMENT", i)) {
             i += 8;
-            const { index: index4 } = this.readElementExp(xmlData, i + 1);
-            i = index4;
+            const { index } = this.readElementExp(xmlData, i + 1);
+            i = index;
           } else if (hasBody && hasSeq(xmlData, "!ATTLIST", i)) {
             i += 8;
           } else if (hasBody && hasSeq(xmlData, "!NOTATION", i)) {
             i += 9;
-            const { index: index4 } = this.readNotationExp(xmlData, i + 1, this.suppressValidationErr);
-            i = index4;
+            const { index } = this.readNotationExp(xmlData, i + 1, this.suppressValidationErr);
+            i = index;
           } else if (hasSeq(xmlData, "!--", i))
             comment = true;
           else
@@ -37096,11 +43484,11 @@ class DocTypeReader {
     };
   }
 }
-var skipWhitespace = (data, index4) => {
-  while (index4 < data.length && /\s/.test(data[index4])) {
-    index4++;
+var skipWhitespace = (data, index) => {
+  while (index < data.length && /\s/.test(data[index])) {
+    index++;
   }
-  return index4;
+  return index;
 };
 function hasSeq(data, seq, i) {
   for (let j = 0;j < seq.length; j++) {
@@ -37109,14 +43497,14 @@ function hasSeq(data, seq, i) {
   }
   return true;
 }
-function validateEntityName2(name2, xmlVersion) {
-  if (qName(name2, { xmlVersion }))
-    return name2;
+function validateEntityName2(name, xmlVersion) {
+  if (qName(name, { xmlVersion }))
+    return name;
   else
-    throw new Error(`Invalid entity name ${name2}`);
+    throw new Error(`Invalid entity name ${name}`);
 }
 
-// node_modules/anynum/digitTable.js
+// ../../plugins/vocaloid-cli/node_modules/anynum/digitTable.js
 var SCRIPT_ZEROS = [
   48,
   1632,
@@ -37198,7 +43586,7 @@ for (const zero of SCRIPT_ZEROS) {
   }
 }
 
-// node_modules/anynum/anynum.js
+// ../../plugins/vocaloid-cli/node_modules/anynum/anynum.js
 var CHAR_0 = 48;
 var CHAR_9 = 57;
 var CHAR_MINUS = 45;
@@ -37281,7 +43669,7 @@ function anynum(str) {
 }
 var anynum_default = anynum;
 
-// node_modules/strnum/strnum.js
+// ../../plugins/vocaloid-cli/node_modules/strnum/strnum.js
 var hexRegex = /^[-+]?0x[a-fA-F0-9]+$/;
 var binRegex = /^0b[01]+$/;
 var octRegex = /^0o[0-7]+$/;
@@ -37319,10 +43707,10 @@ function toNumber(str, options = {}) {
   } else if (options.octal && octRegex.test(trimmedStr)) {
     return parse_int(trimmedStr, 8);
   } else if (!isFinite(trimmedStr)) {
-    const num2 = Number(trimmedStr);
-    if (Number.isNaN(num2))
+    const num = Number(trimmedStr);
+    if (Number.isNaN(num))
       return str;
-    return handleInfinity(str, num2, options);
+    return handleInfinity(str, num, options);
   } else if (trimmedStr.includes("e") || trimmedStr.includes("E")) {
     return resolveEnotation(str, trimmedStr, options);
   } else {
@@ -37335,30 +43723,30 @@ function toNumber(str, options = {}) {
       if (!options.leadingZeros && (leadingZeros.length > 1 || leadingZeros.length === 1 && !decimalAdjacentToLeadingZeros)) {
         return str;
       } else {
-        const num2 = Number(trimmedStr);
-        const parsedStr = String(num2);
-        if (num2 === 0)
-          return num2;
+        const num = Number(trimmedStr);
+        const parsedStr = String(num);
+        if (num === 0)
+          return num;
         if (parsedStr.search(/[eE]/) !== -1) {
           if (options.eNotation)
-            return num2;
+            return num;
           else
             return str;
         } else if (trimmedStr.indexOf(".") !== -1) {
           if (parsedStr === "0")
-            return num2;
+            return num;
           else if (parsedStr === numTrimmedByZeros)
-            return num2;
+            return num;
           else if (parsedStr === `${sign}${numTrimmedByZeros}`)
-            return num2;
+            return num;
           else
             return str;
         }
         let n = leadingZeros ? numTrimmedByZeros : trimmedStr;
         if (leadingZeros) {
-          return n === parsedStr || sign + n === parsedStr ? num2 : str;
+          return n === parsedStr || sign + n === parsedStr ? num : str;
         } else {
-          return n === parsedStr || n === sign + parsedStr ? num2 : str;
+          return n === parsedStr || n === sign + parsedStr ? num : str;
         }
       }
     } else {
@@ -37421,13 +43809,13 @@ function parse_int(numStr, base) {
   else
     throw new Error("parseInt, Number.parseInt, window.parseInt are not supported");
 }
-function handleInfinity(str, num2, options) {
-  const isPositive = num2 === Infinity;
+function handleInfinity(str, num, options) {
+  const isPositive = num === Infinity;
   switch (options.infinity.toLowerCase()) {
     case "null":
       return null;
     case "infinity":
-      return num2;
+      return num;
     case "string":
       return isPositive ? "Infinity" : "-Infinity";
     case "original":
@@ -37436,7 +43824,7 @@ function handleInfinity(str, num2, options) {
   }
 }
 
-// node_modules/fast-xml-parser/src/ignoreAttributes.js
+// ../../plugins/vocaloid-cli/node_modules/fast-xml-parser/src/ignoreAttributes.js
 function getIgnoreAttributesFn(ignoreAttributes) {
   if (typeof ignoreAttributes === "function") {
     return ignoreAttributes;
@@ -37456,7 +43844,7 @@ function getIgnoreAttributesFn(ignoreAttributes) {
   return () => false;
 }
 
-// node_modules/path-expression-matcher/src/Expression.js
+// ../../plugins/vocaloid-cli/node_modules/path-expression-matcher/src/Expression.js
 class Expression {
   constructor(pattern, options = {}, data) {
     this.pattern = pattern;
@@ -37581,7 +43969,7 @@ class Expression {
   }
 }
 
-// node_modules/path-expression-matcher/src/ExpressionSet.js
+// ../../plugins/vocaloid-cli/node_modules/path-expression-matcher/src/ExpressionSet.js
 class ExpressionSet {
   constructor() {
     this._byDepthAndTag = new Map;
@@ -37679,7 +44067,7 @@ class ExpressionSet {
   }
 }
 
-// node_modules/path-expression-matcher/src/Matcher.js
+// ../../plugins/vocaloid-cli/node_modules/path-expression-matcher/src/Matcher.js
 class MatcherView {
   constructor(matcher) {
     this._matcher = matcher;
@@ -37787,9 +44175,9 @@ class Matcher {
     const keep = options !== null ? options.keep : null;
     if (keep !== null && keep !== undefined && keep.length > 0 && attrValues) {
       for (let i = 0;i < keep.length; i++) {
-        const name2 = keep[i];
-        if (attrValues[name2] !== undefined) {
-          this._keptAttrs.push({ depth, name: name2, value: attrValues[name2] });
+        const name = keep[i];
+        if (attrValues[name] !== undefined) {
+          this._keptAttrs.push({ depth, name, value: attrValues[name] });
         }
       }
     }
@@ -38001,7 +44389,7 @@ class Matcher {
   }
 }
 
-// node_modules/is-unsafe/src/contexts/html.js
+// ../../plugins/vocaloid-cli/node_modules/is-unsafe/src/contexts/html.js
 var HTML_PATTERNS = [
   {
     id: "html-script-open",
@@ -38041,7 +44429,7 @@ var HTML_PATTERNS = [
   {
     id: "html-inline-event-handler",
     description: "Inline event handler attributes: onclick=, onerror=, onload=, etc.",
-    pattern: /\bon\w{1,30}\s*=/i
+    pattern: /(?:^|[\s"'/<]|&(?:quot|apos|sol);?)on\w{1,30}\s*=/i
   },
   {
     id: "html-entity-obfuscated-script",
@@ -38090,7 +44478,7 @@ var HTML_PATTERNS = [
   }
 ];
 var html_default = HTML_PATTERNS;
-// node_modules/is-unsafe/src/contexts/xml.js
+// ../../plugins/vocaloid-cli/node_modules/is-unsafe/src/contexts/xml.js
 var XML_PATTERNS = [
   {
     id: "xml-cdata-injection",
@@ -38154,7 +44542,7 @@ var XML_PATTERNS = [
   }
 ];
 var xml_default = XML_PATTERNS;
-// node_modules/is-unsafe/src/contexts/svg.js
+// ../../plugins/vocaloid-cli/node_modules/is-unsafe/src/contexts/svg.js
 var SVG_PATTERNS = [
   {
     id: "svg-script-element",
@@ -38199,12 +44587,12 @@ var SVG_PATTERNS = [
   {
     id: "svg-event-handler",
     description: "SVG-specific event handler attributes: onload=, onerror=, onactivate=, etc.",
-    pattern: /\bon(?:load|error|activate|begin|end|repeat|focus|blur|click|mouse\w{1,20}|key\w{1,20})\s*=/i
+    pattern: /(?:^|[\s"'/<]|&(?:quot|apos|sol);?)on(?:load|error|activate|begin|end|repeat|focus|blur|click|mouse\w{1,20}|key\w{1,20})\s*=/i
   },
   {
     id: "svg-handler-generic",
     description: "Generic on* handler catch-all for SVG attributes",
-    pattern: /\bon\w{1,30}\s*=/i
+    pattern: /(?:^|[\s"'/<]|&(?:quot|apos|sol);?)on\w{1,30}\s*=/i
   },
   {
     id: "svg-filter-feimage",
@@ -38224,7 +44612,7 @@ var SVG_PATTERNS = [
 ];
 var svg_default = SVG_PATTERNS;
 
-// node_modules/is-unsafe/src/contexts/sql.js
+// ../../plugins/vocaloid-cli/node_modules/is-unsafe/src/contexts/sql.js
 var SQL_PATTERNS = [
   {
     id: "sql-block-comment-open",
@@ -38304,7 +44692,7 @@ var SQL_PATTERNS = [
 ];
 var sql_default = SQL_PATTERNS;
 
-// node_modules/is-unsafe/src/contexts/shell.js
+// ../../plugins/vocaloid-cli/node_modules/is-unsafe/src/contexts/shell.js
 var SHELL_PATTERNS = [
   {
     id: "shell-path-traversal-unix",
@@ -38399,7 +44787,7 @@ var SHELL_PATTERNS = [
 ];
 var shell_default = SHELL_PATTERNS;
 
-// node_modules/is-unsafe/src/contexts/redos.js
+// ../../plugins/vocaloid-cli/node_modules/is-unsafe/src/contexts/redos.js
 var REDOS_PATTERNS = [
   {
     id: "redos-nested-quantifier-plus",
@@ -38444,7 +44832,7 @@ var REDOS_PATTERNS = [
 ];
 var redos_default = REDOS_PATTERNS;
 
-// node_modules/is-unsafe/src/contexts/nosql.js
+// ../../plugins/vocaloid-cli/node_modules/is-unsafe/src/contexts/nosql.js
 var sep = `["'\\s]*:`;
 var NOSQL_PATTERNS = [
   {
@@ -38530,7 +44918,7 @@ var NOSQL_PATTERNS = [
 ];
 var nosql_default = NOSQL_PATTERNS;
 
-// node_modules/is-unsafe/src/contexts/log.js
+// ../../plugins/vocaloid-cli/node_modules/is-unsafe/src/contexts/log.js
 var LOG_PATTERNS = [
   {
     id: "log-crlf-injection",
@@ -38595,7 +44983,7 @@ var LOG_PATTERNS = [
 ];
 var log_default = LOG_PATTERNS;
 
-// node_modules/is-unsafe/src/contexts/sql-strict.js
+// ../../plugins/vocaloid-cli/node_modules/is-unsafe/src/contexts/sql-strict.js
 var SQL_STRICT_EXTRA = [
   {
     id: "sql-line-comment",
@@ -38616,10 +45004,35 @@ var SQL_STRICT_EXTRA = [
 var SQL_STRICT_PATTERNS = [...sql_default, ...SQL_STRICT_EXTRA];
 var sql_strict_default = SQL_STRICT_PATTERNS;
 
-// node_modules/is-unsafe/src/index.js
+// ../../plugins/vocaloid-cli/node_modules/is-unsafe/src/util/decode-entities.js
+var NAMED = Object.freeze({
+  colon: ":",
+  Tab: "\t",
+  NewLine: `
+`
+});
+var ENTITY_RE = /&(?:#[xX]0*([0-9a-fA-F]{1,6});?|#0*([0-9]{1,7});?|([a-zA-Z][a-zA-Z0-9]{1,15});)/g;
+function decodeEntities(input2) {
+  if (input2.indexOf("&") === -1)
+    return input2;
+  return input2.replace(ENTITY_RE, (match, hex3, dec, name) => {
+    if (name !== undefined) {
+      return Object.prototype.hasOwnProperty.call(NAMED, name) ? NAMED[name] : match;
+    }
+    const cp = hex3 !== undefined ? parseInt(hex3, 16) : parseInt(dec, 10);
+    if (!Number.isFinite(cp) || cp > 1114111)
+      return match;
+    return String.fromCodePoint(cp);
+  });
+}
+
+// ../../plugins/vocaloid-cli/node_modules/is-unsafe/src/index.js
 html_default.label = "HTML";
 xml_default.label = "XML";
 svg_default.label = "SVG";
+html_default.decodeEntities = true;
+xml_default.decodeEntities = true;
+svg_default.decodeEntities = true;
 sql_default.label = "SQL";
 sql_strict_default.label = "SQL-STRICT";
 shell_default.label = "SHELL";
@@ -38667,10 +45080,17 @@ function normalise(context) {
     return { lists: context, regex: null };
   return { lists: [context], regex: null };
 }
+function decodedCopy(value, list) {
+  if (!list.decodeEntities)
+    return null;
+  const decoded = decodeEntities(value);
+  return decoded === value ? null : decoded;
+}
 function matchList(value, list) {
   const label = list.label ?? "CUSTOM";
+  const decoded = decodedCopy(value, list);
   for (const rule of list) {
-    if (rule.pattern.test(value)) {
+    if (rule.pattern.test(value) || decoded !== null && rule.pattern.test(decoded)) {
       return { context: label, id: rule.id, description: rule.description, pattern: rule.pattern };
     }
   }
@@ -38689,7 +45109,7 @@ function isUnsafe(value, context) {
   return false;
 }
 
-// node_modules/fast-xml-parser/src/xmlparser/OrderedObjParser.js
+// ../../plugins/vocaloid-cli/node_modules/fast-xml-parser/src/xmlparser/OrderedObjParser.js
 function extractRawAttributes(prefixedAttrs, options) {
   if (!prefixedAttrs)
     return {};
@@ -38754,7 +45174,7 @@ class OrderedObjParser {
           maxExpandedLength: this.options.processEntities.maxExpandedLength,
           applyLimitsTo: this.options.processEntities.appliesTo
         },
-        onInputEntity: (name2, value) => isUnsafe(value, [html_default, xml_default]) ? ENTITY_ACTION.BLOCK : ENTITY_ACTION.ALLOW
+        onInputEntity: (name, value) => isUnsafe(value, [html_default, xml_default]) ? ENTITY_ACTION.BLOCK : ENTITY_ACTION.ALLOW
       });
     }
     this.matcher = new Matcher;
@@ -38816,7 +45236,10 @@ function resolveNameSpace(tagname) {
   }
   return tagname;
 }
-var attrsRegx = new RegExp(`([^\\s=]+)\\s*(=\\s*(['"])([\\s\\S]*?)\\3)?`, "gm");
+var attrsRegx = /([^\s=]+)\s*(=\s*(?:"([^"]*)"|'([^']*)'))?/gm;
+function attrValue(match) {
+  return match[3] !== undefined ? match[3] : match[4];
+}
 function buildAttributesMap(attrStr, jPath, tagName, force = false) {
   const options = this.options;
   if (force === true || options.ignoreAttributes !== true && typeof attrStr === "string") {
@@ -38828,7 +45251,7 @@ function buildAttributesMap(attrStr, jPath, tagName, force = false) {
     const rawAttrsForMatcher = {};
     for (let i = 0;i < len; i++) {
       const attrName = this.resolveNameSpace(matches[i][1]);
-      const oldVal = matches[i][4];
+      const oldVal = attrValue(matches[i]);
       if (attrName.length && oldVal !== undefined) {
         let val = oldVal;
         if (options.trimValues)
@@ -38854,7 +45277,7 @@ function buildAttributesMap(attrStr, jPath, tagName, force = false) {
           aName = options.transformAttributeName(aName);
         }
         aName = sanitizeName(aName, options);
-        if (matches[i][4] !== undefined) {
+        if (attrValue(matches[i]) !== undefined) {
           const oldVal = processedVals[i];
           const newVal = options.attributeValueProcessor(attrName, oldVal, jPathStr);
           if (newVal === null || newVal === undefined) {
@@ -38882,7 +45305,15 @@ function buildAttributesMap(attrStr, jPath, tagName, force = false) {
   }
 }
 var parseXml = function(xmlData) {
-  xmlData = xmlData.replace(/\r\n?/g, `
+  const options = this.options;
+  const crlfPositions = options.captureMetaData ? [] : undefined;
+  xmlData = xmlData.replace(/\r\n?/g, options.captureMetaData ? (newline, index) => {
+    if (newline.length === 2) {
+      crlfPositions.push(index - crlfPositions.length);
+    }
+    return `
+`;
+  } : `
 `);
   const xmlObj = new XmlNode("!xml");
   let currentNode = xmlObj;
@@ -38892,7 +45323,6 @@ var parseXml = function(xmlData) {
   this.entityExpansionCount = 0;
   this.currentExpandedLength = 0;
   this.doctypefound = false;
-  const options = this.options;
   const docTypeReader = new DocTypeReader(options.processEntities);
   const xmlLen = xmlData.length;
   for (let i = 0;i < xmlLen; i++) {
@@ -38924,7 +45354,7 @@ var parseXml = function(xmlData) {
         this.isCurrentNodeStopNode = false;
         currentNode = this.tagsNodeStack.pop() || xmlObj;
         if (options.captureMetaData && currentNode) {
-          currentNode.addEndIndex(closeIndex + 1);
+          currentNode.addEndIndex(getOriginalIndex(closeIndex + 1, crlfPositions));
         }
         textData = "";
         i = closeIndex;
@@ -38945,9 +45375,10 @@ var parseXml = function(xmlData) {
           if (tagData.tagName !== tagData.tagExp && tagData.attrExpPresent && options.ignoreAttributes !== true) {
             childNode[":@"] = attsMap;
           }
-          this.addChild(currentNode, childNode, this.readonlyMatcher, i);
+          const startIndex = options.captureMetaData ? getOriginalIndex(i, crlfPositions) : i;
+          this.addChild(currentNode, childNode, this.readonlyMatcher, startIndex);
           if (options.captureMetaData) {
-            currentNode.addEndIndex(tagData.closeIndex + 2);
+            currentNode.addEndIndex(getOriginalIndex(tagData.closeIndex + 2, crlfPositions));
           }
         }
         i = tagData.closeIndex + 1;
@@ -39031,7 +45462,7 @@ var parseXml = function(xmlData) {
         if (tagName !== xmlObj.tagname) {
           this.isCurrentNodeStopNode = this.isItStopNode();
         }
-        const startIndex = i;
+        const startIndex = options.captureMetaData ? getOriginalIndex(i, crlfPositions) : i;
         if (this.isCurrentNodeStopNode) {
           let tagContent = "";
           if (isSelfClosing) {
@@ -39054,7 +45485,7 @@ var parseXml = function(xmlData) {
           this.isCurrentNodeStopNode = false;
           this.addChild(currentNode, childNode, this.readonlyMatcher, startIndex);
           if (options.captureMetaData) {
-            currentNode.addEndIndex(i + 1);
+            currentNode.addEndIndex(getOriginalIndex(i + 1, crlfPositions));
           }
         } else {
           if (isSelfClosing) {
@@ -39065,7 +45496,7 @@ var parseXml = function(xmlData) {
             }
             this.addChild(currentNode, childNode, this.readonlyMatcher, startIndex);
             if (options.captureMetaData) {
-              currentNode.addEndIndex(closeIndex + 1);
+              currentNode.addEndIndex(getOriginalIndex(closeIndex + 1, crlfPositions));
             }
             this.matcher.pop();
             this.isCurrentNodeStopNode = false;
@@ -39076,7 +45507,7 @@ var parseXml = function(xmlData) {
             }
             this.addChild(currentNode, childNode, this.readonlyMatcher, startIndex);
             if (options.captureMetaData) {
-              currentNode.addEndIndex(result.closeIndex + 1);
+              currentNode.addEndIndex(getOriginalIndex(result.closeIndex + 1, crlfPositions));
             }
             this.matcher.pop();
             this.isCurrentNodeStopNode = false;
@@ -39104,6 +45535,18 @@ var parseXml = function(xmlData) {
   }
   return xmlObj.child;
 };
+function getOriginalIndex(index, crlfPositions) {
+  let low = 0;
+  let high = crlfPositions.length;
+  while (low < high) {
+    const middle = Math.floor((low + high) / 2);
+    if (crlfPositions[middle] < index)
+      low = middle + 1;
+    else
+      high = middle;
+  }
+  return index + low;
+}
 function addChild(currentNode, childNode, matcher, startIndex) {
   if (!this.options.captureMetaData)
     startIndex = undefined;
@@ -39153,32 +45596,30 @@ function isItStopNode() {
   return this.matcher.matchesAny(this.stopNodeExpressionsSet);
 }
 function tagExpWithClosingIndex(xmlData, i, closingChar = ">") {
-  let attrBoundary = 0;
   const len = xmlData.length;
   const closeCode0 = closingChar.charCodeAt(0);
   const closeCode1 = closingChar.length > 1 ? closingChar.charCodeAt(1) : -1;
   let result = "";
   let segmentStart = i;
-  for (let index4 = i;index4 < len; index4++) {
-    const code = xmlData.charCodeAt(index4);
-    if (attrBoundary) {
-      if (code === attrBoundary)
-        attrBoundary = 0;
-    } else if (code === 34 || code === 39) {
-      attrBoundary = code;
+  for (let index = i;index < len; index++) {
+    const code = xmlData.charCodeAt(index);
+    if (code === 34 || code === 39) {
+      index = xmlData.indexOf(xmlData[index], index + 1);
+      if (index === -1)
+        return;
     } else if (code === closeCode0) {
       if (closeCode1 !== -1) {
-        if (xmlData.charCodeAt(index4 + 1) === closeCode1) {
-          result += xmlData.substring(segmentStart, index4);
-          return { data: result, index: index4 };
+        if (xmlData.charCodeAt(index + 1) === closeCode1) {
+          result += xmlData.substring(segmentStart, index);
+          return { data: result, index };
         }
       } else {
-        result += xmlData.substring(segmentStart, index4);
-        return { data: result, index: index4 };
+        result += xmlData.substring(segmentStart, index);
+        return { data: result, index };
       }
-    } else if (code === 9 && !attrBoundary) {
-      result += xmlData.substring(segmentStart, index4) + " ";
-      segmentStart = index4 + 1;
+    } else if (code === 9) {
+      result += xmlData.substring(segmentStart, index) + " ";
+      segmentStart = index + 1;
     }
   }
 }
@@ -39228,6 +45669,8 @@ function readTagExp(xmlData, i, removeNSPrefix, closingChar = ">") {
 function readStopNodeData(xmlData, tagName, i) {
   const startIndex = i;
   let openTagCount = 1;
+  let lenient = false;
+  let nextGt = -1;
   const xmllen = xmlData.length;
   for (;i < xmllen; i++) {
     if (xmlData[i] === "<") {
@@ -39255,13 +45698,29 @@ function readStopNodeData(xmlData, tagName, i) {
         const closeIndex = findClosingIndex(xmlData, "]]>", i, "StopNode is not closed.") - 2;
         i = closeIndex;
       } else {
-        const tagData = readTagExp(xmlData, i, false);
+        const tagData = lenient ? undefined : readTagExp(xmlData, i, false);
         if (tagData) {
-          const openTagName = tagData && tagData.tagName;
+          const openTagName = tagData.tagName;
           if (openTagName === tagName && tagData.tagExp[tagData.tagExp.length - 1] !== "/") {
             openTagCount++;
           }
           i = tagData.closeIndex;
+        } else {
+          lenient = true;
+          if (nextGt < i) {
+            nextGt = xmlData.indexOf(">", i);
+            if (nextGt === -1)
+              return;
+          }
+          const nextLt = xmlData.indexOf("<", i + 1);
+          if (nextLt === -1 || nextLt > nextGt) {
+            const exp = xmlData.substring(i + 1, nextGt);
+            const sep2 = exp.search(/\s/);
+            const name = sep2 === -1 ? exp : exp.substring(0, sep2);
+            if (name === tagName && exp[exp.length - 1] !== "/")
+              openTagCount++;
+            i = nextGt;
+          }
         }
       }
     }
@@ -39295,16 +45754,16 @@ function transformTagName(fn, tagName, tagExp, options) {
   tagName = sanitizeName(tagName, options);
   return { tagName, tagExp };
 }
-function sanitizeName(name2, options) {
-  if (criticalProperties.includes(name2)) {
-    throw new Error(`[SECURITY] Invalid name: "${name2}" is a reserved JavaScript keyword that could cause prototype pollution`);
-  } else if (DANGEROUS_PROPERTY_NAMES.includes(name2)) {
-    return options.onDangerousProperty(name2);
+function sanitizeName(name, options) {
+  if (criticalProperties.includes(name)) {
+    throw new Error(`[SECURITY] Invalid name: "${name}" is a reserved JavaScript keyword that could cause prototype pollution`);
+  } else if (DANGEROUS_PROPERTY_NAMES.includes(name)) {
+    return options.onDangerousProperty(name);
   }
-  return name2;
+  return name;
 }
 
-// node_modules/fast-xml-parser/src/xmlparser/node2json.js
+// ../../plugins/vocaloid-cli/node_modules/fast-xml-parser/src/xmlparser/node2json.js
 var METADATA_SYMBOL2 = XmlNode.getMetaDataSymbol();
 function stripAttributePrefix(attrs, prefix) {
   if (!attrs || typeof attrs !== "object")
@@ -39387,19 +45846,19 @@ function compress(arr, options, matcher, readonlyMatcher) {
   return compressedObj;
 }
 function propName(obj) {
-  const keys4 = Object.keys(obj);
-  for (let i = 0;i < keys4.length; i++) {
-    const key = keys4[i];
+  const keys2 = Object.keys(obj);
+  for (let i = 0;i < keys2.length; i++) {
+    const key = keys2[i];
     if (key !== ":@")
       return key;
   }
 }
 function assignAttributes(obj, attrMap, readonlyMatcher, options) {
   if (attrMap) {
-    const keys4 = Object.keys(attrMap);
-    const len = keys4.length;
+    const keys2 = Object.keys(attrMap);
+    const len = keys2.length;
     for (let i = 0;i < len; i++) {
-      const atrrName = keys4[i];
+      const atrrName = keys2[i];
       const rawAttrName = atrrName.startsWith(options.attributeNamePrefix) ? atrrName.substring(options.attributeNamePrefix.length) : atrrName;
       const jPathOrMatcher = options.jPath ? readonlyMatcher.toString() + "." + rawAttrName : readonlyMatcher;
       if (options.isArray(atrrName, jPathOrMatcher, true, true)) {
@@ -39422,7 +45881,7 @@ function isLeafTag(obj, options) {
   return false;
 }
 
-// node_modules/fast-xml-parser/src/xmlparser/XMLParser.js
+// ../../plugins/vocaloid-cli/node_modules/fast-xml-parser/src/xmlparser/XMLParser.js
 class XMLParser {
   constructor(options) {
     this.externalEntities = {};
@@ -39471,7 +45930,7 @@ class XMLParser {
 
 // src/catalog/singers.ts
 import { readFile as readFile4 } from "node:fs/promises";
-import { join as join10 } from "node:path";
+import { join as join11 } from "node:path";
 var BUILTIN_SINGERS = [
   {
     id: "vy2v3",
@@ -39483,7 +45942,7 @@ var BUILTIN_SINGERS = [
 ];
 var DEFAULT_SINGER = "vy2v3";
 function registryPath2() {
-  return join10(cliHome(), "vocaloid-singers.json");
+  return join11(cliHome(), "vocaloid-singers.json");
 }
 async function readLocalSingers() {
   try {
@@ -39500,7 +45959,7 @@ async function allSingers() {
   return [...BUILTIN_SINGERS, ...await readLocalSingers()];
 }
 
-// node_modules/fflate/esm/index.mjs
+// ../../plugins/vocaloid-cli/node_modules/fflate/esm/index.mjs
 import { createRequire as createRequire2 } from "module";
 var require2 = createRequire2("/");
 var _a3;
@@ -39637,11 +46096,12 @@ var ec = [
   ,
   "no callback",
   "invalid UTF-8 data",
-  "extra field too long",
+  "invalid extra field",
   "date not in range 1980-2099",
   "filename too long",
   "stream finishing",
-  "invalid zip data"
+  "invalid zip data",
+  "comment too long"
 ];
 var err = function(ind, msg, nt) {
   var e = new Error(msg || ec[ind]);
@@ -39653,12 +46113,12 @@ var err = function(ind, msg, nt) {
   return e;
 };
 var inflt = function(dat, st, buf, dict) {
-  var sl = dat.length, dl = dict ? dict.length : 0;
-  if (!sl || st.f && !st.l)
-    return buf || new u8(0);
-  var noBuf = !buf;
-  var resize = noBuf || st.i != 2;
-  var noSt = st.i;
+  var sl = dat.length, dl = dict ? dict.length : 0, tbts = sl * 8;
+  var noBuf = !buf, fst = st.i;
+  var resize = noBuf || fst != 2;
+  var final = st.f || 0, pos = st.p || 0, bt = st.b || 0, lm = st.l, dm = st.d, lbt = st.m, dbt = st.n;
+  if (!sl || final && !lm)
+    return noBuf ? new u8(0) : buf.subarray(0, st.b || 0);
   if (noBuf)
     buf = new u8(sl * 3);
   var cbuf = function(l2) {
@@ -39669,8 +46129,6 @@ var inflt = function(dat, st, buf, dict) {
       buf = nbuf;
     }
   };
-  var final = st.f || 0, pos = st.p || 0, bt = st.b || 0, lm = st.l, dm = st.d, lbt = st.m, dbt = st.n;
-  var tbts = sl * 8;
   do {
     if (!lm) {
       final = bits(dat, pos, 1);
@@ -39679,13 +46137,13 @@ var inflt = function(dat, st, buf, dict) {
       if (!type) {
         var s = shft(pos) + 4, l = dat[s - 4] | dat[s - 3] << 8, t = s + l;
         if (t > sl) {
-          if (noSt)
+          if (fst)
             err(0);
           break;
         }
         if (resize)
           cbuf(bt + l);
-        buf.set(dat.subarray(s, t), bt);
+        buf.set(dat.subarray(s, Math.min(t, s + buf.length - bt)), bt);
         st.b = bt += l, st.p = pos = t * 8, st.f = final;
         continue;
       } else if (type == 1)
@@ -39728,7 +46186,7 @@ var inflt = function(dat, st, buf, dict) {
       } else
         err(1);
       if (pos > tbts) {
-        if (noSt)
+        if (fst)
           err(0);
         break;
       }
@@ -39741,7 +46199,7 @@ var inflt = function(dat, st, buf, dict) {
       var c = lm[bits16(dat, pos) & lms], sym = c >> 4;
       pos += c & 15;
       if (pos > tbts) {
-        if (noSt)
+        if (fst)
           err(0);
         break;
       }
@@ -39753,10 +46211,10 @@ var inflt = function(dat, st, buf, dict) {
         lpos = pos, lm = null;
         break;
       } else {
-        var add3 = sym - 254;
+        var add = sym - 254;
         if (sym > 264) {
           var i2 = sym - 257, b = fleb[i2];
-          add3 = bits(dat, pos, (1 << b) - 1) + fl[i2];
+          add = bits(dat, pos, (1 << b) - 1) + fl[i2];
           pos += b;
         }
         var d = dm[bits16(dat, pos) & dms], dsym = d >> 4;
@@ -39769,13 +46227,13 @@ var inflt = function(dat, st, buf, dict) {
           dt += bits16(dat, pos) & (1 << b) - 1, pos += b;
         }
         if (pos > tbts) {
-          if (noSt)
+          if (fst)
             err(0);
           break;
         }
         if (resize)
           cbuf(bt + 131072);
-        var end = bt + add3;
+        var end = bt + add;
         if (bt < dt) {
           var shift = dl - dt, dend = Math.min(dt, end);
           if (shift + bt < 0)
@@ -39790,7 +46248,7 @@ var inflt = function(dat, st, buf, dict) {
     st.l = lm, st.p = lpos, st.b = bt, st.f = final;
     if (lm)
       final = 1, st.m = lbt, st.d = dm, st.n = dbt;
-  } while (!final);
+  } while (!final && (resize || bt < buf.length));
   return bt != buf.length && noBuf ? slc(buf, 0, bt) : buf.subarray(0, bt);
 };
 var wbits = function(d, p, v) {
@@ -39814,11 +46272,10 @@ var hTree = function(d, mb) {
   }
   var s = t.length;
   var t2 = t.slice();
-  if (!s)
-    return { t: et, l: 0 };
-  if (s == 1) {
-    var v = new u8(t[0].s + 1);
-    v[t[0].s] = 1;
+  if (s <= 1) {
+    var c = s && t[0].s;
+    var v = new u8(c + 1);
+    v[c] = 1;
     return { t: v, l: 1 };
   }
   t.sort(function(a, b) {
@@ -39837,40 +46294,40 @@ var hTree = function(d, mb) {
     if (t2[i2].s > maxSym)
       maxSym = t2[i2].s;
   }
-  var tr2 = new u16(maxSym + 1);
-  var mbt = ln(t[i1 - 1], tr2, 0);
+  var tr = new u16(maxSym + 1);
+  var mbt = ln(t[i1 - 1], tr, 0);
   if (mbt > mb) {
     var i2 = 0, dt = 0;
     var lft = mbt - mb, cst2 = 1 << lft;
     t2.sort(function(a, b) {
-      return tr2[b.s] - tr2[a.s] || a.f - b.f;
+      return tr[b.s] - tr[a.s] || a.f - b.f;
     });
     for (;i2 < s; ++i2) {
       var i2_1 = t2[i2].s;
-      if (tr2[i2_1] > mb) {
-        dt += cst2 - (1 << mbt - tr2[i2_1]);
-        tr2[i2_1] = mb;
+      if (tr[i2_1] > mb) {
+        dt += cst2 - (1 << mbt - tr[i2_1]);
+        tr[i2_1] = mb;
       } else
         break;
     }
     dt >>= lft;
     while (dt > 0) {
       var i2_2 = t2[i2].s;
-      if (tr2[i2_2] < mb)
-        dt -= 1 << mb - tr2[i2_2]++ - 1;
+      if (tr[i2_2] < mb)
+        dt -= 1 << mb - tr[i2_2]++ - 1;
       else
         ++i2;
     }
     for (;i2 >= 0 && dt; --i2) {
       var i2_3 = t2[i2].s;
-      if (tr2[i2_3] == mb) {
-        --tr2[i2_3];
+      if (tr[i2_3] == mb) {
+        --tr[i2_3];
         ++dt;
       }
     }
     mbt = mb;
   }
-  return { t: new u8(tr2), l: mbt };
+  return { t: new u8(tr), l: mbt };
 };
 var ln = function(n, l, d) {
   return n.s == -1 ? Math.max(ln(n.l, l, d + 1), ln(n.r, l, d + 1)) : l[n.s] = d;
@@ -39919,7 +46376,7 @@ var clen = function(cf, cl) {
 var wfblk = function(out, pos, dat) {
   var s = dat.length;
   var o = shft(pos + 2);
-  out[o] = s & 255;
+  out[o] = s;
   out[o + 1] = s >> 8;
   out[o + 2] = out[o] ^ 255;
   out[o + 3] = out[o + 1] ^ 255;
@@ -39994,11 +46451,11 @@ var wblk = function(dat, out, final, syms, lf, df, eb, li, bs, bl, p) {
 var deo = /* @__PURE__ */ new i32([65540, 131080, 131088, 131104, 262176, 1048704, 1048832, 2114560, 2117632]);
 var et = /* @__PURE__ */ new u8(0);
 var dflt = function(dat, lvl, plvl, pre, post, st) {
-  var s = st.z || dat.length;
+  var s = st.z == null ? dat.length : st.z;
   var o = new u8(pre + s + 5 * (1 + Math.ceil(s / 7000)) + post);
   var w = o.subarray(pre, o.length - post);
   var lst = st.l;
-  var pos = (st.r || 0) & 7;
+  var pos = (st.r || 0) & 7, wi = st.w || 0;
   if (lvl) {
     if (pos)
       w[0] = st.r >> 3;
@@ -40012,7 +46469,7 @@ var dflt = function(dat, lvl, plvl, pre, post, st) {
     };
     var syms = new i32(25000);
     var lf = new u16(288), df = new u16(32);
-    var lc_1 = 0, eb = 0, i2 = st.i || 0, li = 0, wi = st.w || 0, bs = 0;
+    var lc_1 = 0, eb = 0, i2 = st.i || 0, li = 0, bs = wi;
     for (;i2 + 2 < s; ++i2) {
       var hv = hsh(i2);
       var imod = i2 & 32767, pimod = head[hv];
@@ -40079,10 +46536,11 @@ var dflt = function(dat, lvl, plvl, pre, post, st) {
     if (!lst) {
       st.r = pos & 7 | w[pos / 8 | 0] << 3;
       pos -= 7;
-      st.h = head, st.p = prev, st.i = i2, st.w = wi;
+      st.h = head, st.p = prev, st.i = i2;
     }
   } else {
-    for (var i2 = st.w || 0;i2 < s + lst; i2 += 65535) {
+    var z2 = Math.max(s, wi + lst);
+    for (var i2 = wi;i2 < z2; i2 += 65535) {
       var e = i2 + 65535;
       if (e >= s) {
         w[pos / 8 | 0] = lst;
@@ -40153,6 +46611,10 @@ var wbytes = function(d, b, v) {
   for (;v; ++b)
     d[b] = v, v >>>= 8;
 };
+var wbytes8 = function(d, b, v) {
+  for (;v; ++b)
+    v -= d[b] = v % 256, v /= 256;
+};
 function deflateSync(data, opts) {
   return dopt(data, opts || {}, 0, 0);
 }
@@ -40222,7 +46684,7 @@ function strToU8(str, latin1) {
     else if (c < 2048)
       w(192 | c >> 6), w(128 | c & 63);
     else if (c > 55295 && c < 57344)
-      c = 65536 + (c & 1023 << 10) | str.charCodeAt(++i2) & 1023, w(240 | c >> 18), w(128 | c >> 12 & 63), w(128 | c >> 6 & 63), w(128 | c & 63);
+      c = 65536 + ((c & 1023) << 10) | str.charCodeAt(++i2) & 1023, w(240 | c >> 18), w(128 | c >> 12 & 63), w(128 | c >> 6 & 63), w(128 | c & 63);
     else
       w(224 | c >> 12), w(128 | c >> 6 & 63), w(128 | c & 63);
   }
@@ -40246,15 +46708,21 @@ function strFromU8(dat, latin1) {
 var slzh = function(d, b) {
   return b + 30 + b2(d, b + 26) + b2(d, b + 28);
 };
-var zh = function(d, b, z2) {
-  var fnl = b2(d, b + 28), efl = b2(d, b + 30), fn = strFromU8(d.subarray(b + 46, b + 46 + fnl), !(b2(d, b + 8) & 2048)), es = b + 46 + fnl;
-  var _a4 = z64hs(d, es, efl, z2, b4(d, b + 20), b4(d, b + 24), b4(d, b + 42)), sc = _a4[0], su = _a4[1], off = _a4[2];
-  return [b2(d, b + 10), sc, su, fn, es + efl + b2(d, b + 32), off];
+var dzs = function(d, u, c) {
+  return u ? strFromU8(d) : c ? c(d) : strFromU8(d, true);
 };
-var z64hs = function(d, b, l, z2, sc, su, off) {
+var rzd = function(e) {
+  return new Date((e >> 25) + 1980, (e >> 21 & 15) - 1, e >> 16 & 31, e >> 11 & 31, e >> 5 & 63, (e & 31) << 1);
+};
+var zh = function(d, b, c) {
+  var fnl = b2(d, b + 28), efl = b2(d, b + 30), fn = dzs(d.subarray(b + 46, b + 46 + fnl), b2(d, b + 8) & 2048, c), es = b + 46 + fnl;
+  var _a4 = z64hs(d, es, efl, b4(d, b + 20), b4(d, b + 24), b4(d, b + 42)), sc = _a4[0], su = _a4[1], off = _a4[2];
+  return [b2(d, b + 10), rzd(b4(d, b + 12)), sc, su, fn, es + efl + b2(d, b + 32), b4(d, b + 38), off];
+};
+var z64hs = function(d, b, l, sc, su, off) {
   var nsc = sc == 4294967295, nsu = su == 4294967295, noff = off == 4294967295, e = b + l;
   var nf = nsc + nsu + noff;
-  if (z2 && nf) {
+  if (nf) {
     for (;b + 4 < e; b += 4 + b2(d, b + 2)) {
       if (b2(d, b) == 1) {
         return [
@@ -40265,8 +46733,6 @@ var z64hs = function(d, b, l, z2, sc, su, off) {
         ];
       }
     }
-    if (z2 < 2)
-      err(13);
   }
   return [sc, su, off, 0];
 };
@@ -40275,53 +46741,84 @@ var exfl = function(ex) {
   if (ex) {
     for (var k in ex) {
       var l = ex[k].length;
-      if (l > 65535)
-        err(9);
       le += l + 4;
     }
   }
+  if (le > 65535)
+    err(9);
   return le;
 };
+var z64es = function(su, sc, lh) {
+  return Math.max(su, sc, lh) > 4294967295 ? lh < 0 ? 20 : 28 : 0;
+};
 var wzh = function(d, b, f, fn, u, c, ce, co) {
-  var fl2 = fn.length, ex = f.extra, col = co && co.length;
-  var exl = exfl(ex);
-  wbytes(d, b, ce != null ? 33639248 : 67324752), b += 4;
-  if (ce != null)
+  var fl2 = fn.length, col = co && co.length;
+  var { extra: ex, size: su } = f;
+  if (ex && ex[1])
+    err(9);
+  wbytes(d, b, ce >= 0 ? 33639248 : 67324752), b += 4;
+  if (ce >= 0)
     d[b++] = 20, d[b++] = f.os;
   d[b] = 20, b += 2;
   d[b++] = f.flag << 1 | (c < 0 && 8), d[b++] = u && 8;
-  d[b++] = f.compression & 255, d[b++] = f.compression >> 8;
+  d[b++] = f.compression, d[b++] = f.compression >> 8;
   var dt = new Date(f.mtime == null ? Date.now() : f.mtime), y = dt.getFullYear() - 1980;
   if (y < 0 || y > 119)
     err(10);
   wbytes(d, b, y << 25 | dt.getMonth() + 1 << 21 | dt.getDate() << 16 | dt.getHours() << 11 | dt.getMinutes() << 5 | dt.getSeconds() >> 1), b += 4;
-  if (c != -1) {
+  if (c >= 0) {
+    var z64s = z64es(su, c, ce);
+    if (z64s) {
+      var z64e = new u8(z64s - 4);
+      ex = mrg(ex || {}, { 1: z64e });
+      wbytes8(z64e, 0, su);
+      wbytes8(z64e, 8, c);
+      if (ce >= 0) {
+        wbytes8(z64e, 16, ce);
+        ce = 4294967295;
+      }
+      su = c = 4294967295;
+    }
     wbytes(d, b, f.crc);
-    wbytes(d, b + 4, c < 0 ? -c - 2 : c);
-    wbytes(d, b + 8, f.size);
+    wbytes(d, b + 4, c);
+    wbytes(d, b + 8, su);
   }
   wbytes(d, b + 12, fl2);
-  wbytes(d, b + 14, exl), b += 16;
-  if (ce != null) {
+  wbytes(d, b + 14, exfl(ex)), b += 16;
+  if (ce >= 0) {
     wbytes(d, b, col);
     wbytes(d, b + 6, f.attrs);
     wbytes(d, b + 10, ce), b += 14;
   }
   d.set(fn, b);
   b += fl2;
-  if (exl) {
-    for (var k in ex) {
-      var exf = ex[k], l = exf.length;
-      wbytes(d, b, +k);
-      wbytes(d, b + 2, l);
-      d.set(exf, b + 4), b += 4 + l;
-    }
+  for (var k in ex) {
+    var exf = ex[k], l = exf.length;
+    wbytes(d, b, +k);
+    wbytes(d, b + 2, l);
+    d.set(exf, b + 4), b += 4 + l;
   }
   if (col)
     d.set(co, b), b += col;
   return b;
 };
-var wzf = function(o, b, c, d, e) {
+var zfl = function(c, e) {
+  return c > 65535 || e > 4294967295 ? 98 : 22;
+};
+var wzf = function(o, b, p, c, d, e) {
+  if (c > 65535 || e > 4294967295) {
+    wbytes(o, b, 101075792);
+    o[b + 4] = 44;
+    o[b + 12] = o[b + 14] = 45;
+    wbytes8(o, b + 24, c);
+    wbytes8(o, b + 32, c);
+    wbytes8(o, b + 40, d);
+    wbytes8(o, b + 48, e);
+    wbytes(o, b + 56, 117853008);
+    wbytes8(o, b + 64, b + p);
+    o[b + 72] = 1;
+    c = 65535, d = e = 4294967295, b += 76;
+  }
   wbytes(o, b, 101010256);
   wbytes(o, b + 8, c);
   wbytes(o, b + 10, c);
@@ -40331,7 +46828,7 @@ var wzf = function(o, b, c, d, e) {
 function zipSync(data, opts) {
   if (!opts)
     opts = {};
-  var r = {};
+  var r = Object.create(null);
   var files = [];
   fltn(data, "", r, opts);
   var o = 0;
@@ -40340,10 +46837,12 @@ function zipSync(data, opts) {
     var _a4 = r[fn], file2 = _a4[0], p = _a4[1];
     var compression = p.level == 0 ? 0 : 8;
     var f = strToU8(fn), s = f.length;
-    var com = p.comment, m = com && strToU8(com), ms = m && m.length;
+    var com = p.comment, m = com && strToU8(com), ms = m ? m.length : 0;
     var exl = exfl(p.extra);
     if (s > 65535)
       err(11);
+    if (ms > 65535)
+      err(15);
     var d = compression ? deflateSync(file2, p) : file2, l = d.length;
     var c = crc();
     c.p(file2);
@@ -40357,56 +46856,59 @@ function zipSync(data, opts) {
       o,
       compression
     }));
-    o += 30 + s + exl + l;
-    tot += 76 + 2 * (s + exl) + (ms || 0) + l;
+    var linc = 30 + s + exl + z64es(file2.length, l, -1) + l;
+    tot += linc + 46 + s + exl + z64es(file2.length, l, o) + ms;
+    o += linc;
   }
-  var out = new u8(tot + 22), oe = o, cdl = tot - o;
+  var out = new u8(tot + zfl(files.length, o)), oe = o, cdl = tot - o;
   for (var i2 = 0;i2 < files.length; ++i2) {
     var f = files[i2];
-    wzh(out, f.o, f, f.f, f.u, f.c.length);
-    var badd = 30 + f.f.length + exfl(f.extra);
-    out.set(f.c, f.o + badd);
-    wzh(out, o, f, f.f, f.u, f.c.length, f.o, f.m), o += 16 + badd + (f.m ? f.m.length : 0);
+    out.set(f.c, wzh(out, f.o, f, f.f, f.u, f.c.length, -1));
+    o = wzh(out, o, f, f.f, f.u, f.c.length, f.o, f.m);
   }
-  wzf(out, o, files.length, cdl, oe);
+  wzf(out, o, 0, files.length, cdl, oe);
   return out;
 }
 function unzipSync(data, opts) {
-  var files = {};
-  var e = data.length - 22;
+  var files = Object.create(null);
+  var l = data.length;
+  var e = l - 22;
   for (;b4(data, e) != 101010256; --e) {
-    if (!e || data.length - e > 65558)
+    if (e < 0 || l - e > 65558)
       err(13);
   }
   var c = b2(data, e + 8);
-  if (!c)
-    return {};
   var o = b4(data, e + 16);
-  var z2 = b4(data, e - 20) == 117853008;
-  if (z2) {
-    var ze = b4(data, e - 12);
-    z2 = b4(data, ze) == 101075792;
-    if (z2) {
+  if (b4(data, e - 20) == 117853008) {
+    var ze = b8(data, e - 12);
+    if (b4(data, ze) == 101075792) {
       c = b4(data, ze + 32);
-      o = b4(data, ze + 48);
+      o = b8(data, ze + 48);
     }
   }
+  if (!c)
+    return files;
   var fltr = opts && opts.filter;
+  var fnd = opts && opts.filenameDecoder;
   for (var i2 = 0;i2 < c; ++i2) {
-    var _a4 = zh(data, o, z2), c_2 = _a4[0], sc = _a4[1], su = _a4[2], fn = _a4[3], no = _a4[4], off = _a4[5], b = slzh(data, off);
+    var _a4 = zh(data, o, fnd), c_1 = _a4[0], mtm = _a4[1], sc = _a4[2], su = _a4[3], fn = _a4[4], no = _a4[5], ea = _a4[6], off = _a4[7], b = slzh(data, off);
     o = no;
+    if (o > l || b + sc > l || c_1 == 8 && su > sc * 1032)
+      err(13);
     if (!fltr || fltr({
       name: fn,
+      compression: c_1,
+      mtime: mtm,
+      attrs: ea,
       size: sc,
-      originalSize: su,
-      compression: c_2
+      originalSize: su
     })) {
-      if (!c_2)
+      if (!c_1)
         files[fn] = slc(data, b, b + sc);
-      else if (c_2 == 8)
+      else if (c_1 == 8)
         files[fn] = inflateSync(data.subarray(b, b + sc), { out: new u8(su) });
       else
-        err(14, "unknown compression type " + c_2);
+        err(14, "unknown compression type " + c_1);
     }
   }
   return files;
@@ -40772,7 +47274,7 @@ function toVprJson(song, opts) {
     if (langID === undefined)
       warnings.push(`track "${track.id}": language ${track.language} has no VOCALOID langID; using Japanese`);
     const last = track.notes.at(-1);
-    const notes4 = track.notes.map((n) => {
+    const notes = track.notes.map((n) => {
       const text = vocaloidText(track.language, n.lyric, n.phonemes);
       if (!text.derived)
         fallbackPhonemes++;
@@ -40810,7 +47312,7 @@ function toVprJson(song, opts) {
       pos: 0,
       duration: last.tick + last.dur,
       styleName: "No Effect",
-      notes: notes4,
+      notes,
       ...controllers.length ? { controllers } : {}
     };
     if (singer.ai)
@@ -40878,12 +47380,12 @@ function readVpr(bytes) {
 // src/commands/singer.ts
 var COMP_ID = /^[A-Z0-9]{16}$/;
 var slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
-async function addSingers(entries4) {
+async function addSingers(entries) {
   const existing = await allSingers();
   const local = await readLocalSingers();
   const added = [];
   const skipped = [];
-  for (const e of entries4) {
+  for (const e of entries) {
     if (existing.some((s) => s.compID === e.compID) || added.some((s) => s.compID === e.compID)) {
       skipped.push(e.name);
       continue;
@@ -40924,7 +47426,7 @@ function registerSinger(program2) {
     emit({ data: added[0], human: (d) => success(`Added ${bold(d.id)} (${d.compID})`), nextSteps: [`vocaloid song export . --format vpr --singer ${added[0].id}`] });
   });
   singer.command("import").description("Read the singers (compID + name) out of a .vpr or .vsqx saved by your VOCALOID editor").argument("<file>").action(async (file2) => {
-    const ext = extname(file2).toLowerCase();
+    const ext = extname2(file2).toLowerCase();
     const bytes = new Uint8Array(await readFile5(file2).catch(() => {
       throw new CliError({ code: "FILE_NOT_FOUND", message: `Cannot read ${file2}` });
     }));
@@ -40939,8 +47441,8 @@ function registerSinger(program2) {
       const voices = root?.vVoiceTable?.vVoice;
       const list = Array.isArray(voices) ? voices : voices ? [voices] : [];
       found = list.map((v) => {
-        const name2 = String(v.name ?? v.vVoiceName);
-        return { id: slug(name2), name: name2, compID: String(v.id ?? v.compID), ai: false, source: file2 };
+        const name = String(v.name ?? v.vVoiceName);
+        return { id: slug(name), name, compID: String(v.id ?? v.compID), ai: false, source: file2 };
       });
     } else {
       throw new CliError({ code: "UNKNOWN_FORMAT", message: "Expected a .vpr or .vsqx file" });
@@ -40960,13 +47462,13 @@ function registerSinger(program2) {
 // src/commands/skill.ts
 import { readFile as readFile6, readdir as readdir2 } from "node:fs/promises";
 import { homedir as homedir2 } from "node:os";
-import { dirname as dirname2, join as join11, resolve as resolve3 } from "node:path";
+import { dirname as dirname2, join as join12, resolve as resolve3 } from "node:path";
 import { fileURLToPath } from "node:url";
 var MARKER = /<!-- vocaloid-cli-skill v([\w.-]+) -->/;
 async function resolveBundled() {
   const here = dirname2(fileURLToPath(import.meta.url));
-  for (const candidate of [join11(here, "..", "skills", "vocaloid"), join11(here, "..", "..", "skills", "vocaloid")]) {
-    if (await exists(join11(candidate, "SKILL.md")))
+  for (const candidate of [join12(here, "..", "skills", "vocaloid"), join12(here, "..", "..", "skills", "vocaloid")]) {
+    if (await exists(join12(candidate, "SKILL.md")))
       return candidate;
   }
   throw new CliError({ code: "SKILL_NOT_BUNDLED", message: `Cannot find skills/vocaloid/SKILL.md near ${here}` });
@@ -40977,18 +47479,18 @@ function skillTarget(agent, scope, dir) {
   const base = scope === "project" ? process.cwd() : homedir2();
   switch (agent) {
     case "claude":
-      return join11(base, ".claude", "skills", "vocaloid");
+      return join12(base, ".claude", "skills", "vocaloid");
     case "codex":
-      return join11(base, ".codex", "skills", "vocaloid");
+      return join12(base, ".codex", "skills", "vocaloid");
     case "agents":
-      return join11(base, ".agents", "skills", "vocaloid");
+      return join12(base, ".agents", "skills", "vocaloid");
     default:
       throw new CliError({ code: "INVALID_ARGUMENT", message: `Unknown --agent "${agent}"`, hint: "Use claude, codex or agents, or pass --dir" });
   }
 }
 async function installedSkillVersion(target) {
   try {
-    return MARKER.exec(await readFile6(join11(target, "SKILL.md"), "utf8"))?.[1] ?? null;
+    return MARKER.exec(await readFile6(join12(target, "SKILL.md"), "utf8"))?.[1] ?? null;
   } catch {
     return null;
   }
@@ -41002,13 +47504,13 @@ function registerSkill(program2) {
     const previous = await installedSkillVersion(target);
     if (!opts.dryRun) {
       for (const f of files) {
-        let text = await readFile6(join11(source, f), "utf8");
+        let text = await readFile6(join12(source, f), "utf8");
         if (f === "SKILL.md") {
           text = text.replace(/^(---\n[\s\S]*?\n---\n)/, `$1<!-- vocaloid-cli-skill v${package_default.version} -->
 Written for vocaloid-cli ${package_default.version}. If \`vocaloid --version\` differs, run \`vocaloid skill install\` to refresh this skill.
 `);
         }
-        await writeAtomic(join11(target, f), text);
+        await writeAtomic(join12(target, f), text);
       }
     }
     emit({
@@ -41030,7 +47532,7 @@ Written for vocaloid-cli ${package_default.version}. If \`vocaloid --version\` d
 
 // src/commands/setup.ts
 import { cp, mkdir as mkdir6, rm as rm4, writeFile as writeFile4 } from "node:fs/promises";
-import { join as join13, resolve as resolve5 } from "node:path";
+import { join as join14, resolve as resolve5 } from "node:path";
 
 // src/lib/download.ts
 import { createWriteStream } from "node:fs";
@@ -41098,10 +47600,10 @@ async function download(url2, dest, opts) {
 
 // src/commands/voice.ts
 import { mkdir as mkdir5, readFile as readFile7, rm as rm3, symlink } from "node:fs/promises";
-import { basename, join as join12, resolve as resolve4 } from "node:path";
+import { basename, join as join13, resolve as resolve4 } from "node:path";
 async function isInstalled(voice) {
   const folder = voice.source === "catalog" ? voice.download.folder : voice.singerId;
-  return exists(join12(singersDir(), folder));
+  return exists(join13(singersDir(), folder));
 }
 function describe3(voice, installed) {
   return {
@@ -41120,10 +47622,10 @@ function describe3(voice, installed) {
   };
 }
 async function installCatalogVoice(voice, opts) {
-  const target = join12(singersDir(), voice.download.folder);
+  const target = join13(singersDir(), voice.download.folder);
   if (await exists(target))
     return { path: target, downloaded: false };
-  const zip = opts.fromZip ? resolve4(opts.fromZip) : join12(downloadsDir(), `${voice.id}.zip`);
+  const zip = opts.fromZip ? resolve4(opts.fromZip) : join13(downloadsDir(), `${voice.id}.zip`);
   let downloaded = false;
   if (opts.fromZip) {
     const actual = await sha256File(zip);
@@ -41141,18 +47643,18 @@ async function installCatalogVoice(voice, opts) {
     downloaded = true;
   }
   step(voice.id, "extracting…");
-  const staging = join12(downloadsDir(), `${voice.id}-extract`);
+  const staging = join13(downloadsDir(), `${voice.id}-extract`);
   await rm3(staging, { recursive: true, force: true });
   await mkdir5(staging, { recursive: true });
   const r = await run("unzip", ["-q", "-o", zip, "-d", staging]);
   if (r.code !== 0) {
     throw new CliError({ code: "EXTRACT_FAILED", message: r.stderr.trim().slice(0, 500), hint: "Is `unzip` installed?", exitCode: ExitCode.missingDependency });
   }
-  if (!await exists(join12(staging, voice.download.folder))) {
+  if (!await exists(join13(staging, voice.download.folder))) {
     throw new CliError({ code: "EXTRACT_FAILED", message: `Archive does not contain "${voice.download.folder}"`, exitCode: ExitCode.missingDependency });
   }
   await mkdir5(singersDir(), { recursive: true });
-  await run("mv", [join12(staging, voice.download.folder), target]);
+  await run("mv", [join13(staging, voice.download.folder), target]);
   await rm3(staging, { recursive: true, force: true });
   return { path: target, downloaded };
 }
@@ -41223,8 +47725,8 @@ ${muted(`credit: ${d.credit}`)}`,
     if (await resolveVoice(opts.id))
       throw new CliError({ code: "VOICE_EXISTS", message: `A voice "${opts.id}" already exists` });
     const src = resolve4(opts.path);
-    const charYaml = join12(src, "character.yaml");
-    const charTxt = join12(src, "character.txt");
+    const charYaml = join13(src, "character.yaml");
+    const charTxt = join13(src, "character.txt");
     if (!await exists(charYaml) && !await exists(charTxt)) {
       throw new CliError({ code: "NOT_A_VOICEBANK", message: `${src} has no character.yaml or character.txt` });
     }
@@ -41242,7 +47744,7 @@ ${muted(`credit: ${d.credit}`)}`,
     const colors = [...new Set(subbanks.map((s) => s.color).filter((c) => Boolean(c)))];
     const folder = basename(src);
     await mkdir5(singersDir(), { recursive: true });
-    const link = join12(singersDir(), folder);
+    const link = join13(singersDir(), folder);
     if (!await exists(link))
       await symlink(src, link, "dir");
     const entry = {
@@ -41280,7 +47782,7 @@ async function installEngine(fromDir, dryRun) {
     return { item: "engine", status: "present", detail: await engineVersion() };
   if (fromDir) {
     const src = resolve5(fromDir);
-    if (!await exists(join13(src, ENGINE_BINARY))) {
+    if (!await exists(join14(src, ENGINE_BINARY))) {
       throw new CliError({ code: "ENGINE_NOT_FOUND", message: `${src} does not contain ${ENGINE_BINARY}` });
     }
     if (dryRun)
@@ -41288,7 +47790,7 @@ async function installEngine(fromDir, dryRun) {
     await rm4(engineDir(), { recursive: true, force: true });
     await mkdir6(engineDir(), { recursive: true });
     await cp(src, engineDir(), { recursive: true });
-    await writeFile4(join13(engineDir(), "VERSION"), `local-build
+    await writeFile4(join14(engineDir(), "VERSION"), `local-build
 `);
     return { item: "engine", status: "installed", detail: `copied from ${src}` };
   }
@@ -41300,7 +47802,7 @@ async function installEngine(fromDir, dryRun) {
   const url2 = `https://github.com/${ENGINE_RELEASE.repo}/releases/download/engine-v${ENGINE_RELEASE.version}/${asset}`;
   if (dryRun)
     return { item: "engine", status: "would-install", detail: url2 };
-  const archive = join13(downloadsDir(), asset);
+  const archive = join14(downloadsDir(), asset);
   try {
     const sum = await fetch(`${url2}.sha256`);
     if (!sum.ok)
@@ -41315,25 +47817,25 @@ async function installEngine(fromDir, dryRun) {
   const r = await run("tar", ["-xzf", archive, "-C", engineDir()]);
   if (r.code !== 0)
     return { item: "engine", status: "failed", detail: r.stderr.trim() };
-  await writeFile4(join13(engineDir(), "VERSION"), `${ENGINE_RELEASE.version}
+  await writeFile4(join14(engineDir(), "VERSION"), `${ENGINE_RELEASE.version}
 `);
   return { item: "engine", status: "installed", detail: ENGINE_RELEASE.version };
 }
-async function systemTool(name2, pkg, install, dryRun) {
-  if (await which(name2))
-    return { item: name2, status: "present" };
+async function systemTool(name, pkg, install, dryRun) {
+  if (await which(name))
+    return { item: name, status: "present" };
   const brew = process.platform === "darwin" ? await which("brew") : null;
   const fix = brew ? `brew install ${pkg.brew}` : `sudo apt install ${pkg.apt}`;
   if (!install || !brew)
-    return { item: name2, status: "missing", fix };
+    return { item: name, status: "missing", fix };
   if (dryRun)
-    return { item: name2, status: "would-install", detail: fix };
-  step(name2, `installing with Homebrew (${fix})…`);
+    return { item: name, status: "would-install", detail: fix };
+  step(name, `installing with Homebrew (${fix})…`);
   const r = await run(brew, ["install", pkg.brew]);
-  return r.code === 0 && await which(name2) ? { item: name2, status: "installed", detail: fix } : { item: name2, status: "failed", detail: r.stderr.trim().slice(-300), fix };
+  return r.code === 0 && await which(name) ? { item: name, status: "installed", detail: fix } : { item: name, status: "failed", detail: r.stderr.trim().slice(-300), fix };
 }
 async function installSoundfont(dryRun) {
-  const path2 = join13(soundfontsDir(), DEFAULT_SOUNDFONT.file);
+  const path2 = join14(soundfontsDir(), DEFAULT_SOUNDFONT.file);
   if (await exists(path2))
     return { item: "soundfont", status: "present", detail: DEFAULT_SOUNDFONT.name };
   if (dryRun)
@@ -41406,10 +47908,10 @@ ${warn("dry run")} would download ${(d.downloadBytes / 1e6).toFixed(0)} MB` : ""
     checks3.push({ name: "ffmpeg", ok: Boolean(ffmpeg), detail: ffmpeg ?? "not found", fix: "vocaloid setup --install-deps", required: true });
     const fluid = await which("fluidsynth");
     checks3.push({ name: "fluidsynth", ok: Boolean(fluid), detail: fluid ?? "not found (needed for instrument tracks)", fix: "vocaloid setup --install-deps", required: false });
-    const sf = await exists(join13(soundfontsDir(), DEFAULT_SOUNDFONT.file));
+    const sf = await exists(join14(soundfontsDir(), DEFAULT_SOUNDFONT.file));
     checks3.push({ name: "soundfont", ok: sf, detail: sf ? DEFAULT_SOUNDFONT.name : "not installed (needed for instrument tracks)", fix: "vocaloid setup", required: false });
     for (const v of VOICES) {
-      const installed = await exists(join13(singersDir(), v.download.folder));
+      const installed = await exists(join14(singersDir(), v.download.folder));
       const loaded = singers.includes(v.singerId);
       checks3.push({
         name: `voice:${v.id}`,
@@ -41441,9 +47943,9 @@ ${warn("dry run")} would download ${(d.downloadBytes / 1e6).toFixed(0)} MB` : ""
 }
 
 // src/commands/song.ts
-import { join as join14, relative as relative3, resolve as resolve6 } from "node:path";
+import { join as join15, relative as relative3, resolve as resolve6 } from "node:path";
 import { readFile as readFile8 } from "node:fs/promises";
-import { basename as basename2, extname as extname2 } from "node:path";
+import { basename as basename2, extname as extname3 } from "node:path";
 
 // src/formats/import.ts
 var LANG_FROM_ID = { 0: "ja", 1: "en", 2: "ko", 3: "es", 4: "zh" };
@@ -41455,15 +47957,15 @@ function fromVpr(bytes, fallbackTitle) {
   for (const t of seq.tracks ?? []) {
     if (t.type !== 0 && t.type !== 2)
       continue;
-    const notes4 = [];
+    const notes = [];
     let langID = 0;
     for (const part of t.parts ?? []) {
       langID = part.voice?.langID ?? part.aiVoice?.langIDs?.[0]?.langID ?? langID;
       for (const n of part.notes ?? [])
-        notes4.push({ tick: part.pos + n.pos, dur: n.duration, midi: n.number, lyric: n.lyric });
+        notes.push({ tick: part.pos + n.pos, dur: n.duration, midi: n.number, lyric: n.lyric });
     }
-    if (notes4.length)
-      tracks.push({ name: t.name ?? `track ${tracks.length + 1}`, language: LANG_FROM_ID[langID] ?? "ja", notes: notes4 });
+    if (notes.length)
+      tracks.push({ name: t.name ?? `track ${tracks.length + 1}`, language: LANG_FROM_ID[langID] ?? "ja", notes });
   }
   if ((seq.tracks ?? []).some((t) => t.parts?.some((p) => p.controllers?.length))) {
     warnings.push("VOCALOID controller curves (dynamics, pitch bend, …) were not imported");
@@ -41496,15 +47998,15 @@ function fromVsqx(text, fallbackTitle) {
   const sigs = sigsRaw.map((s) => ({ bar: Math.max(1, Number(s[tag.bar]) - pre + 1), numerator: Number(s[tag.nu]), denominator: Number(s[tag.de]) }));
   const tracks = [];
   for (const vt of asArray2(root.vsTrack)) {
-    const notes4 = [];
+    const notes = [];
     for (const part of asArray2(vt[tag.part])) {
       const partPos = Number(part[tag.pos]) - prefix;
       for (const n of asArray2(part.note)) {
-        notes4.push({ tick: partPos + Number(n[tag.pos]), dur: Number(n[tag.dur]), midi: Number(n[tag.num]), lyric: String(n[tag.lyric] ?? "あ") });
+        notes.push({ tick: partPos + Number(n[tag.pos]), dur: Number(n[tag.dur]), midi: Number(n[tag.num]), lyric: String(n[tag.lyric] ?? "あ") });
       }
     }
-    if (notes4.length)
-      tracks.push({ name: String(vt.name ?? vt.trackName ?? `track ${tracks.length + 1}`), language: "ja", notes: notes4 });
+    if (notes.length)
+      tracks.push({ name: String(vt.name ?? vt.trackName ?? `track ${tracks.length + 1}`), language: "ja", notes });
   }
   return {
     title: String(master.seqName ?? fallbackTitle),
@@ -41542,12 +48044,12 @@ function toSong(raw, voice) {
     while (ids.has(id))
       id = `${id}-${i2 + 1}`;
     ids.add(id);
-    const notes4 = [...t.notes].sort((a, b) => a.tick - b.tick);
+    const notes = [...t.notes].sort((a, b) => a.tick - b.tick);
     let trimmed = 0;
-    for (let k = 1;k < notes4.length; k++) {
-      const prev = notes4[k - 1];
-      if (prev.tick + prev.dur > notes4[k].tick) {
-        prev.dur = Math.max(30, notes4[k].tick - prev.tick);
+    for (let k = 1;k < notes.length; k++) {
+      const prev = notes[k - 1];
+      if (prev.tick + prev.dur > notes[k].tick) {
+        prev.dur = Math.max(30, notes[k].tick - prev.tick);
         trimmed++;
       }
     }
@@ -41559,8 +48061,8 @@ function toSong(raw, voice) {
       kind: "vocal",
       voice,
       language: t.language,
-      notes: notes4.map((n, k) => {
-        const prev = notes4[k - 1];
+      notes: notes.map((n, k) => {
+        const prev = notes[k - 1];
         const contiguous = prev && prev.tick + prev.dur === n.tick;
         let lyric = n.lyric.trim() || "ら";
         if (lyric === "-" || lyric.startsWith("+"))
@@ -41624,7 +48126,7 @@ function toVsqx(song, opts) {
     const skipped = unsupportedCurves(track);
     if (skipped.length)
       warnings.push(`track "${track.id}": curves ${skipped.join(", ")} were not exported`);
-    const notes4 = track.notes.map((n) => {
+    const notes = track.notes.map((n) => {
       const text2 = vocaloidText(track.language, n.lyric, n.phonemes);
       if (!text2.derived)
         fallbackPhonemes++;
@@ -41651,7 +48153,7 @@ function toVsqx(song, opts) {
 <singer><t>0</t><bs>0</bs><pc>${pc}</pc></singer>
 ${cc.join(`
 `)}
-${notes4.join(`
+${notes.join(`
 `)}
 <plane>0</plane>
 </vsPart>
@@ -41800,7 +48302,7 @@ function registerSong(program2) {
         break;
       case "mid":
       case "midi":
-        content = toMidi2(loaded.compiled, { trackIds });
+        content = toMidi(loaded.compiled, { trackIds });
         ext = "mid";
         break;
       case "vpr":
@@ -41822,7 +48324,7 @@ function registerSong(program2) {
       default:
         throw new CliError({ code: "UNKNOWN_FORMAT", message: `Unknown format "${opts.format}"`, hint: "Supported: vpr, vsqx, ustx, mid" });
     }
-    const out = resolve6(opts.out ?? join14(loaded.dir, BUILD_DIR, `${safe}.${ext}`));
+    const out = resolve6(opts.out ?? join15(loaded.dir, BUILD_DIR, `${safe}.${ext}`));
     await writeAtomic(out, content);
     emit({
       data: { format: ext, file: out, bytes: content.length, warnings },
@@ -41831,11 +48333,11 @@ function registerSong(program2) {
     });
   });
   song.command("import").description("Create a song directory from a VOCALOID (.vpr, .vsqx) or OpenUtau (.ustx) project").argument("<file>", "project file to import").requiredOption("--out <dir>", "song directory to create").option("--voice <id>", "voice for the imported vocal tracks", DEFAULT_VOICE).option("--force", "overwrite an existing song.yaml").action(async (file2, opts) => {
-    const ext = extname2(file2).slice(1).toLowerCase();
+    const ext = extname3(file2).slice(1).toLowerCase();
     if (!["vpr", "vsqx", "ustx"].includes(ext)) {
       throw new CliError({ code: "UNKNOWN_FORMAT", message: `Cannot import .${ext}`, hint: "Supported: .vpr, .vsqx, .ustx" });
     }
-    const target = join14(resolve6(opts.out), SONG_FILE);
+    const target = join15(resolve6(opts.out), SONG_FILE);
     if (await exists(target) && !opts.force)
       throw new CliError({ code: "SONG_EXISTS", message: `${target} already exists`, hint: "Use --force" });
     let bytes;
@@ -41958,11 +48460,11 @@ function registerTrack(program2) {
   track.command("remove").description("Remove a track and all its notes").argument("[dir]", "song directory or song.yaml", ".").requiredOption("--track <id>", "track id").option("--dry-run", "show what would be removed without writing").action(async (dir, opts) => {
     const loaded = await loadSong(dir);
     const ti = trackIndex(loaded, opts.track);
-    const notes4 = loaded.data.tracks[ti].notes.length;
+    const notes = loaded.data.tracks[ti].notes.length;
     tracksSeq(loaded.doc).items.splice(ti, 1);
     await saveSongDoc(loaded.file, loaded.dir, loaded.doc, { dryRun: opts.dryRun });
     emit({
-      data: { dryRun: Boolean(opts.dryRun), removed: opts.track, notes: notes4 },
+      data: { dryRun: Boolean(opts.dryRun), removed: opts.track, notes },
       human: (d) => d.dryRun ? warn(`dry run — would remove ${d.removed} (${d.notes} notes)`) : success(`Removed ${bold(d.removed)} (${d.notes} notes)`),
       nextSteps: opts.dryRun ? [] : ["vocaloid undo"]
     });
@@ -41975,7 +48477,7 @@ function registerTrack(program2) {
     if (t.kind !== "vocal")
       throw new CliError({ code: "NOT_A_VOCAL_TRACK", message: `"${t.id}" is not a vocal track` });
     const grid = loaded.compiled.grid;
-    const data = Object.fromEntries(CURVE_NAMES.map((name2) => [name2, (t.curves[name2] ?? []).map((p) => ({ at: grid.label(p.tick), value: p.value }))]));
+    const data = Object.fromEntries(CURVE_NAMES.map((name) => [name, (t.curves[name] ?? []).map((p) => ({ at: grid.label(p.tick), value: p.value }))]));
     emit({
       data,
       human: (d) => Object.entries(d).map(([k, pts]) => `${bold(k.padEnd(12))} ${pts.length ? pts.map((p) => `${p.at}=${p.value}`).join("  ") : muted("—")}`).join(`
@@ -42008,25 +48510,25 @@ function registerTrack(program2) {
 
 // src/commands/undo.ts
 import { readFile as readFile9, rm as rm5 } from "node:fs/promises";
-import { join as join15 } from "node:path";
+import { join as join16 } from "node:path";
 function registerUndo(program2) {
   program2.command("undo").description("Restore song.yaml to the version before the last edit (backups live in .history/)").argument("[dir]", "song directory or song.yaml", ".").option("--list", "list available backups instead of restoring").action(async (dir, opts) => {
     const { dir: songDir, file: file2 } = await resolveSongPath(dir);
-    const historyDir = join15(songDir, HISTORY_DIR);
-    const entries4 = await listHistory(historyDir);
+    const historyDir = join16(songDir, HISTORY_DIR);
+    const entries = await listHistory(historyDir);
     if (opts.list) {
-      emit({ data: entries4.map((e) => ({ backup: join15(historyDir, e) })), human: (d) => d.map((x2) => x2.backup).join(`
+      emit({ data: entries.map((e) => ({ backup: join16(historyDir, e) })), human: (d) => d.map((x2) => x2.backup).join(`
 `) || muted("(no backups)") });
       return;
     }
-    const latest = entries4.at(-1);
+    const latest = entries.at(-1);
     if (!latest)
       throw new CliError({ code: "NOTHING_TO_UNDO", message: `No backups in ${historyDir}` });
-    const path2 = join15(historyDir, latest);
+    const path2 = join16(historyDir, latest);
     await writeAtomic(file2, await readFile9(path2));
     await rm5(path2);
     emit({
-      data: { restored: path2, file: file2, remaining: entries4.length - 1 },
+      data: { restored: path2, file: file2, remaining: entries.length - 1 },
       human: (d) => success(`Restored ${d.file} ${muted(`(${d.remaining} older backup(s) left)`)}`)
     });
   });

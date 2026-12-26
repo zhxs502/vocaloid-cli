@@ -10,7 +10,7 @@ import { run } from "../lib/proc.ts";
  * Exit codes of the engine: 0 ok, 2 args, 3 invalid project, 4 missing singer, 5 render, 6 phonemization.
  */
 
-export const ENGINE_BINARY = "OpenUtau.Cli";
+export const ENGINE_BINARY = process.platform === "win32" ? "OpenUtau.Cli.exe" : "OpenUtau.Cli";
 
 export async function enginePath(): Promise<string | null> {
   const override = process.env.VOCALOID_CLI_ENGINE;

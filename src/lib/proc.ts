@@ -1,4 +1,6 @@
 import { spawn } from "node:child_process";
+import { statSync } from "node:fs";
+import { delimiter, extname, join } from "node:path";
 
 export interface RunResult {
   code: number;
@@ -33,6 +35,20 @@ export function run(
 }
 
 export async function which(cmd: string): Promise<string | null> {
+  if (process.platform === "win32") {
+    const exts = (process.env.PATHEXT ?? ".EXE;.CMD;.BAT;.COM").split(";").filter(Boolean);
+    for (const raw of (process.env.PATH ?? "").split(delimiter)) {
+      const dir = raw.replace(/^"|"$/g, "");
+      if (!dir) continue;
+      for (const ext of extname(cmd) ? [""] : exts) {
+        const full = join(dir, cmd + ext);
+        try {
+          if (statSync(full).isFile()) return full;
+        } catch {}
+      }
+    }
+    return null;
+  }
   try {
     const r = await run("/usr/bin/env", ["which", cmd]);
     return r.code === 0 ? r.stdout.trim() || null : null;

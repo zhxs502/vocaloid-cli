@@ -1,6 +1,6 @@
 # vocaloid-cli
 
-> **DSH 插件 fork**：本仓库是 [Jibaru/vocaloid-cli](https://github.com/Jibaru/vocaloid-cli) 0.1.0 的 fork（`zhxs502/vocaloid-cli`）。CLI 代码与上游一致（上游的 CLI 文档保留在下方），额外把 DeepSeek Harness（DSH）的 Host-only 插件 bundle 放进同一个仓库，所以整个仓库可以直接当 DSH 插件安装。
+> **DSH 插件 fork**：本仓库是 [Jibaru/vocaloid-cli](https://github.com/Jibaru/vocaloid-cli) 0.1.0 的 fork（`zhxs502/vocaloid-cli`）。CLI 来自上游并在本 fork 里补了两处 Windows 兼容（`which` 查 `ffmpeg`/`ffprobe`、引擎二进制名用 `OpenUtau.Cli.exe`），上游的 CLI 文档保留在下方；额外把 DeepSeek Harness（DSH）的 Host-only 插件 bundle 放进同一个仓库，所以整个仓库可以直接当 DSH 插件安装。
 
 ## 直接装成 DSH 插件
 
@@ -12,7 +12,7 @@ github:zhxs502/vocaloid-cli
 
 - 在 DSH 的 Plugins 页面添加这个规格；或者让 agent 调 `plugin_manager install_bundle`，把 target 设成同一个字符串。
 - 要锁定版本就用 `github:zhxs502/vocaloid-cli#<40 位 commit sha>`。
-- 仓库根目录的 `package.json` 声明了 `dsh.bundle.patch`；`dist/cli.js` 是提交进来的预构建 CLI（0.1.0，与上游 npm 包同一份源码提交 `979ba8b` 构建；上游 HEAD 只多一篇 `friction.md` 文档改动）。这个 bundle 打包时已把 npm 依赖全部内联，运行时自包含：装的时候不需要 bun，不需要先装 `@jibaru/vocaloid-cli`，也不经过 npm 装运行时依赖。原来的运行时依赖在本 fork 里移进了 `devDependencies`，只在改源码/重新构建时用得到（`bun install`），这样默认走 npmmirror 的环境也不会卡在它缺的 `@tonaljs/chord@6.9.1` 上。
+- 仓库根目录的 `package.json` 声明了 `dsh.bundle.patch`；`dist/cli.js` 是提交进来的预构建 CLI（0.1.0，从上游 `979ba8b` 的代码加上本 fork 的 Windows 修复用 `bun build` 重新打的单文件 bundle）。这个 bundle 打包时已把 npm 依赖全部内联，运行时自包含：装的时候不需要 bun，不需要先装 `@jibaru/vocaloid-cli`，也不经过 npm 装运行时依赖。原来的运行时依赖在本 fork 里移进了 `devDependencies`，只在改源码/重新构建时用得到（`bun install`），这样默认走 npmmirror 的环境也不会卡在它缺的 `@tonaljs/chord@6.9.1` 上。
 
 装好后多两样东西：
 
@@ -38,7 +38,9 @@ vocaloid({ argv: ["render","my-song"], timeoutMs: 900000 })
 | `cliPath` | 仓库内 `dist/cli.js` | 覆盖要运行的 CLI 入口 |
 | `nodePath` | 宿主可执行文件 | 覆盖启动 CLI 的 node；Electron 宿主会自动设 `ELECTRON_RUN_AS_NODE=1` |
 
-**已验证**（DSH 0.3.0-rc.2 / web profile / Windows x64 / Node 26.15）：安装后 `vocaloid` 工具和 `vocaloid-cli` 技能都可加载；`song inspect`、`note add`（有效与非法参数）、`song export --format ustx`、`song import .ustx`、`song validate`、`doctor`、`schema song` 实际跑通；超时/取消会杀掉整棵进程树（Windows `taskkill /t /f`，POSIX 杀进程组），用假 CLI 验证过孙进程会被清掉。**未验证**：`render` 实际出音——CLI 的 OpenUtau/DiffSinger 引擎、ffmpeg、声库不在本仓库里，`vocaloid setup` 约 600MB，未执行。插件是纯 Host 插件，没有自己的 Web 面板；插件页的图标/描述渲染未用浏览器核对。
+**已验证**（DSH 0.3.0-rc.2 / web profile / Windows x64 / Node 26.15）：安装后 `vocaloid` 工具和 `vocaloid-cli` 技能都可加载；`song inspect`、`note add`（有效与非法参数）、`song export --format ustx`、`song import .ustx`、`song validate`、`doctor`、`schema song` 实际跑通；超时/取消会杀掉整棵进程树（Windows `taskkill /t /f`，POSIX 杀进程组），用假 CLI 验证过孙进程会被清掉。**`render` 也在 Windows 上实际出过音**：用本地编译的 `OpenUtau.Cli.exe`（boxboy523/OpenUtau-Headless 提交 `db6ddc7` + `engine/openutau-headless.patch`，`dotnet publish OpenUtau.Cli -c Release -r win-x64 --self-contained true`）和本地经典音源 `uta_defoko.zip`，以 `JapaneseCVVCPhonemizer` 渲染了一首 2.58 秒的《Hello World》（5 个音符），得到非静音的 `mix.wav`、`mix.mp3` 和 `stems/lead.wav`。
+
+**Windows 上想自己出音**：引擎和声库不随本仓库提交。把上面编译出的发布目录放到 `%USERPROFILE%\.vocaloid-cli\engine\openutau`（或设 `VOCALOID_CLI_ENGINE` 指向 exe），再把发布目录里 `runtimes\win-x64\native\worldline.dll` 复制到 exe 同目录（OpenUtau 的经典音源渲染用 P/Invoke 加载它，不会自动去子目录找）；`ffmpeg` 要在 `PATH` 里。本地经典音源用 `vocaloid voice add --path <音源目录> --id <id> --language ja=OpenUtau.Plugin.Builtin.JapaneseCVVCPhonemizer --credit <署名>` 登记。**未验证**：DiffSinger 音源（如默认 hanami）、其它音源、乐器轨（需要 fluidsynth 与 soundfont）和其它平台。插件是纯 Host 插件，没有自己的 Web 面板；插件页的图标/描述渲染未用浏览器核对。
 
 注意：`song import .ustx` 实测会丢掉曲线的 vibrato 和 phoneme override（CLI 自己返回 warnings），来回转换前留好原件；MIDI 只支持导出。本 fork 的改动同样按 MIT 发布，原作者署名保留在 `package.json`。
 
