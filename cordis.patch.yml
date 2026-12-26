@@ -1,0 +1,6 @@
+- insert:
+    - id: vocaloid-cli
+      name: '@zhxs502/vocaloid-cli'
+      config:
+        timeoutMs: 300000
+        maxOutputChars: 32000

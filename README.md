@@ -1,5 +1,51 @@
 # vocaloid-cli
 
+> **DSH 插件 fork**：本仓库是 [Jibaru/vocaloid-cli](https://github.com/Jibaru/vocaloid-cli) 0.1.0 的 fork（`zhxs502/vocaloid-cli`）。CLI 代码与上游一致（上游的 CLI 文档保留在下方），额外把 DeepSeek Harness（DSH）的 Host-only 插件 bundle 放进同一个仓库，所以整个仓库可以直接当 DSH 插件安装。
+
+## 直接装成 DSH 插件
+
+需要 DSH `0.3.0-rc.2`（`engines.dsh = ^0.3.0-rc.2`）和 Node 20+（宿主自带）。安装规格就是本仓库：
+
+```
+github:zhxs502/vocaloid-cli
+```
+
+- 在 DSH 的 Plugins 页面添加这个规格；或者让 agent 调 `plugin_manager install_bundle`，把 target 设成同一个字符串。
+- 要锁定版本就用 `github:zhxs502/vocaloid-cli#<40 位 commit sha>`。
+- 仓库根目录的 `package.json` 声明了 `dsh.bundle.patch`；`dist/cli.js` 是提交进来的预构建 CLI（0.1.0，与上游 npm 包同一份源码提交 `979ba8b` 构建；上游 HEAD 只多一篇 `friction.md` 文档改动）。装的时候不需要 bun，也不需要先装 `@jibaru/vocaloid-cli`；Node 运行依赖由包管理器装好。
+
+装好后多两样东西：
+
+- **工具 `vocaloid`**：`argv`（子命令和参数逐项，不带程序名）、`dir`（可选工作目录）、`timeoutMs`。它用宿主 Node 拉起仓库里的 `dist/cli.js`，把 CLI 的 JSON 信封返回给模型。
+- **技能 `vocaloid-cli`**：中文速查，含写歌流程、`--params` 传法、`.ustx` 导入导出、退出码。
+
+```js
+vocaloid({ argv: ["song","inspect","my-song"] })
+vocaloid({ argv: ["note","add","my-song","--track","lead","--params", '[{"at":"1:1","pitch":"C4","dur":"0.5","lyric":"ら"}]'] })
+vocaloid({ argv: ["song","export","--format","ustx","my-song","--out","my-song.ustx"] })
+vocaloid({ argv: ["render","my-song"], timeoutMs: 900000 })
+```
+
+`--params` 的值就是一段 JSON 文本，作为一个 argv 元素原样传入，不要在里面加反斜杠。`dir` 给定时，argv 里的相对路径（含 `--out`）相对它解析；不给就是会话工作目录。
+
+配置在 `cordis.patch.yml` 的 `config`（可在 profile 覆盖）：
+
+| 字段 | 默认 | 说明 |
+|---|---|---|
+| `timeoutMs` | `300000` | 单次命令默认超时（毫秒） |
+| `maxTimeoutMs` | `1800000` | 调用方 `timeoutMs` 的上限 |
+| `maxOutputChars` | `32000` | 回传给模型的文本上限；JSON 压成一行后超长才截断（`schema` 全量约 20KB） |
+| `cliPath` | 仓库内 `dist/cli.js` | 覆盖要运行的 CLI 入口 |
+| `nodePath` | 宿主可执行文件 | 覆盖启动 CLI 的 node；Electron 宿主会自动设 `ELECTRON_RUN_AS_NODE=1` |
+
+**已验证**（DSH 0.3.0-rc.2 / web profile / Windows x64 / Node 26.15）：安装后 `vocaloid` 工具和 `vocaloid-cli` 技能都可加载；`song inspect`、`note add`（有效与非法参数）、`song export --format ustx`、`song import .ustx`、`song validate`、`doctor`、`schema song` 实际跑通；超时/取消会杀掉整棵进程树（Windows `taskkill /t /f`，POSIX 杀进程组），用假 CLI 验证过孙进程会被清掉。**未验证**：`render` 实际出音——CLI 的 OpenUtau/DiffSinger 引擎、ffmpeg、声库不在本仓库里，`vocaloid setup` 约 600MB，未执行。插件是纯 Host 插件，没有自己的 Web 面板；插件页的图标/描述渲染未用浏览器核对。
+
+注意：`song import .ustx` 实测会丢掉曲线的 vibrato 和 phoneme override（CLI 自己返回 warnings），来回转换前留好原件；MIDI 只支持导出。本 fork 的改动同样按 MIT 发布，原作者署名保留在 `package.json`。
+
+---
+
+# 上游 CLI 文档（vocaloid-cli 0.1.0）
+
 Compose VOCALOID-style songs as a `song.yaml` and render them to finished audio, headlessly. The CLI is built for AI agents (JSON when piped, a versioned `schema`, structured errors with fixes) and stays readable for humans.
 
 ```bash

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Vocaloid CLI",
+    "description": "Fork of @jibaru/vocaloid-cli 0.1.0 that bundles a DeepSeek Harness plugin. Adds the vocaloid tool, which runs the prebuilt CLI from this repository as a local child process: compose and edit songs kept as song.yaml, export .ustx, .vpr, .vsqx and .mid, import .ustx, .vpr and .vsqx (MIDI is export-only), and render audio headlessly. A vocaloid-cli skill carries the workflow and its gotchas. Editing and USTX conversion work without extra dependencies; rendering needs the CLI's own engine, ffmpeg and fluidsynth installed separately (check with vocaloid doctor, install with vocaloid setup). The tool has the same file access as the session and can create or overwrite project files, so edits are reversible only through the CLI's own undo or your backups."
+  }
+}

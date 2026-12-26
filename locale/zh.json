@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Vocaloid 命令行",
+    "description": "带 DeepSeek Harness 插件的 @jibaru/vocaloid-cli 0.1.0 fork。增加 vocaloid 工具，以本地子进程运行本仓库预构建的 CLI：写、改以 song.yaml 保存的歌曲工程，导出 .ustx、.vpr、.vsqx、.mid，导入 .ustx、.vpr、.vsqx（MIDI 只能导出，不能导入），无头渲染音频。随插件注册 vocaloid-cli 技能，内含使用流程和注意事项。改谱和 USTX 转换不需要额外依赖；渲染要另装 CLI 自己的引擎、ffmpeg 和 fluidsynth（用 vocaloid doctor 检查、vocaloid setup 安装）。该工具的文件权限与会话相同，会新建或覆盖工程文件，改动只能靠 CLI 自带的 undo 或你自己的备份回退。"
+  }
+}
